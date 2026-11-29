@@ -4,7 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { loadProfile } from "../src/config.js";
 import { claimRow, Ledger, type LedgerRow } from "../src/ledger.js";
-import { cappedRegions, cultureRepeats, exhaustedTiers, keepProbability, rowWeight, selectArtwork, summariseAttempts, weightedPick } from "../src/selector.js";
+import { cappedClasses, cappedRegions, cultureRepeats, exhaustedTiers, keepProbability, rowWeight, selectArtwork, summariseAttempts, weightedPick } from "../src/selector.js";
 import type { Artwork, IndexRow, ObjectClass, RegionGroup } from "../src/types.js";
 
 const profile = loadProfile();
@@ -89,6 +89,24 @@ describe("selector pieces", () => {
     const ten = Array.from({ length: 10 }, (_, i) => posted(row(i, "met", "mask", "egypt"), i));
     expect(cappedRegions(ten, { egypt: 0.4 }).has("egypt")).toBe(true);
     expect(cappedRegions(ten.slice(1), { egypt: 0.4 }).has("egypt")).toBe(false);
+  });
+
+  it("caps a class at its share of the last 24 and leaves other classes alone (owner 2026-11-29)", () => {
+    const pots = Array.from({ length: 4 }, (_, i) => posted(row(i, "met", "pottery"), i));
+    expect(cappedClasses(pots, { pottery: 0.15 }).has("pottery")).toBe(true);        // 4 of 24 is the limit (0.15 x 24 = 3.6)
+    expect(cappedClasses(pots.slice(1), { pottery: 0.15 }).has("pottery")).toBe(false);
+    expect(cappedClasses(pots, { mask: 0.15 }).size).toBe(0);
+    expect(cappedClasses(pots, undefined).size).toBe(0);
+  });
+
+  it("draws a heritage-boost row far more often, and a Benin row at its own factor (owner 2026-11-29)", () => {
+    const t = profile.taste!;
+    const plain = row(1, "met", "sculpture", "sub-saharan", "Yoruba");
+    expect(rowWeight(row(2, "met", "sculpture", "sub-saharan", "Kushite, Napatan"), [], {}, t)).toBe(rowWeight(plain, [], {}, t) * t.heritage_boost!.factor);
+    expect(rowWeight(row(3, "smb", "sculpture", "sub-saharan", "Nubien"), [], {}, t)).toBe(rowWeight(plain, [], {}, t) * t.heritage_boost!.factor);
+    expect(rowWeight(row(4, "mia", "sculpture", "sub-saharan", "Mali"), [], {}, t)).toBe(rowWeight(plain, [], {}, t) * t.heritage_boost!.factor);
+    expect(rowWeight(row(5, "mia", "sculpture", "sub-saharan", "Somali"), [], {}, t)).toBe(rowWeight(plain, [], {}, t));   // whole words only
+    expect(rowWeight(row(6, "met", "sculpture", "egypt", "Late period (egyptian)"), [], {}, t)).toBe(rowWeight(plain, [], {}, t));
   });
 
   it("flags a culture only when both of the last 2 posts share it", () => {
@@ -332,6 +350,14 @@ describe("taste (owner 2026-11-05: whole, refined objects over small Egyptian pi
     expect(keepProbability(d("Coffin of Wah", "Dynasty 18"), taste)).toBe(1);
     expect(keepProbability(d("Funerary Mask", "Ptolemaic Period", { objectClass: "mask" }), taste)).toBe(1);
     expect(keepProbability(d("Female figurine", "Late Period", { regionGroup: "sub-saharan" }), taste)).toBe(1);
+  });
+
+  it("spares a Nubian or other heritage-boost record the Egypt-only period and subject rules (owner 2026-11-29)", () => {
+    const k = (over: Partial<Artwork>) => eg("Statuette", { dateDisplay: "Late Period", ...over });
+    expect(keepProbability(k({}), taste)).toBe(0.3);                                                        // plain Egyptian, other period: 0.6 x 0.5
+    expect(keepProbability(k({ culture: "Kushite, Napatan" }), taste)).toBe(1);                              // no period or subject thinning
+    expect(keepProbability(k({ culture: "Nubian (Kerma)", title: "Female figurine", objectType: "Female figurine" }), taste)).toBe(0.1);   // the shabti/figurine rule still applies
+    expect(keepProbability(eg("Female figurine", { culture: "Nubian" }), taste)).toBe(0.1);
   });
 
   it("keeps Egyptian shabtis and figurines 1 time in 10, but only in Egypt, and never an Edo/Benin one (owner 2026-11-06)", () => {

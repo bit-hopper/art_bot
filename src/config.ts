@@ -26,6 +26,12 @@ export interface TasteConfig {
   /** Rows whose culture names one of these (Edo, Benin) are drawn `factor` times as often. */
   culture_boost?: { terms: string[]; factor: number };
   /**
+   * Owner 2026-11-29: a second boost for the wider Africana record (Nubia and Kush, the Sahel empires, the Amazigh and North Africa).
+   * Rows whose culture names one of `terms` are drawn `factor` times as often. After the fetch, such a record is also exempt from the
+   * Egypt-only rules (`high_interest.other_accept`, `new_kingdom`), so a Kushite piece is not thinned for not being New Kingdom.
+   */
+  heritage_boost?: { terms: string[]; factor: number };
+  /**
    * After the record is fetched: a title or type naming one of `terms` (any region) or, for Egypt, `egypt_terms`, is kept with
    * probability `accept` and otherwise re-picked, at most `max_rejects` times per run so a post never fails on it.
    */
@@ -59,6 +65,8 @@ export interface FilterProfile {
   enabled: boolean;
   taste?: TasteConfig;
   region_share_caps: Record<string, number>;
+  /** Owner 2026-11-29: like `region_share_caps`, per object class (max fraction of the last 24 posts), so no one class takes over the feed. */
+  class_share_caps?: Record<string, number>;
   require_image: boolean;
   /** Draw only masks once none was published for this many hours; unset or 0 turns the rule off. */
   force_mask_after_hours?: number;

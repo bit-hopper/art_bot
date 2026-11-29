@@ -20,6 +20,7 @@ export function rowWeight(row: IndexRow, recent6: LedgerRow[], sourceWeights: Re
   let w = row.score * (sourceWeights[row.source] ?? 1) * 0.5 ** n;
   w *= taste?.class_boost?.[row.objectClass] ?? 1;
   if (taste?.culture_boost && row.culture && matchesTerms(row.culture, taste.culture_boost.terms)) w *= taste.culture_boost.factor;
+  if (taste?.heritage_boost && row.culture && hasWholeWord(row.culture, taste.heritage_boost.terms)) w *= taste.heritage_boost.factor;
   const m = taste?.material;
   if (m && row.medium) {
     if (hasWholeWord(row.medium, m.boost_terms)) w *= m.boost;
@@ -41,8 +42,13 @@ export function keepProbability(a: Artwork, taste?: TasteConfig): number {
   const base = baseKeepProbability(a, taste);
   const nk = taste?.new_kingdom;
   // Owner 2026-11-22: New Kingdom Egypt is favoured, so a dated Egyptian record from another period is kept less often.
-  if (nk && a.regionGroup === "egypt" && a.objectClass !== "mask" && hasDateInfo(a) && !isNewKingdom(a, nk.terms)) return base * nk.other_accept;
+  if (nk && a.regionGroup === "egypt" && a.objectClass !== "mask" && !isHeritage(a, taste) && hasDateInfo(a) && !isNewKingdom(a, nk.terms)) return base * nk.other_accept;
   return base;
+}
+
+/** A record of the wider Africana boost (Nubia, Kush, the Sahel, the Amazigh...): spared the Egypt-only period and subject rules. */
+function isHeritage(a: Artwork, taste?: TasteConfig): boolean {
+  return !!(taste?.heritage_boost && a.culture && hasWholeWord(a.culture, taste.heritage_boost.terms));
 }
 
 function baseKeepProbability(a: Artwork, taste?: TasteConfig): number {
@@ -53,7 +59,7 @@ function baseKeepProbability(a: Artwork, taste?: TasteConfig): number {
   if (taste?.culture_boost && a.culture && matchesTerms(a.culture, taste.culture_boost.terms)) return 1;
   if (li?.egypt_strict && a.regionGroup === "egypt" && matchesTerms(text, li.egypt_strict.terms)) return li.egypt_strict.accept;
   if (li && (matchesTerms(text, li.terms) || (a.regionGroup === "egypt" && matchesTerms(text, li.egypt_terms)))) return li.accept;
-  if (hi && a.regionGroup === "egypt" && a.objectClass !== "pottery" && a.objectClass !== "mask") return hasWholeWord(text, hi.terms) ? 1 : hi.other_accept;
+  if (hi && a.regionGroup === "egypt" && a.objectClass !== "pottery" && a.objectClass !== "mask" && !isHeritage(a, taste)) return hasWholeWord(text, hi.terms) ? 1 : hi.other_accept;
   const ca = taste?.catch_all;
   if (ca && a.objectClass === "other" && a.medium) {
     if (taste?.material && hasWholeWord(a.medium, taste.material.organic_terms)) return ca.organic_accept;
@@ -64,9 +70,18 @@ function baseKeepProbability(a: Artwork, taste?: TasteConfig): number {
 
 /** Region groups already at their share of the last 24 posts (spec 5.2). The cap is never relaxed. */
 export function cappedRegions(recent24: LedgerRow[], caps: Record<string, number>): Set<string> {
+  return cappedBy(recent24, caps, (r) => r.regionGroup);
+}
+
+/** Object classes already at their share of the last 24 posts (owner 2026-11-29). Same rule as the regions: never relaxed. */
+export function cappedClasses(recent24: LedgerRow[], caps: Record<string, number> | undefined): Set<string> {
+  return cappedBy(recent24, caps ?? {}, (r) => r.objectClass);
+}
+
+function cappedBy(recent24: LedgerRow[], caps: Record<string, number>, key: (r: LedgerRow) => string): Set<string> {
   const out = new Set<string>();
-  for (const [group, cap] of Object.entries(caps)) {
-    if (recent24.filter((r) => r.regionGroup === group).length >= cap * CAP_WINDOW) out.add(group);
+  for (const [name, cap] of Object.entries(caps)) {
+    if (recent24.filter((r) => key(r) === name).length >= cap * CAP_WINDOW) out.add(name);
   }
   return out;
 }
@@ -175,9 +190,10 @@ export async function selectArtwork<P = undefined>(d: SelectorDeps<P>): Promise<
   const recent6 = recent24.slice(-FAIRNESS_WINDOW);
   const recent2 = recent24.slice(-CULTURE_WINDOW);
   const capped = cappedRegions(recent24, d.profile.region_share_caps);
+  const cappedClass = cappedClasses(recent24, d.profile.class_share_caps);
   const tiers = exhaustedTiers(d.rows, d.ledger, d.profile);
 
-  let pool = d.rows.filter((r) => !d.ledger.blocks(r.key) && !capped.has(r.regionGroup) && (d.profile.classes[r.objectClass] ?? 0) > 0);
+  let pool = d.rows.filter((r) => !d.ledger.blocks(r.key) && !capped.has(r.regionGroup) && !cappedClass.has(r.objectClass) && (d.profile.classes[r.objectClass] ?? 0) > 0);
   pool = pool.filter((r) => !cultureRepeats(r.culture, recent2));
   const attempts: Attempt[] = [];
   if (pool.length === 0) return { ok: false, reason: "POOL_EMPTY", attempts, exhaustedTiers: tiers };

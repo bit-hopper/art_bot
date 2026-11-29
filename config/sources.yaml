@@ -12,7 +12,8 @@ sources:
     org_units_africa: ["Ethnologisches Museum"]
     # Owner 2026-11-05: Benin works are wanted. About 600 SMB records sit under the term "Benin" (the Kingdom: role Königreich, country
     # Nigeria); their index rows get culture "Benin" so the pick-time boost in filters.yaml applies. A few Republic of Benin objects share it.
-    featured_cultures: [Benin]
+    # Owner 2026-11-29: Nubien and Mali too (heritage_boost in filters.yaml). A row found under several terms takes the first listed.
+    featured_cultures: [Benin, Nubien, Mali]
     # Owner 2026-11-05: favour worked materials (cast metal, ivory, stone) over fur, leather and fibre. The portal's `materials` filter answers
     # one term at a time; each indexed row records the terms it matched (`medium`), and the pick weighs them (filters.yaml, taste.material).
     material_terms: [Messing, Bronze, Kupfer, Gold, Silber, Elfenbein, Stein, Marmor, Quarzit, Granit, Kalkstein, Sandstein, Ebenholz, Leder, Fell, Haut, Raffia, Gras, Pflanzenfaser, Textil, Baumwolle, Leinen, Raphia, Palmfaser, Kürbis, Papyrus, Pergament]
