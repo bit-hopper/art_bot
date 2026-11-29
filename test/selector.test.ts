@@ -289,7 +289,7 @@ describe("taste (owner 2026-11-05: whole, refined objects over small Egyptian pi
   it("boosts pottery and Edo/Benin rows at pick time, and nothing else", () => {
     const w = (r: IndexRow) => rowWeight(r, [], {}, taste);
     expect(w(row(1, "met", "sculpture"))).toBe(90);
-    expect(w({ ...row(2, "met", "other"), objectClass: "pottery", score: 60 })).toBe(120);
+    expect(w({ ...row(2, "met", "other"), objectClass: "pottery", score: 60 })).toBe(60 * taste.class_boost!.pottery!);   // 75: pottery sits just below sculpture (owner 2026-11-29)
     expect(w(row(3, "met", "sculpture", "sub-saharan", "Edo peoples"))).toBe(90 * 12);
     expect(w(row(4, "cleveland", "sculpture", "sub-saharan", "Nigeria, Benin Kingdom, Ẹdo peoples"))).toBe(90 * 12);
     expect(w(row(5, "mia", "sculpture", "sub-saharan", "Bedouin"))).toBe(90);

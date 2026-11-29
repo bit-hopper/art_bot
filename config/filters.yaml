@@ -10,7 +10,7 @@ profiles:
     # Owner 2026-11-05: more objects that awe (whole decorated pottery, cast Benin works), fewer small Egyptian pieces that are
     # mostly corroded or remains of something larger. Applied when a post is picked; the material rules read the `medium` each index row carries.
     taste:
-      class_boost: { pottery: 2, other: 0.5 }
+      class_boost: { pottery: 1.25, other: 0.5 }   # pottery 2 -> 1.25 on 2026-11-29: at 2 it out-weighed sculpture (120 v 90); now 75, with the 15% class cap as a backstop
       culture_boost: { terms: [edo, ẹdo, benin, ife], factor: 12 }   # 776 tagged rows (SMB's Benin works included): about 14% of draws at 8, about 19% at 12
       heritage_boost:           # owner 2026-11-29: the wider Africana record. Matched on the index row's culture (whole words only: "Somali" is not "Mali"); also spares these records the Egypt-only period and subject rules
         factor: 12              # same as Benin; only ~184 index rows carry a matching culture today (about 1.5% of draws), SMB's Nubien and Mali rows join after the next index build
