@@ -404,13 +404,16 @@ describe("selection summary (how often a stale index row is picked and refused)"
       { key: "louvre:cl2", outcome: "denied", detail: "manual override louvre:cl2" },
       { key: "smb:5", outcome: "denied", detail: "image looks corroded, fragmentary or like a catalogue shot (score 0.80)" },
       { key: "smb:6", outcome: "denied", detail: "dated 1985, after 1956" },
-      { key: "met:7", outcome: "low-interest", detail: "amulet" },
-      { key: "met:8", outcome: "picked" },
+      { key: "met:7", outcome: "low-interest", detail: "amulet", objectClass: "other-carved-cast" },
+      { key: "met:8", outcome: "picked", objectClass: "pottery" },
+      { key: "met:9", outcome: "low-interest", detail: "shabti", objectClass: "sculpture" },
+      { key: "met:10", outcome: "low-interest", detail: "figurine", objectClass: "sculpture" },
     ]);
-    expect(s.attempts).toBe(6);
-    expect(s.outcomes).toEqual({ denied: 4, "low-interest": 1, picked: 1 });
+    expect(s.attempts).toBe(8);
+    expect(s.outcomes).toEqual({ denied: 4, "low-interest": 3, picked: 1 });
+    expect(s.by_class).toEqual({ "other-carved-cast": { "low-interest": 1 }, pottery: { picked: 1 }, sculpture: { "low-interest": 2 } });   // attempts with no class are left out
     expect(s.denied_by_source).toEqual({ louvre: 2, smb: 2 });
     expect(s.denied_by_kind).toEqual({ explicit: 1, "manual-key": 1, "image-check": 1, date: 1 });
-    expect(summariseAttempts([])).toEqual({ attempts: 0, outcomes: {}, denied_by_source: {}, denied_by_kind: {} });
+    expect(summariseAttempts([])).toEqual({ attempts: 0, outcomes: {}, denied_by_source: {}, denied_by_kind: {}, by_class: {} });
   });
 });

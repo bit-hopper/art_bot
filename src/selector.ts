@@ -121,20 +121,26 @@ const DENIAL_KINDS: Array<[RegExp, string]> = [
 /**
  * One line of counts for a run's attempts, so how often a stale index row is picked and then refused (the Louvre index keeps rows
  * cached before a filter existed) can be read from the logs: `denied_by_source` and `denied_by_kind` say where and why.
+ * `by_class` (owner 2026-11-29) counts each outcome per object class, so a class the post-fetch filters thin (or spare) shows up.
  */
 export function summariseAttempts(attempts: Attempt[]) {
   const outcomes: Record<string, number> = {};
   const deniedBySource: Record<string, number> = {};
   const deniedByKind: Record<string, number> = {};
+  const byClass: Record<string, Record<string, number>> = {};
   for (const a of attempts) {
     outcomes[a.outcome] = (outcomes[a.outcome] ?? 0) + 1;
+    if (a.objectClass) {
+      const c = (byClass[a.objectClass] ??= {});
+      c[a.outcome] = (c[a.outcome] ?? 0) + 1;
+    }
     if (a.outcome !== "denied") continue;
     const source = a.key.slice(0, a.key.indexOf(":"));
     const kind = DENIAL_KINDS.find(([re]) => re.test(a.detail ?? ""))?.[1] ?? "other";
     deniedBySource[source] = (deniedBySource[source] ?? 0) + 1;
     deniedByKind[kind] = (deniedByKind[kind] ?? 0) + 1;
   }
-  return { attempts: attempts.length, outcomes, denied_by_source: deniedBySource, denied_by_kind: deniedByKind };
+  return { attempts: attempts.length, outcomes, denied_by_source: deniedBySource, denied_by_kind: deniedByKind, by_class: byClass };
 }
 
 /** Postable classes that have index rows but none left after removing already-posted keys (spec 5.2 step 5). */
@@ -150,6 +156,8 @@ export function exhaustedTiers(rows: IndexRow[], ledger: Ledger, profile: Filter
 
 export interface Attempt {
   key: string;
+  /** The index row's class, for the per-class counts in the run summary. */
+  objectClass?: ObjectClass;
   outcome: "picked" | "fetch-failed" | "image-failed" | "duplicate" | "no-image" | "culture-repeat" | "denied" | "low-interest";
   detail?: string;
 }
@@ -215,10 +223,10 @@ export async function selectArtwork<P = undefined>(d: SelectorDeps<P>): Promise<
     try {
       artwork = await d.fetch(row);
     } catch (e) {
-      attempts.push({ key: row.key, outcome: "fetch-failed", detail: String(e instanceof Error ? e.message : e) });
+      attempts.push({ key: row.key, objectClass: row.objectClass, outcome: "fetch-failed", detail: String(e instanceof Error ? e.message : e) });
       continue;
     }
-    const reject = (outcome: Attempt["outcome"], detail?: string) => attempts.push({ key: row.key, outcome, detail });
+    const reject = (outcome: Attempt["outcome"], detail?: string) => attempts.push({ key: row.key, objectClass: row.objectClass, outcome, detail });
     if (d.ledger.isDuplicate(artwork)) { reject("duplicate"); continue; }
     if (!artwork.imageUrl || artwork.rightsStatus === "blocked") { reject("no-image"); continue; }
     if (cultureRepeats(artwork.culture, recent2)) { reject("culture-repeat", artwork.culture ?? undefined); continue; }
@@ -243,7 +251,7 @@ export async function selectArtwork<P = undefined>(d: SelectorDeps<P>): Promise<
     const imageDenied = d.checkImage ? await d.checkImage(artwork, prepared) : null;
     if (imageDenied) { reject("denied", imageDenied); continue; }
 
-    attempts.push({ key: row.key, outcome: "picked" });
+    attempts.push({ key: row.key, objectClass: row.objectClass, outcome: "picked" });
     return { ok: true, artwork, row, prepared, attempts, exhaustedTiers: tiers, maskDue: due };
   }
   return { ok: false, reason: "ATTEMPTS_EXHAUSTED", attempts, exhaustedTiers: tiers };
