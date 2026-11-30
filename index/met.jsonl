@@ -12698,7 +12698,6 @@
 {"key":"met:569704","source":"met","sourceObjectId":"569704","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":90}
 {"key":"met:570206","source":"met","sourceObjectId":"570206","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze or cupreous alloy, vitreous inlay","score":90}
 {"key":"met:570212","source":"met","sourceObjectId":"570212","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"cupreous alloy","score":90}
-{"key":"met:570214","source":"met","sourceObjectId":"570214","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:570235","source":"met","sourceObjectId":"570235","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Shell","score":10}
 {"key":"met:570248","source":"met","sourceObjectId":"570248","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Soapstone","score":90}
 {"key":"met:570306","source":"met","sourceObjectId":"570306","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
@@ -13377,6 +13376,7 @@
 {"key":"met:570209","source":"met","sourceObjectId":"570209","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bronze or cupreous alloy","score":10}
 {"key":"met:570210","source":"met","sourceObjectId":"570210","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:570211","source":"met","sourceObjectId":"570211","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:570214","source":"met","sourceObjectId":"570214","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:570215","source":"met","sourceObjectId":"570215","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
 {"key":"met:570216","source":"met","sourceObjectId":"570216","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:570217","source":"met","sourceObjectId":"570217","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
@@ -13405,7 +13405,6 @@
 {"key":"met:570271","source":"met","sourceObjectId":"570271","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bronze","score":10}
 {"key":"met:570272","source":"met","sourceObjectId":"570272","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bronze","score":10}
 {"key":"met:570273","source":"met","sourceObjectId":"570273","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bronze","score":10}
-{"key":"met:570279","source":"met","sourceObjectId":"570279","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Blue, yellow faience","score":90}
 {"key":"met:570286","source":"met","sourceObjectId":"570286","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:570287","source":"met","sourceObjectId":"570287","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Hematite? basalt?","score":90}
 {"key":"met:570288","source":"met","sourceObjectId":"570288","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
@@ -13683,6 +13682,7 @@
 {"key":"met:569666","source":"met","sourceObjectId":"569666","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery, ink","score":10}
 {"key":"met:569667","source":"met","sourceObjectId":"569667","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery, ink","score":10}
 {"key":"met:570195","source":"met","sourceObjectId":"570195","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gilt glass","score":40}
+{"key":"met:570279","source":"met","sourceObjectId":"570279","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Blue, yellow faience","score":90}
 {"key":"met:570294","source":"met","sourceObjectId":"570294","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:570299","source":"met","sourceObjectId":"570299","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Feldspar","score":40}
 {"key":"met:570304","source":"met","sourceObjectId":"570304","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
