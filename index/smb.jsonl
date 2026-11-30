@@ -11388,7 +11388,6 @@
 {"key":"smb:834472","source":"smb","sourceObjectId":"834472","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:834465","source":"smb","sourceObjectId":"834465","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:834458","source":"smb","sourceObjectId":"834458","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:834624","source":"smb","sourceObjectId":"834624","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1079257","source":"smb","sourceObjectId":"1079257","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1079255","source":"smb","sourceObjectId":"1079255","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Leder","score":10}
 {"key":"smb:1079258","source":"smb","sourceObjectId":"1079258","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
@@ -11577,8 +11576,6 @@
 {"key":"smb:1553801","source":"smb","sourceObjectId":"1553801","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1553831","source":"smb","sourceObjectId":"1553831","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1553795","source":"smb","sourceObjectId":"1553795","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
-{"key":"smb:1616781","source":"smb","sourceObjectId":"1616781","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:1616780","source":"smb","sourceObjectId":"1616780","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1621748","source":"smb","sourceObjectId":"1621748","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1620863","source":"smb","sourceObjectId":"1620863","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":3}
 {"key":"smb:1620784","source":"smb","sourceObjectId":"1620784","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
@@ -11732,7 +11729,6 @@
 {"key":"smb:1582025","source":"smb","sourceObjectId":"1582025","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1581885","source":"smb","sourceObjectId":"1581885","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1604416","source":"smb","sourceObjectId":"1604416","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:1616782","source":"smb","sourceObjectId":"1616782","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1615600","source":"smb","sourceObjectId":"1615600","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pergament","score":10}
 {"key":"smb:1533148","source":"smb","sourceObjectId":"1533148","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1533967","source":"smb","sourceObjectId":"1533967","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
@@ -12060,15 +12056,6 @@
 {"key":"smb:2287107","source":"smb","sourceObjectId":"2287107","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:2287117","source":"smb","sourceObjectId":"2287117","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:2287126","source":"smb","sourceObjectId":"2287126","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:2288692","source":"smb","sourceObjectId":"2288692","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:2288694","source":"smb","sourceObjectId":"2288694","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:2288701","source":"smb","sourceObjectId":"2288701","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:2288695","source":"smb","sourceObjectId":"2288695","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:2288700","source":"smb","sourceObjectId":"2288700","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:2288698","source":"smb","sourceObjectId":"2288698","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:2288697","source":"smb","sourceObjectId":"2288697","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:2288702","source":"smb","sourceObjectId":"2288702","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:2288703","source":"smb","sourceObjectId":"2288703","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1938237","source":"smb","sourceObjectId":"1938237","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1945029","source":"smb","sourceObjectId":"1945029","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1945025","source":"smb","sourceObjectId":"1945025","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
@@ -12394,7 +12381,6 @@
 {"key":"smb:1586210","source":"smb","sourceObjectId":"1586210","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1586213","source":"smb","sourceObjectId":"1586213","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1586203","source":"smb","sourceObjectId":"1586203","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:1586298","source":"smb","sourceObjectId":"1586298","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1586306","source":"smb","sourceObjectId":"1586306","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1586305","source":"smb","sourceObjectId":"1586305","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1586376","source":"smb","sourceObjectId":"1586376","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
@@ -12582,7 +12568,6 @@
 {"key":"smb:3943846","source":"smb","sourceObjectId":"3943846","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:3943848","source":"smb","sourceObjectId":"3943848","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1586228","source":"smb","sourceObjectId":"1586228","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:823509","source":"smb","sourceObjectId":"823509","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:592882","source":"smb","sourceObjectId":"592882","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
 {"key":"smb:763287","source":"smb","sourceObjectId":"763287","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:606602","source":"smb","sourceObjectId":"606602","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
@@ -12618,10 +12603,8 @@
 {"key":"smb:606961","source":"smb","sourceObjectId":"606961","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein","score":10}
 {"key":"smb:607029","source":"smb","sourceObjectId":"607029","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
 {"key":"smb:606365","source":"smb","sourceObjectId":"606365","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"smb:607111","source":"smb","sourceObjectId":"607111","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:2318862","source":"smb","sourceObjectId":"2318862","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1586205","source":"smb","sourceObjectId":"1586205","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:823546","source":"smb","sourceObjectId":"823546","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1388693","source":"smb","sourceObjectId":"1388693","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:757404","source":"smb","sourceObjectId":"757404","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:606779","source":"smb","sourceObjectId":"606779","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze","score":90}
@@ -12636,14 +12619,31 @@
 {"key":"smb:601115","source":"smb","sourceObjectId":"601115","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
 {"key":"smb:601117","source":"smb","sourceObjectId":"601117","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
 {"key":"smb:601118","source":"smb","sourceObjectId":"601118","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
+{"key":"smb:823546","source":"smb","sourceObjectId":"823546","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:598797","source":"smb","sourceObjectId":"598797","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
+{"key":"smb:594318","source":"smb","sourceObjectId":"594318","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
+{"key":"smb:606768","source":"smb","sourceObjectId":"606768","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze","score":90}
 {"key":"smb:756560","source":"smb","sourceObjectId":"756560","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze","score":90}
+{"key":"smb:607111","source":"smb","sourceObjectId":"607111","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:591070","source":"smb","sourceObjectId":"591070","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Stein","score":40}
 {"key":"smb:590119","source":"smb","sourceObjectId":"590119","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze","score":90}
 {"key":"smb:591067","source":"smb","sourceObjectId":"591067","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:769093","source":"smb","sourceObjectId":"769093","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
-{"key":"smb:598797","source":"smb","sourceObjectId":"598797","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
-{"key":"smb:606768","source":"smb","sourceObjectId":"606768","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze","score":90}
-{"key":"smb:594318","source":"smb","sourceObjectId":"594318","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
+{"key":"smb:1616780","source":"smb","sourceObjectId":"1616780","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:834624","source":"smb","sourceObjectId":"834624","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:1616781","source":"smb","sourceObjectId":"1616781","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:1616782","source":"smb","sourceObjectId":"1616782","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:2288692","source":"smb","sourceObjectId":"2288692","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:2288694","source":"smb","sourceObjectId":"2288694","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:2288695","source":"smb","sourceObjectId":"2288695","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:2288697","source":"smb","sourceObjectId":"2288697","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:2288698","source":"smb","sourceObjectId":"2288698","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:2288700","source":"smb","sourceObjectId":"2288700","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:2288701","source":"smb","sourceObjectId":"2288701","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:2288702","source":"smb","sourceObjectId":"2288702","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:2288703","source":"smb","sourceObjectId":"2288703","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:823509","source":"smb","sourceObjectId":"823509","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:1586298","source":"smb","sourceObjectId":"1586298","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1525260","source":"smb","sourceObjectId":"1525260","objectClass":"other","regionGroup":"north-africa","culture":null,"score":10}
 {"key":"smb:1527911","source":"smb","sourceObjectId":"1527911","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Leder","score":10}
 {"key":"smb:2009547","source":"smb","sourceObjectId":"2009547","objectClass":"other","regionGroup":"north-africa","culture":null,"score":10}
