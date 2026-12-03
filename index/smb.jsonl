@@ -255,7 +255,6 @@
 {"key":"smb:219690","source":"smb","sourceObjectId":"219690","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:216393","source":"smb","sourceObjectId":"216393","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:216375","source":"smb","sourceObjectId":"216375","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","score":10}
-{"key":"smb:216391","source":"smb","sourceObjectId":"216391","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:216392","source":"smb","sourceObjectId":"216392","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:212059","source":"smb","sourceObjectId":"212059","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"score":90}
 {"key":"smb:212121","source":"smb","sourceObjectId":"212121","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"medium":"Textil","score":90}
@@ -530,6 +529,7 @@
 {"key":"smb:3816803","source":"smb","sourceObjectId":"3816803","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Fell; Pflanzenfaser","score":10}
 {"key":"smb:1501945","source":"smb","sourceObjectId":"1501945","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"medium":"Fell; Pflanzenfaser","score":60}
 {"key":"smb:1501949","source":"smb","sourceObjectId":"1501949","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":60}
+{"key":"smb:216391","source":"smb","sourceObjectId":"216391","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:258262","source":"smb","sourceObjectId":"258262","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:212624","source":"smb","sourceObjectId":"212624","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:212796","source":"smb","sourceObjectId":"212796","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
@@ -1442,7 +1442,6 @@
 {"key":"smb:837396","source":"smb","sourceObjectId":"837396","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Stein","score":10}
 {"key":"smb:837400","source":"smb","sourceObjectId":"837400","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Stein","score":10}
 {"key":"smb:1397910","source":"smb","sourceObjectId":"1397910","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
-{"key":"smb:1436433","source":"smb","sourceObjectId":"1436433","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1435183","source":"smb","sourceObjectId":"1435183","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:1449070","source":"smb","sourceObjectId":"1449070","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":70}
 {"key":"smb:1449139","source":"smb","sourceObjectId":"1449139","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser","score":10}
@@ -1514,6 +1513,7 @@
 {"key":"smb:1437809","source":"smb","sourceObjectId":"1437809","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:1437807","source":"smb","sourceObjectId":"1437807","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:3812814","source":"smb","sourceObjectId":"3812814","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
+{"key":"smb:1436433","source":"smb","sourceObjectId":"1436433","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:258261","source":"smb","sourceObjectId":"258261","objectClass":"other","regionGroup":"sub-saharan","culture":"Mali","score":10}
 {"key":"smb:258351","source":"smb","sourceObjectId":"258351","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:258033","source":"smb","sourceObjectId":"258033","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Haut","score":70}
@@ -1645,7 +1645,6 @@
 {"key":"smb:835175","source":"smb","sourceObjectId":"835175","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1406885","source":"smb","sourceObjectId":"1406885","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:1507893","source":"smb","sourceObjectId":"1507893","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Kupfer; Leder; Textil","score":40}
-{"key":"smb:1507907","source":"smb","sourceObjectId":"1507907","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1507942","source":"smb","sourceObjectId":"1507942","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:1508046","source":"smb","sourceObjectId":"1508046","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:1508072","source":"smb","sourceObjectId":"1508072","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
@@ -1671,7 +1670,6 @@
 {"key":"smb:1449052","source":"smb","sourceObjectId":"1449052","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Stein; Leder; Pflanzenfaser","score":40}
 {"key":"smb:1501870","source":"smb","sourceObjectId":"1501870","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:1499692","source":"smb","sourceObjectId":"1499692","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:1504050","source":"smb","sourceObjectId":"1504050","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
 {"key":"smb:1432464","source":"smb","sourceObjectId":"1432464","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":40}
 {"key":"smb:1424337","source":"smb","sourceObjectId":"1424337","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"score":60}
 {"key":"smb:1424354","source":"smb","sourceObjectId":"1424354","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"score":60}
@@ -1749,6 +1747,8 @@
 {"key":"smb:829058","source":"smb","sourceObjectId":"829058","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"score":60}
 {"key":"smb:1432495","source":"smb","sourceObjectId":"1432495","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:1538861","source":"smb","sourceObjectId":"1538861","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Fell","score":40}
+{"key":"smb:1507907","source":"smb","sourceObjectId":"1507907","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:1504050","source":"smb","sourceObjectId":"1504050","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
 {"key":"smb:212150","source":"smb","sourceObjectId":"212150","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:213992","source":"smb","sourceObjectId":"213992","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser","score":100}
 {"key":"smb:218363","source":"smb","sourceObjectId":"218363","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","score":70}
@@ -2020,8 +2020,8 @@
 {"key":"smb:203184","source":"smb","sourceObjectId":"203184","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:203185","source":"smb","sourceObjectId":"203185","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:2562346","source":"smb","sourceObjectId":"2562346","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
-{"key":"smb:1425283","source":"smb","sourceObjectId":"1425283","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser","score":40}
 {"key":"smb:1426615","source":"smb","sourceObjectId":"1426615","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
+{"key":"smb:1425283","source":"smb","sourceObjectId":"1425283","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser","score":40}
 {"key":"smb:258256","source":"smb","sourceObjectId":"258256","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:500505","source":"smb","sourceObjectId":"500505","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"score":100}
 {"key":"smb:212228","source":"smb","sourceObjectId":"212228","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"score":90}
@@ -2318,7 +2318,6 @@
 {"key":"smb:815123","source":"smb","sourceObjectId":"815123","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:815136","source":"smb","sourceObjectId":"815136","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:815127","source":"smb","sourceObjectId":"815127","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
-{"key":"smb:825059","source":"smb","sourceObjectId":"825059","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:822606","source":"smb","sourceObjectId":"822606","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:817604","source":"smb","sourceObjectId":"817604","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":10}
 {"key":"smb:817715","source":"smb","sourceObjectId":"817715","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":100}
@@ -2414,7 +2413,6 @@
 {"key":"smb:737573","source":"smb","sourceObjectId":"737573","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:737588","source":"smb","sourceObjectId":"737588","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":10}
 {"key":"smb:737576","source":"smb","sourceObjectId":"737576","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:737581","source":"smb","sourceObjectId":"737581","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:737608","source":"smb","sourceObjectId":"737608","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:737611","source":"smb","sourceObjectId":"737611","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:737617","source":"smb","sourceObjectId":"737617","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
@@ -2600,7 +2598,6 @@
 {"key":"smb:994092","source":"smb","sourceObjectId":"994092","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:995155","source":"smb","sourceObjectId":"995155","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:995151","source":"smb","sourceObjectId":"995151","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:993069","source":"smb","sourceObjectId":"993069","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:992998","source":"smb","sourceObjectId":"992998","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:992993","source":"smb","sourceObjectId":"992993","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"score":100}
 {"key":"smb:992974","source":"smb","sourceObjectId":"992974","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
@@ -2763,12 +2760,10 @@
 {"key":"smb:737901","source":"smb","sourceObjectId":"737901","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:737894","source":"smb","sourceObjectId":"737894","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:737896","source":"smb","sourceObjectId":"737896","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:737910","source":"smb","sourceObjectId":"737910","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":40}
 {"key":"smb:741888","source":"smb","sourceObjectId":"741888","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"medium":"Fell; Pflanzenfaser","score":100}
 {"key":"smb:741885","source":"smb","sourceObjectId":"741885","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Fell; Pflanzenfaser","score":70}
 {"key":"smb:741929","source":"smb","sourceObjectId":"741929","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:741894","source":"smb","sourceObjectId":"741894","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:741933","source":"smb","sourceObjectId":"741933","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:741946","source":"smb","sourceObjectId":"741946","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:741947","source":"smb","sourceObjectId":"741947","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:741945","source":"smb","sourceObjectId":"741945","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
@@ -2861,7 +2856,6 @@
 {"key":"smb:1288489","source":"smb","sourceObjectId":"1288489","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing; Textil","score":40}
 {"key":"smb:1288445","source":"smb","sourceObjectId":"1288445","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Textil","score":40}
 {"key":"smb:1288446","source":"smb","sourceObjectId":"1288446","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:1289683","source":"smb","sourceObjectId":"1289683","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1289685","source":"smb","sourceObjectId":"1289685","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"score":60}
 {"key":"smb:1289686","source":"smb","sourceObjectId":"1289686","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","score":70}
 {"key":"smb:1289687","source":"smb","sourceObjectId":"1289687","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Bronze; Leder; Gras","score":10}
@@ -2910,7 +2904,6 @@
 {"key":"smb:1445769","source":"smb","sourceObjectId":"1445769","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","score":70}
 {"key":"smb:1512479","source":"smb","sourceObjectId":"1512479","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"score":60}
 {"key":"smb:1512040","source":"smb","sourceObjectId":"1512040","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:1512037","source":"smb","sourceObjectId":"1512037","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1512154","source":"smb","sourceObjectId":"1512154","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser; Raphia","score":70}
 {"key":"smb:1512494","source":"smb","sourceObjectId":"1512494","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:1512539","source":"smb","sourceObjectId":"1512539","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
@@ -3199,7 +3192,6 @@
 {"key":"smb:1477420","source":"smb","sourceObjectId":"1477420","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1477395","source":"smb","sourceObjectId":"1477395","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":40}
 {"key":"smb:1477356","source":"smb","sourceObjectId":"1477356","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
-{"key":"smb:1477848","source":"smb","sourceObjectId":"1477848","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser","score":40}
 {"key":"smb:1477847","source":"smb","sourceObjectId":"1477847","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1485525","source":"smb","sourceObjectId":"1485525","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:1485575","source":"smb","sourceObjectId":"1485575","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":40}
@@ -3226,8 +3218,6 @@
 {"key":"smb:1530557","source":"smb","sourceObjectId":"1530557","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":40}
 {"key":"smb:1544376","source":"smb","sourceObjectId":"1544376","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:1544397","source":"smb","sourceObjectId":"1544397","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:1553917","source":"smb","sourceObjectId":"1553917","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:1553915","source":"smb","sourceObjectId":"1553915","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1554036","source":"smb","sourceObjectId":"1554036","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1554075","source":"smb","sourceObjectId":"1554075","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1554104","source":"smb","sourceObjectId":"1554104","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
@@ -3317,7 +3307,6 @@
 {"key":"smb:1575850","source":"smb","sourceObjectId":"1575850","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:1575899","source":"smb","sourceObjectId":"1575899","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:1572482","source":"smb","sourceObjectId":"1572482","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
-{"key":"smb:1572547","source":"smb","sourceObjectId":"1572547","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
 {"key":"smb:1602826","source":"smb","sourceObjectId":"1602826","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:1602877","source":"smb","sourceObjectId":"1602877","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:1602880","source":"smb","sourceObjectId":"1602880","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
@@ -3448,8 +3437,6 @@
 {"key":"smb:2041046","source":"smb","sourceObjectId":"2041046","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:2040924","source":"smb","sourceObjectId":"2040924","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Fell","score":10}
 {"key":"smb:2040933","source":"smb","sourceObjectId":"2040933","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Messing; Pflanzenfaser","score":70}
-{"key":"smb:2039599","source":"smb","sourceObjectId":"2039599","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:2039617","source":"smb","sourceObjectId":"2039617","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":40}
 {"key":"smb:2039741","source":"smb","sourceObjectId":"2039741","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:2044251","source":"smb","sourceObjectId":"2044251","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:2044249","source":"smb","sourceObjectId":"2044249","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
@@ -3532,7 +3519,6 @@
 {"key":"smb:1965205","source":"smb","sourceObjectId":"1965205","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":10}
 {"key":"smb:1965211","source":"smb","sourceObjectId":"1965211","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Haut; Textil","score":40}
 {"key":"smb:1965313","source":"smb","sourceObjectId":"1965313","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
-{"key":"smb:2041521","source":"smb","sourceObjectId":"2041521","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Fell; Pflanzenfaser; Textil","score":40}
 {"key":"smb:2043369","source":"smb","sourceObjectId":"2043369","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:2043393","source":"smb","sourceObjectId":"2043393","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:2293859","source":"smb","sourceObjectId":"2293859","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Raphia","score":10}
@@ -3623,7 +3609,6 @@
 {"key":"smb:1541147","source":"smb","sourceObjectId":"1541147","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1545923","source":"smb","sourceObjectId":"1545923","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:1546121","source":"smb","sourceObjectId":"1546121","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Raphia","score":10}
-{"key":"smb:1546182","source":"smb","sourceObjectId":"1546182","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1546287","source":"smb","sourceObjectId":"1546287","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","score":70}
 {"key":"smb:1546292","source":"smb","sourceObjectId":"1546292","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1546486","source":"smb","sourceObjectId":"1546486","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
@@ -3651,7 +3636,6 @@
 {"key":"smb:1553341","source":"smb","sourceObjectId":"1553341","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:1553591","source":"smb","sourceObjectId":"1553591","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:1553166","source":"smb","sourceObjectId":"1553166","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein; Leder","score":70}
-{"key":"smb:1545283","source":"smb","sourceObjectId":"1545283","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1545243","source":"smb","sourceObjectId":"1545243","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":70}
 {"key":"smb:1545729","source":"smb","sourceObjectId":"1545729","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:1545773","source":"smb","sourceObjectId":"1545773","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
@@ -4202,23 +4186,11 @@
 {"key":"smb:1543541","source":"smb","sourceObjectId":"1543541","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:1543600","source":"smb","sourceObjectId":"1543600","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:213825","source":"smb","sourceObjectId":"213825","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":90}
-{"key":"smb:1486253","source":"smb","sourceObjectId":"1486253","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":40}
 {"key":"smb:1035394","source":"smb","sourceObjectId":"1035394","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Fell; Pflanzenfaser; Textil","score":40}
-{"key":"smb:1512162","source":"smb","sourceObjectId":"1512162","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:221821","source":"smb","sourceObjectId":"221821","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Baumwolle","score":40}
-{"key":"smb:737590","source":"smb","sourceObjectId":"737590","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Kupfer; Pflanzenfaser","score":40}
 {"key":"smb:3578469","source":"smb","sourceObjectId":"3578469","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:738296","source":"smb","sourceObjectId":"738296","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:737462","source":"smb","sourceObjectId":"737462","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:3578481","source":"smb","sourceObjectId":"3578481","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Kupfer","score":40}
-{"key":"smb:1513854","source":"smb","sourceObjectId":"1513854","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:1508497","source":"smb","sourceObjectId":"1508497","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Fell","score":40}
-{"key":"smb:2039420","source":"smb","sourceObjectId":"2039420","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","score":40}
-{"key":"smb:2039392","source":"smb","sourceObjectId":"2039392","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:2039414","source":"smb","sourceObjectId":"2039414","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:1508443","source":"smb","sourceObjectId":"1508443","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:2039398","source":"smb","sourceObjectId":"2039398","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:2039422","source":"smb","sourceObjectId":"2039422","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:993057","source":"smb","sourceObjectId":"993057","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:741907","source":"smb","sourceObjectId":"741907","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","score":10}
 {"key":"smb:1545400","source":"smb","sourceObjectId":"1545400","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
@@ -4226,6 +4198,34 @@
 {"key":"smb:3812678","source":"smb","sourceObjectId":"3812678","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:3822526","source":"smb","sourceObjectId":"3822526","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
 {"key":"smb:3822519","source":"smb","sourceObjectId":"3822519","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":10}
+{"key":"smb:993069","source":"smb","sourceObjectId":"993069","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
+{"key":"smb:741933","source":"smb","sourceObjectId":"741933","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
+{"key":"smb:221821","source":"smb","sourceObjectId":"221821","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Baumwolle","score":40}
+{"key":"smb:1486253","source":"smb","sourceObjectId":"1486253","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":40}
+{"key":"smb:737590","source":"smb","sourceObjectId":"737590","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Kupfer; Pflanzenfaser","score":40}
+{"key":"smb:1512162","source":"smb","sourceObjectId":"1512162","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:1513854","source":"smb","sourceObjectId":"1513854","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:1508497","source":"smb","sourceObjectId":"1508497","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Fell","score":40}
+{"key":"smb:2039398","source":"smb","sourceObjectId":"2039398","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:2039422","source":"smb","sourceObjectId":"2039422","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:2039420","source":"smb","sourceObjectId":"2039420","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","score":40}
+{"key":"smb:2039392","source":"smb","sourceObjectId":"2039392","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:2039414","source":"smb","sourceObjectId":"2039414","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:1508443","source":"smb","sourceObjectId":"1508443","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:1545283","source":"smb","sourceObjectId":"1545283","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:1572547","source":"smb","sourceObjectId":"1572547","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
+{"key":"smb:1477848","source":"smb","sourceObjectId":"1477848","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser","score":40}
+{"key":"smb:1553917","source":"smb","sourceObjectId":"1553917","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:1553915","source":"smb","sourceObjectId":"1553915","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:1289683","source":"smb","sourceObjectId":"1289683","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:1546182","source":"smb","sourceObjectId":"1546182","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:2039617","source":"smb","sourceObjectId":"2039617","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":40}
+{"key":"smb:2039599","source":"smb","sourceObjectId":"2039599","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:825059","source":"smb","sourceObjectId":"825059","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:737910","source":"smb","sourceObjectId":"737910","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":40}
+{"key":"smb:737581","source":"smb","sourceObjectId":"737581","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:2041521","source":"smb","sourceObjectId":"2041521","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Fell; Pflanzenfaser; Textil","score":40}
+{"key":"smb:1512037","source":"smb","sourceObjectId":"1512037","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:243678","source":"smb","sourceObjectId":"243678","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:2323715","source":"smb","sourceObjectId":"2323715","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:257968","source":"smb","sourceObjectId":"257968","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":70}
@@ -6554,7 +6554,6 @@
 {"key":"smb:221914","source":"smb","sourceObjectId":"221914","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Baumwolle","score":10}
 {"key":"smb:218890","source":"smb","sourceObjectId":"218890","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"score":90}
 {"key":"smb:218901","source":"smb","sourceObjectId":"218901","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"score":100}
-{"key":"smb:219416","source":"smb","sourceObjectId":"219416","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
 {"key":"smb:219888","source":"smb","sourceObjectId":"219888","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"score":90}
 {"key":"smb:215604","source":"smb","sourceObjectId":"215604","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser; Baumwolle","score":100}
 {"key":"smb:215545","source":"smb","sourceObjectId":"215545","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
@@ -6749,7 +6748,6 @@
 {"key":"smb:828754","source":"smb","sourceObjectId":"828754","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Kupfer","score":40}
 {"key":"smb:828755","source":"smb","sourceObjectId":"828755","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":40}
 {"key":"smb:827011","source":"smb","sourceObjectId":"827011","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing; Kupfer","score":40}
-{"key":"smb:827020","source":"smb","sourceObjectId":"827020","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
 {"key":"smb:827132","source":"smb","sourceObjectId":"827132","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Bronze","score":40}
 {"key":"smb:827235","source":"smb","sourceObjectId":"827235","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":90}
 {"key":"smb:827234","source":"smb","sourceObjectId":"827234","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":10}
@@ -6794,10 +6792,8 @@
 {"key":"smb:738037","source":"smb","sourceObjectId":"738037","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":40}
 {"key":"smb:848036","source":"smb","sourceObjectId":"848036","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"score":100}
 {"key":"smb:841037","source":"smb","sourceObjectId":"841037","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Baumwolle","score":10}
-{"key":"smb:837541","source":"smb","sourceObjectId":"837541","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":40}
 {"key":"smb:841234","source":"smb","sourceObjectId":"841234","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:841732","source":"smb","sourceObjectId":"841732","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:838117","source":"smb","sourceObjectId":"838117","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
 {"key":"smb:838572","source":"smb","sourceObjectId":"838572","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:838574","source":"smb","sourceObjectId":"838574","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:838570","source":"smb","sourceObjectId":"838570","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
@@ -6805,7 +6801,6 @@
 {"key":"smb:838661","source":"smb","sourceObjectId":"838661","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:847447","source":"smb","sourceObjectId":"847447","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"score":90}
 {"key":"smb:849318","source":"smb","sourceObjectId":"849318","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:813104","source":"smb","sourceObjectId":"813104","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:828933","source":"smb","sourceObjectId":"828933","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:828932","source":"smb","sourceObjectId":"828932","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":40}
 {"key":"smb:828930","source":"smb","sourceObjectId":"828930","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":10}
@@ -6852,7 +6847,6 @@
 {"key":"smb:1414677","source":"smb","sourceObjectId":"1414677","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"score":100}
 {"key":"smb:1414838","source":"smb","sourceObjectId":"1414838","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"medium":"Textil","score":90}
 {"key":"smb:1425463","source":"smb","sourceObjectId":"1425463","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":70}
-{"key":"smb:1427170","source":"smb","sourceObjectId":"1427170","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser","score":40}
 {"key":"smb:1427563","source":"smb","sourceObjectId":"1427563","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein; Leder; Pflanzenfaser","score":40}
 {"key":"smb:1427742","source":"smb","sourceObjectId":"1427742","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser; Textil","score":40}
 {"key":"smb:1427887","source":"smb","sourceObjectId":"1427887","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
@@ -6979,7 +6973,6 @@
 {"key":"smb:2266001","source":"smb","sourceObjectId":"2266001","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:2262815","source":"smb","sourceObjectId":"2262815","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:2027358","source":"smb","sourceObjectId":"2027358","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
-{"key":"smb:2039612","source":"smb","sourceObjectId":"2039612","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing; Leder","score":40}
 {"key":"smb:2039176","source":"smb","sourceObjectId":"2039176","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":70}
 {"key":"smb:2275124","source":"smb","sourceObjectId":"2275124","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:2275118","source":"smb","sourceObjectId":"2275118","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
@@ -7002,8 +6995,6 @@
 {"key":"smb:2277270","source":"smb","sourceObjectId":"2277270","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:2277540","source":"smb","sourceObjectId":"2277540","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":60}
 {"key":"smb:2048782","source":"smb","sourceObjectId":"2048782","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"score":60}
-{"key":"smb:2041540","source":"smb","sourceObjectId":"2041540","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing; Leder","score":40}
-{"key":"smb:2041563","source":"smb","sourceObjectId":"2041563","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:2352792","source":"smb","sourceObjectId":"2352792","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:2338914","source":"smb","sourceObjectId":"2338914","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"score":90}
 {"key":"smb:2351309","source":"smb","sourceObjectId":"2351309","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"score":60}
@@ -7279,6 +7270,15 @@
 {"key":"smb:221695","source":"smb","sourceObjectId":"221695","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
 {"key":"smb:221694","source":"smb","sourceObjectId":"221694","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":10}
 {"key":"smb:1507972","source":"smb","sourceObjectId":"1507972","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
+{"key":"smb:827020","source":"smb","sourceObjectId":"827020","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
+{"key":"smb:2039612","source":"smb","sourceObjectId":"2039612","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing; Leder","score":40}
+{"key":"smb:837541","source":"smb","sourceObjectId":"837541","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":40}
+{"key":"smb:219416","source":"smb","sourceObjectId":"219416","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
+{"key":"smb:813104","source":"smb","sourceObjectId":"813104","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
+{"key":"smb:838117","source":"smb","sourceObjectId":"838117","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":40}
+{"key":"smb:1427170","source":"smb","sourceObjectId":"1427170","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser","score":40}
+{"key":"smb:2041540","source":"smb","sourceObjectId":"2041540","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Messing; Leder","score":40}
+{"key":"smb:2041563","source":"smb","sourceObjectId":"2041563","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:212846","source":"smb","sourceObjectId":"212846","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"score":40}
 {"key":"smb:213603","source":"smb","sourceObjectId":"213603","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"score":90}
 {"key":"smb:213605","source":"smb","sourceObjectId":"213605","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"medium":"Textil","score":90}
@@ -9761,7 +9761,6 @@
 {"key":"smb:1648248","source":"smb","sourceObjectId":"1648248","objectClass":"pottery","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":60}
 {"key":"smb:1652202","source":"smb","sourceObjectId":"1652202","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:1652233","source":"smb","sourceObjectId":"1652233","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Leder","score":10}
-{"key":"smb:1652439","source":"smb","sourceObjectId":"1652439","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser","score":10}
 {"key":"smb:2433325","source":"smb","sourceObjectId":"2433325","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":40}
 {"key":"smb:2431283","source":"smb","sourceObjectId":"2431283","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Baumwolle","score":40}
 {"key":"smb:3473474","source":"smb","sourceObjectId":"3473474","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein; Leder; Fell; Pflanzenfaser; Textil","score":70}
@@ -9837,6 +9836,7 @@
 {"key":"smb:3847452","source":"smb","sourceObjectId":"3847452","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:3847455","source":"smb","sourceObjectId":"3847455","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:3827481","source":"smb","sourceObjectId":"3827481","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
+{"key":"smb:1652439","source":"smb","sourceObjectId":"1652439","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Pflanzenfaser","score":10}
 {"key":"smb:584555","source":"smb","sourceObjectId":"584555","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","score":70}
 {"key":"smb:814703","source":"smb","sourceObjectId":"814703","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Fell","score":70}
 {"key":"smb:814849","source":"smb","sourceObjectId":"814849","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Leder; Fell","score":70}
@@ -14252,7 +14252,6 @@
 {"key":"smb:1756608","source":"smb","sourceObjectId":"1756608","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1756616","source":"smb","sourceObjectId":"1756616","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1724690","source":"smb","sourceObjectId":"1724690","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Kalkstein","score":90}
-{"key":"smb:1724694","source":"smb","sourceObjectId":"1724694","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:1724691","source":"smb","sourceObjectId":"1724691","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:1792974","source":"smb","sourceObjectId":"1792974","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Bronze","score":60}
 {"key":"smb:1792959","source":"smb","sourceObjectId":"1792959","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Bronze","score":60}
@@ -14416,6 +14415,7 @@
 {"key":"smb:1722923","source":"smb","sourceObjectId":"1722923","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
 {"key":"smb:1723073","source":"smb","sourceObjectId":"1723073","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:1442214","source":"smb","sourceObjectId":"1442214","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
+{"key":"smb:1724694","source":"smb","sourceObjectId":"1724694","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:2375451","source":"smb","sourceObjectId":"2375451","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":null,"score":40}
 {"key":"smb:2375452","source":"smb","sourceObjectId":"2375452","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":null,"score":40}
 {"key":"smb:2375472","source":"smb","sourceObjectId":"2375472","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":null,"score":40}
