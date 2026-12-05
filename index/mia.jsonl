@@ -173,8 +173,8 @@
 {"key":"mia:4264","source":"mia","sourceObjectId":"4264","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Mangbetu","medium":"Earthenware","score":60}
 {"key":"mia:4288","source":"mia","sourceObjectId":"4288","objectClass":"other","regionGroup":"sub-saharan","culture":"Zulu","medium":"Cotton and glass beads","score":10}
 {"key":"mia:4391","source":"mia","sourceObjectId":"4391","objectClass":"mask","regionGroup":"sub-saharan","culture":"Bamana","medium":"Wood and metal","score":100}
-{"key":"mia:4429","source":"mia","sourceObjectId":"4429","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Baule","medium":"Wood, iron, natural fibers","score":90}
 {"key":"mia:4450","source":"mia","sourceObjectId":"4450","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kongo","medium":"Brass","score":90}
+{"key":"mia:4429","source":"mia","sourceObjectId":"4429","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Baule","medium":"Wood, iron, natural fibers","score":90}
 {"key":"mia:4477","source":"mia","sourceObjectId":"4477","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Bronze","score":90}
 {"key":"mia:4476","source":"mia","sourceObjectId":"4476","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Ewe","medium":"Wood and pigment","score":90}
 {"key":"mia:4540","source":"mia","sourceObjectId":"4540","objectClass":"other","regionGroup":"north-africa","culture":"Zemmour","medium":"Wool, silk, cotton, glass beads, sequins, weft-faced brocade","score":10}
@@ -188,16 +188,16 @@
 {"key":"mia:5276","source":"mia","sourceObjectId":"5276","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"probably Fipa or Rungu","medium":"Wood, metal, beads","score":40}
 {"key":"mia:5275","source":"mia","sourceObjectId":"5275","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Pende","medium":"Wood and metal","score":40}
 {"key":"mia:5407","source":"mia","sourceObjectId":"5407","objectClass":"other","regionGroup":"sub-saharan","culture":"Ewe","medium":"Cotton, strip woven, supplementary weft patterning, weft face patterning","score":10}
+{"key":"mia:5428","source":"mia","sourceObjectId":"5428","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Raffia, resist dyed","score":10}
 {"key":"mia:5438","source":"mia","sourceObjectId":"5438","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Ait Jerrar Amazigh (Berber)","medium":"Silver, enamel, beads, amber","score":40}
 {"key":"mia:5436","source":"mia","sourceObjectId":"5436","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Ida ou Nadif Amazigh (Berber )","medium":"Silver, cotton, silk, enamel","score":40}
-{"key":"mia:5428","source":"mia","sourceObjectId":"5428","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Raffia, resist dyed","score":10}
 {"key":"mia:5757","source":"mia","sourceObjectId":"5757","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Gelatin silver print","score":10}
-{"key":"mia:5775","source":"mia","sourceObjectId":"5775","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Gurunsi","medium":"Bronze","score":40}
 {"key":"mia:5787","source":"mia","sourceObjectId":"5787","objectClass":"other","regionGroup":"north-africa","culture":"Beni Ourain Amazigh (Berber)","medium":"Cotton, linen, silk, wool, supplementary weft patterning","score":10}
-{"key":"mia:5865","source":"mia","sourceObjectId":"5865","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Luba","medium":"Terracotta, wire","score":60}
+{"key":"mia:5775","source":"mia","sourceObjectId":"5775","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Gurunsi","medium":"Bronze","score":40}
 {"key":"mia:5897","source":"mia","sourceObjectId":"5897","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Asante","medium":"Wood, metal, ribbon","score":90}
-{"key":"mia:5911","source":"mia","sourceObjectId":"5911","objectClass":"other","regionGroup":"sub-saharan","culture":"Ewe","medium":"Cotton, strip woven, supplementary weft patterning","score":10}
+{"key":"mia:5865","source":"mia","sourceObjectId":"5865","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Luba","medium":"Terracotta, wire","score":60}
 {"key":"mia:5895","source":"mia","sourceObjectId":"5895","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Lobi","medium":"Wood","score":90}
+{"key":"mia:5911","source":"mia","sourceObjectId":"5911","objectClass":"other","regionGroup":"sub-saharan","culture":"Ewe","medium":"Cotton, strip woven, supplementary weft patterning","score":10}
 {"key":"mia:5972","source":"mia","sourceObjectId":"5972","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Beta Israel (Falasha)","medium":"Silver, metal, string","score":40}
 {"key":"mia:5970","source":"mia","sourceObjectId":"5970","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Teke","medium":"Copper","score":40}
 {"key":"mia:8006","source":"mia","sourceObjectId":"8006","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Cotton, indigo tie-dye","score":10}
@@ -301,12 +301,12 @@
 {"key":"mia:55405","source":"mia","sourceObjectId":"55405","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Nok","medium":"Terra-cotta","score":90}
 {"key":"mia:60166","source":"mia","sourceObjectId":"60166","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Nok","medium":"Terra-cotta","score":90}
 {"key":"mia:60556","source":"mia","sourceObjectId":"60556","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Raffia, cut pile embroidery","score":10}
+{"key":"mia:60619","source":"mia","sourceObjectId":"60619","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kongo","medium":"Wood, glass, metal, pigment, other materials","score":90}
 {"key":"mia:60558","source":"mia","sourceObjectId":"60558","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba and Ndengese","medium":"Raffia, cut pile embroidery","score":10}
+{"key":"mia:60614","source":"mia","sourceObjectId":"60614","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Chokwe","medium":"Wood, brass tacks","score":90}
 {"key":"mia:60622","source":"mia","sourceObjectId":"60622","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kusu","medium":"Wood, animal skin and fur, other materials","score":90}
 {"key":"mia:60625","source":"mia","sourceObjectId":"60625","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Luba","medium":"Wood, metal, beads, string","score":90}
 {"key":"mia:60621","source":"mia","sourceObjectId":"60621","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kuba","medium":"Wood, brass tacks","score":90}
-{"key":"mia:60619","source":"mia","sourceObjectId":"60619","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kongo","medium":"Wood, glass, metal, pigment, other materials","score":90}
-{"key":"mia:60614","source":"mia","sourceObjectId":"60614","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Chokwe","medium":"Wood, brass tacks","score":90}
 {"key":"mia:62411","source":"mia","sourceObjectId":"62411","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Linen (?), wool (?)","score":3}
 {"key":"mia:62409","source":"mia","sourceObjectId":"62409","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Linen (?), wool (?)","score":3}
 {"key":"mia:62412","source":"mia","sourceObjectId":"62412","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Linen, wool","score":3}
@@ -319,20 +319,20 @@
 {"key":"mia:96243","source":"mia","sourceObjectId":"96243","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton, metallic thread, silk","score":10}
 {"key":"mia:97144","source":"mia","sourceObjectId":"97144","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante or Akan","medium":"Synthetic, strip woven, supplementary weft patterning","score":10}
 {"key":"mia:97145","source":"mia","sourceObjectId":"97145","objectClass":"other","regionGroup":"sub-saharan","culture":"Ewe","medium":"Cotton, strip woven, supplementary weft patterning","score":10}
-{"key":"mia:98095","source":"mia","sourceObjectId":"98095","objectClass":"other","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Silk, cotton (?), polyester, needlework","score":10}
 {"key":"mia:98129","source":"mia","sourceObjectId":"98129","objectClass":"other","regionGroup":"sub-saharan","culture":"Fulani","medium":"Cotton","score":10}
 {"key":"mia:98130","source":"mia","sourceObjectId":"98130","objectClass":"other","regionGroup":"sub-saharan","culture":"Fulani","medium":"Cotton","score":10}
+{"key":"mia:98095","source":"mia","sourceObjectId":"98095","objectClass":"other","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Silk, cotton (?), polyester, needlework","score":10}
 {"key":"mia:98341","source":"mia","sourceObjectId":"98341","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Polyester, metallic thread","score":10}
+{"key":"mia:98500","source":"mia","sourceObjectId":"98500","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante or Akan","medium":"Synthetic, silk, strip woven, supplementary weft patterning","score":10}
 {"key":"mia:98496","source":"mia","sourceObjectId":"98496","objectClass":"other","regionGroup":"sub-saharan","culture":"Ewe","medium":"Synthetic, silk, strip woven, supplementary weft patterning","score":10}
 {"key":"mia:98493","source":"mia","sourceObjectId":"98493","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante or Akan","medium":"Synthetic, strip woven, supplementary weft patterning","score":10}
-{"key":"mia:98500","source":"mia","sourceObjectId":"98500","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante or Akan","medium":"Synthetic, silk, strip woven, supplementary weft patterning","score":10}
-{"key":"mia:101029","source":"mia","sourceObjectId":"101029","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Gelatin silver print","score":10}
-{"key":"mia:101539","source":"mia","sourceObjectId":"101539","objectClass":"other","regionGroup":"sub-saharan","culture":"Benin","medium":"Bronze","score":10}
 {"key":"mia:99246","source":"mia","sourceObjectId":"99246","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Plant fibers, needlework","score":10}
 {"key":"mia:99250","source":"mia","sourceObjectId":"99250","objectClass":"other","regionGroup":"sub-saharan","culture":"Zarma","medium":"Cotton","score":10}
+{"key":"mia:101029","source":"mia","sourceObjectId":"101029","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Gelatin silver print","score":10}
+{"key":"mia:101539","source":"mia","sourceObjectId":"101539","objectClass":"other","regionGroup":"sub-saharan","culture":"Benin","medium":"Bronze","score":10}
 {"key":"mia:105200","source":"mia","sourceObjectId":"105200","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Wood","score":90}
-{"key":"mia:105987","source":"mia","sourceObjectId":"105987","objectClass":"other","regionGroup":"egypt","culture":"Bedouin","medium":"Cotton, needlework","score":10}
 {"key":"mia:105989","source":"mia","sourceObjectId":"105989","objectClass":"sculpture","regionGroup":"egypt","culture":"Bedouin","medium":"Wool, cotton, synthetic fibers, needlework","score":90}
+{"key":"mia:105987","source":"mia","sourceObjectId":"105987","objectClass":"other","regionGroup":"egypt","culture":"Bedouin","medium":"Cotton, needlework","score":10}
 {"key":"mia:105988","source":"mia","sourceObjectId":"105988","objectClass":"other","regionGroup":"egypt","culture":"Bedouin","medium":"Cotton, needlework","score":10}
 {"key":"mia:106003","source":"mia","sourceObjectId":"106003","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Mud cloth, pigment, printed","score":10}
 {"key":"mia:105994","source":"mia","sourceObjectId":"105994","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Velvet, metallic threads, beads, needlework","score":10}
@@ -346,21 +346,21 @@
 {"key":"mia:109916","source":"mia","sourceObjectId":"109916","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante","medium":"Cotton","score":10}
 {"key":"mia:109919","source":"mia","sourceObjectId":"109919","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Cotton, needlework","score":10}
 {"key":"mia:113068","source":"mia","sourceObjectId":"113068","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Cotton","score":10}
-{"key":"mia:113290","source":"mia","sourceObjectId":"113290","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Djenne","medium":"Metal (copper?)","score":90}
 {"key":"mia:113351","source":"mia","sourceObjectId":"113351","objectClass":"other","regionGroup":"sub-saharan","culture":"Zarma","medium":"Cotton","score":10}
 {"key":"mia:113357","source":"mia","sourceObjectId":"113357","objectClass":"other","regionGroup":"sub-saharan","culture":"Igbo","medium":"Cotton","score":10}
 {"key":"mia:113347","source":"mia","sourceObjectId":"113347","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton","score":10}
 {"key":"mia:113301","source":"mia","sourceObjectId":"113301","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Sapi","medium":"Stone","score":90}
 {"key":"mia:113308","source":"mia","sourceObjectId":"113308","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Grebo","medium":"Metal","score":90}
+{"key":"mia:113290","source":"mia","sourceObjectId":"113290","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Djenne","medium":"Metal (copper?)","score":90}
 {"key":"mia:113449","source":"mia","sourceObjectId":"113449","objectClass":"mask","regionGroup":"sub-saharan","culture":"Bassa","medium":"Wood","score":100}
 {"key":"mia:113412","source":"mia","sourceObjectId":"113412","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Mende","medium":"Ivory, silver","score":40}
 {"key":"mia:113433","source":"mia","sourceObjectId":"113433","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Plant fibers, pigment","score":10}
-{"key":"mia:113455","source":"mia","sourceObjectId":"113455","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton ikat","score":10}
 {"key":"mia:113374","source":"mia","sourceObjectId":"113374","objectClass":"other","regionGroup":"sub-saharan","culture":"Fulani","medium":"Cotton","score":10}
+{"key":"mia:113482","source":"mia","sourceObjectId":"113482","objectClass":"mask","regionGroup":"sub-saharan","culture":"Gola","medium":"Wood, plant fibers","score":100}
+{"key":"mia:113455","source":"mia","sourceObjectId":"113455","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton ikat","score":10}
+{"key":"mia:113458","source":"mia","sourceObjectId":"113458","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kissi","medium":"Stone","score":90}
 {"key":"mia:113495","source":"mia","sourceObjectId":"113495","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Mende","medium":"Silver, wood (?)","score":40}
 {"key":"mia:113496","source":"mia","sourceObjectId":"113496","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Mende","medium":"Silver","score":40}
-{"key":"mia:113482","source":"mia","sourceObjectId":"113482","objectClass":"mask","regionGroup":"sub-saharan","culture":"Gola","medium":"Wood, plant fibers","score":100}
-{"key":"mia:113458","source":"mia","sourceObjectId":"113458","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kissi","medium":"Stone","score":90}
 {"key":"mia:113684","source":"mia","sourceObjectId":"113684","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton","score":10}
 {"key":"mia:113810","source":"mia","sourceObjectId":"113810","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton","score":10}
 {"key":"mia:113710","source":"mia","sourceObjectId":"113710","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton","score":10}
@@ -369,8 +369,8 @@
 {"key":"mia:113885","source":"mia","sourceObjectId":"113885","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Cotton","score":10}
 {"key":"mia:114203","source":"mia","sourceObjectId":"114203","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Raffia","score":10}
 {"key":"mia:114177","source":"mia","sourceObjectId":"114177","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Plant fibers","score":10}
-{"key":"mia:114329","source":"mia","sourceObjectId":"114329","objectClass":"other","regionGroup":"sub-saharan","culture":"Shoowa Kuba","medium":"Raffia","score":10}
 {"key":"mia:114330","source":"mia","sourceObjectId":"114330","objectClass":"other","regionGroup":"sub-saharan","culture":"Shoowa Kuba","medium":"Plant fibers, wool","score":10}
+{"key":"mia:114329","source":"mia","sourceObjectId":"114329","objectClass":"other","regionGroup":"sub-saharan","culture":"Shoowa Kuba","medium":"Raffia","score":10}
 {"key":"mia:114401","source":"mia","sourceObjectId":"114401","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton","score":10}
 {"key":"mia:114636","source":"mia","sourceObjectId":"114636","objectClass":"other","regionGroup":"sub-saharan","culture":"Bobo","medium":"Cotton, shells","score":10}
 {"key":"mia:114637","source":"mia","sourceObjectId":"114637","objectClass":"other","regionGroup":"sub-saharan","culture":"Bobo","medium":"Cotton, shells","score":10}
@@ -384,11 +384,11 @@
 {"key":"mia:123054","source":"mia","sourceObjectId":"123054","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Digital inkjet print on Baryta paper","score":10}
 {"key":"mia:123303","source":"mia","sourceObjectId":"123303","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Inkjet print","score":10}
 {"key":"mia:123299","source":"mia","sourceObjectId":"123299","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Inkjet print","score":10}
+{"key":"mia:123388","source":"mia","sourceObjectId":"123388","objectClass":"mask","regionGroup":"sub-saharan","culture":"Lega","medium":"Elephant ivory","score":100}
 {"key":"mia:123375","source":"mia","sourceObjectId":"123375","objectClass":"other","regionGroup":"sub-saharan","culture":"Senufo","medium":"Wood","score":10}
 {"key":"mia:123373","source":"mia","sourceObjectId":"123373","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Brass","score":10}
-{"key":"mia:123372","source":"mia","sourceObjectId":"123372","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Pende","medium":"Ivory","score":40}
-{"key":"mia:123388","source":"mia","sourceObjectId":"123388","objectClass":"mask","regionGroup":"sub-saharan","culture":"Lega","medium":"Elephant ivory","score":100}
 {"key":"mia:123389","source":"mia","sourceObjectId":"123389","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Luba","medium":"Wood","score":90}
+{"key":"mia:123372","source":"mia","sourceObjectId":"123372","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Pende","medium":"Ivory","score":40}
 {"key":"mia:123528","source":"mia","sourceObjectId":"123528","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Dogon","medium":"Clay, wood, metal","score":90}
 {"key":"mia:124578","source":"mia","sourceObjectId":"124578","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton","score":10}
 {"key":"mia:124506","source":"mia","sourceObjectId":"124506","objectClass":"other","regionGroup":"sub-saharan","culture":"Dogon","medium":"Cotton","score":10}
@@ -415,8 +415,8 @@
 {"key":"mia:129885","source":"mia","sourceObjectId":"129885","objectClass":"other","regionGroup":"sub-saharan","culture":"Hausa","medium":"Cotton","score":10}
 {"key":"mia:129928","source":"mia","sourceObjectId":"129928","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:129929","source":"mia","sourceObjectId":"129929","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
-{"key":"mia:129946","source":"mia","sourceObjectId":"129946","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:129922","source":"mia","sourceObjectId":"129922","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
+{"key":"mia:129946","source":"mia","sourceObjectId":"129946","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:129930","source":"mia","sourceObjectId":"129930","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:131365","source":"mia","sourceObjectId":"131365","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Color pigment print on hand-cut paper with hand-sculpted aluminum and copper wir","score":10}
 {"key":"mia:131867","source":"mia","sourceObjectId":"131867","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"medium":"Wood","score":90}
@@ -429,8 +429,8 @@
 {"key":"mia:103","source":"mia","sourceObjectId":"103","objectClass":"mask","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Plaster","score":100}
 {"key":"mia:1338","source":"mia","sourceObjectId":"1338","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"medium":"Wood and pigments","score":100}
 {"key":"mia:1916","source":"mia","sourceObjectId":"1916","objectClass":"other","regionGroup":"sub-saharan","culture":"Tsogo","medium":"Wood","score":10}
-{"key":"mia:1939","source":"mia","sourceObjectId":"1939","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kota","medium":"Wood and copper","score":90}
 {"key":"mia:1951","source":"mia","sourceObjectId":"1951","objectClass":"other","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Basalt","score":10}
+{"key":"mia:1939","source":"mia","sourceObjectId":"1939","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kota","medium":"Wood and copper","score":90}
 {"key":"mia:2414","source":"mia","sourceObjectId":"2414","objectClass":"pottery","regionGroup":"egypt","culture":"Roman Egyptian","medium":"Glass","score":60}
 {"key":"mia:3050","source":"mia","sourceObjectId":"3050","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Ijo","medium":"Wood","score":90}
 {"key":"mia:3232","source":"mia","sourceObjectId":"3232","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Raffia, cut -pile embroidery (musese)","score":10}
@@ -454,29 +454,29 @@
 {"key":"mia:5502","source":"mia","sourceObjectId":"5502","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
 {"key":"mia:5642","source":"mia","sourceObjectId":"5642","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamana or Dogon","medium":"Iron","score":10}
 {"key":"mia:5621","source":"mia","sourceObjectId":"5621","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Nok","medium":"Terracotta","score":90}
-{"key":"mia:5692","source":"mia","sourceObjectId":"5692","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Ndengese","medium":"Wood, metal","score":90}
 {"key":"mia:5672","source":"mia","sourceObjectId":"5672","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Zaramo","medium":"Wood","score":90}
+{"key":"mia:5692","source":"mia","sourceObjectId":"5692","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Ndengese","medium":"Wood, metal","score":90}
 {"key":"mia:5782","source":"mia","sourceObjectId":"5782","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Luba","medium":"Wood, beads, string","score":40}
 {"key":"mia:5883","source":"mia","sourceObjectId":"5883","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Tabwa","medium":"Wood","score":90}
 {"key":"mia:5973","source":"mia","sourceObjectId":"5973","objectClass":"other","regionGroup":"sub-saharan","culture":"Beta Israel (Falasha)","medium":"Plant fibers","score":10}
 {"key":"mia:6509","source":"mia","sourceObjectId":"6509","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":"Nzakara","medium":"Wood, animal skin","score":70}
 {"key":"mia:7999","source":"mia","sourceObjectId":"7999","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Raffia, cut -pile embroidery","score":10}
+{"key":"mia:8329","source":"mia","sourceObjectId":"8329","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Cotton, silk, embroidery","score":10}
 {"key":"mia:8347","source":"mia","sourceObjectId":"8347","objectClass":"other","regionGroup":"sub-saharan","culture":"Guro","medium":"Cotton, indigo tie dye (plangi)","score":10}
 {"key":"mia:8342","source":"mia","sourceObjectId":"8342","objectClass":"other","regionGroup":"sub-saharan","culture":"Guro","medium":"Cotton, indigo tie dye (plangi)","score":10}
 {"key":"mia:8346","source":"mia","sourceObjectId":"8346","objectClass":"other","regionGroup":"sub-saharan","culture":"Guro","medium":"Cotton, indigo tie dye (plangi)","score":10}
-{"key":"mia:8329","source":"mia","sourceObjectId":"8329","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Cotton, silk, embroidery","score":10}
 {"key":"mia:8435","source":"mia","sourceObjectId":"8435","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Silver","score":10}
 {"key":"mia:8482","source":"mia","sourceObjectId":"8482","objectClass":"other","regionGroup":"sub-saharan","culture":"Fulani","medium":"Cotton, stripwoven dyed red from bark of Goolobe tree.","score":10}
 {"key":"mia:8565","source":"mia","sourceObjectId":"8565","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamana","medium":"Cotton, mud cloth (bogolanfini), dyed","score":10}
 {"key":"mia:8676","source":"mia","sourceObjectId":"8676","objectClass":"mask","regionGroup":"sub-saharan","culture":"Ligbi or Nafana","medium":"Wood, pigment","score":100}
 {"key":"mia:8991","source":"mia","sourceObjectId":"8991","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Kuba","medium":"Wood","score":60}
-{"key":"mia:8989","source":"mia","sourceObjectId":"8989","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Silk, metal thread, tie-dye with supplementary warp patterning","score":10}
 {"key":"mia:8997","source":"mia","sourceObjectId":"8997","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Lobala","medium":"Steel and wood","score":40}
+{"key":"mia:8989","source":"mia","sourceObjectId":"8989","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Silk, metal thread, tie-dye with supplementary warp patterning","score":10}
 {"key":"mia:9383","source":"mia","sourceObjectId":"9383","objectClass":"other","regionGroup":"sub-saharan","culture":"Pare","medium":"Wood, bone, metal, animal hide, plant fiber","score":10}
 {"key":"mia:9760","source":"mia","sourceObjectId":"9760","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Lobi","medium":"Clay","score":60}
+{"key":"mia:9741","source":"mia","sourceObjectId":"9741","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Djenne","medium":"Terra-cotta","score":60}
 {"key":"mia:9772","source":"mia","sourceObjectId":"9772","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Lobala","medium":"Metal, wood","score":40}
 {"key":"mia:9771","source":"mia","sourceObjectId":"9771","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Poto","medium":"Metal, wood","score":40}
-{"key":"mia:9741","source":"mia","sourceObjectId":"9741","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Djenne","medium":"Terra-cotta","score":60}
 {"key":"mia:11656","source":"mia","sourceObjectId":"11656","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante","medium":"Cotton, stripwoven with stamped patterns, printed","score":10}
 {"key":"mia:12012","source":"mia","sourceObjectId":"12012","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Raffia, cut pile embroidery","score":10}
 {"key":"mia:12013","source":"mia","sourceObjectId":"12013","objectClass":"other","regionGroup":"sub-saharan","culture":"Ambundu","medium":"Plant fibers, printed","score":10}
@@ -488,36 +488,36 @@
 {"key":"mia:13064","source":"mia","sourceObjectId":"13064","objectClass":"other","regionGroup":"sub-saharan","culture":"Baule","medium":"Wood, cotton cord, metal","score":10}
 {"key":"mia:13215","source":"mia","sourceObjectId":"13215","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Silver","score":10}
 {"key":"mia:14220","source":"mia","sourceObjectId":"14220","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Embroidery on linen","score":10}
-{"key":"mia:14739","source":"mia","sourceObjectId":"14739","objectClass":"pottery","regionGroup":"egypt","culture":"Roman Egyptian","medium":"Glass","score":30}
 {"key":"mia:14733","source":"mia","sourceObjectId":"14733","objectClass":"pottery","regionGroup":"egypt","culture":"Roman Egyptian","medium":"Glass","score":60}
 {"key":"mia:14768","source":"mia","sourceObjectId":"14768","objectClass":"sculpture","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Painted plaster","score":90}
+{"key":"mia:14739","source":"mia","sourceObjectId":"14739","objectClass":"pottery","regionGroup":"egypt","culture":"Roman Egyptian","medium":"Glass","score":30}
 {"key":"mia:14990","source":"mia","sourceObjectId":"14990","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"silk embroidery on linen","score":10}
 {"key":"mia:14991","source":"mia","sourceObjectId":"14991","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"embroidered linen","score":10}
 {"key":"mia:14999","source":"mia","sourceObjectId":"14999","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"linen, cotton","score":10}
 {"key":"mia:15141","source":"mia","sourceObjectId":"15141","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"cotton, silk, tinsel","score":10}
 {"key":"mia:15218","source":"mia","sourceObjectId":"15218","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Embroidered silk on cotton","score":10}
-{"key":"mia:15327","source":"mia","sourceObjectId":"15327","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Embroidered silk on cotton","score":10}
 {"key":"mia:15338","source":"mia","sourceObjectId":"15338","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Embroidered silk on cotton","score":10}
+{"key":"mia:15327","source":"mia","sourceObjectId":"15327","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Embroidered silk on cotton","score":10}
 {"key":"mia:15498","source":"mia","sourceObjectId":"15498","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Faience","score":40}
 {"key":"mia:15489","source":"mia","sourceObjectId":"15489","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Lapis Lazuli","score":40}
 {"key":"mia:15856","source":"mia","sourceObjectId":"15856","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Silk, metallic threads","score":10}
 {"key":"mia:15855","source":"mia","sourceObjectId":"15855","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Leather, cotton","score":10}
 {"key":"mia:16311","source":"mia","sourceObjectId":"16311","objectClass":"other","regionGroup":"unspecified-africa","culture":null,"medium":"Cotton","score":10}
+{"key":"mia:18486","source":"mia","sourceObjectId":"18486","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Steatite","score":40}
 {"key":"mia:18519","source":"mia","sourceObjectId":"18519","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Basalt","score":40}
 {"key":"mia:18509","source":"mia","sourceObjectId":"18509","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Faience","score":40}
-{"key":"mia:18486","source":"mia","sourceObjectId":"18486","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Steatite","score":40}
 {"key":"mia:18890","source":"mia","sourceObjectId":"18890","objectClass":"sculpture","regionGroup":"egypt","culture":"Ancient Egyptian","medium":"Limestone","score":90}
 {"key":"mia:19971","source":"mia","sourceObjectId":"19971","objectClass":"other","regionGroup":"sub-saharan","culture":"Zulu","medium":"Feathers, beads, fibers and horn","score":10}
 {"key":"mia:20731","source":"mia","sourceObjectId":"20731","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Straw, leather, shell","score":10}
 {"key":"mia:21145","source":"mia","sourceObjectId":"21145","objectClass":"mask","regionGroup":"sub-saharan","culture":"Pende","medium":"Polychromed wood","score":100}
-{"key":"mia:21295","source":"mia","sourceObjectId":"21295","objectClass":"pottery","regionGroup":"egypt","culture":"Roman Egyptian","medium":"Glass","score":60}
 {"key":"mia:21308","source":"mia","sourceObjectId":"21308","objectClass":"sculpture","regionGroup":"egypt","culture":"Roman Egyptian","medium":"Terracotta","score":90}
-{"key":"mia:24955","source":"mia","sourceObjectId":"24955","objectClass":"mask","regionGroup":"sub-saharan","culture":"Fulani","medium":"Cotton, metal inserts","score":100}
-{"key":"mia:24962","source":"mia","sourceObjectId":"24962","objectClass":"other","regionGroup":"sub-saharan","culture":"Tuareg","medium":"Basketry base, leather","score":10}
-{"key":"mia:24945","source":"mia","sourceObjectId":"24945","objectClass":"other","regionGroup":"sub-saharan","culture":"Tuareg","medium":"Leather, paint, dye, mirror inserts","score":10}
+{"key":"mia:21295","source":"mia","sourceObjectId":"21295","objectClass":"pottery","regionGroup":"egypt","culture":"Roman Egyptian","medium":"Glass","score":60}
 {"key":"mia:24932","source":"mia","sourceObjectId":"24932","objectClass":"other","regionGroup":"sub-saharan","culture":"Tuareg","medium":"Painted leather","score":10}
 {"key":"mia:24939","source":"mia","sourceObjectId":"24939","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamana","medium":"Cotton, mudcloth (bogolanfini), dyed","score":10}
 {"key":"mia:24981","source":"mia","sourceObjectId":"24981","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamana","medium":"Cotton, stripwoven, mudcloth (bogolanfini), dyed","score":10}
+{"key":"mia:24955","source":"mia","sourceObjectId":"24955","objectClass":"mask","regionGroup":"sub-saharan","culture":"Fulani","medium":"Cotton, metal inserts","score":100}
+{"key":"mia:24962","source":"mia","sourceObjectId":"24962","objectClass":"other","regionGroup":"sub-saharan","culture":"Tuareg","medium":"Basketry base, leather","score":10}
+{"key":"mia:24945","source":"mia","sourceObjectId":"24945","objectClass":"other","regionGroup":"sub-saharan","culture":"Tuareg","medium":"Leather, paint, dye, mirror inserts","score":10}
 {"key":"mia:25193","source":"mia","sourceObjectId":"25193","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Cotton, raw silk","score":10}
 {"key":"mia:25183","source":"mia","sourceObjectId":"25183","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Cotton, needlework","score":10}
 {"key":"mia:25176","source":"mia","sourceObjectId":"25176","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Cotton, raw silk","score":10}
@@ -527,13 +527,13 @@
 {"key":"mia:26543","source":"mia","sourceObjectId":"26543","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton, lurex","score":10}
 {"key":"mia:26551","source":"mia","sourceObjectId":"26551","objectClass":"other","regionGroup":"sub-saharan","culture":"Igbo","medium":"Cotton, rayon","score":10}
 {"key":"mia:26548","source":"mia","sourceObjectId":"26548","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Synthetic fiber","score":10}
-{"key":"mia:26579","source":"mia","sourceObjectId":"26579","objectClass":"other","regionGroup":"sub-saharan","culture":"Igbo","medium":"Cotton, rayon, lurex thread","score":10}
 {"key":"mia:26576","source":"mia","sourceObjectId":"26576","objectClass":"other","regionGroup":"sub-saharan","culture":"Igbo","medium":"Cotton, lurex thread","score":10}
 {"key":"mia:26577","source":"mia","sourceObjectId":"26577","objectClass":"other","regionGroup":"sub-saharan","culture":"Igbo","medium":"Cotton, lurex thread","score":10}
+{"key":"mia:26579","source":"mia","sourceObjectId":"26579","objectClass":"other","regionGroup":"sub-saharan","culture":"Igbo","medium":"Cotton, rayon, lurex thread","score":10}
 {"key":"mia:26578","source":"mia","sourceObjectId":"26578","objectClass":"other","regionGroup":"sub-saharan","culture":"Igbo","medium":"Cotton","score":10}
 {"key":"mia:26582","source":"mia","sourceObjectId":"26582","objectClass":"other","regionGroup":"sub-saharan","culture":"Igbo","medium":"Cotton","score":10}
-{"key":"mia:27228","source":"mia","sourceObjectId":"27228","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante","medium":"Bronze","score":10}
 {"key":"mia:27204","source":"mia","sourceObjectId":"27204","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante","medium":"Bronze","score":10}
+{"key":"mia:27228","source":"mia","sourceObjectId":"27228","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante","medium":"Bronze","score":10}
 {"key":"mia:27506","source":"mia","sourceObjectId":"27506","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Cotton, rayon, metallic thread, glass beads, lampas weave with braided warp frin","score":10}
 {"key":"mia:27505","source":"mia","sourceObjectId":"27505","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":null,"medium":"Silk, metal, sequins, needlework","score":40}
 {"key":"mia:27657","source":"mia","sourceObjectId":"27657","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Rayon, polyester, metallic/lurex thread, lampas weave","score":10}
@@ -543,9 +543,9 @@
 {"key":"mia:27958","source":"mia","sourceObjectId":"27958","objectClass":"other","regionGroup":"north-africa","culture":"Glaoua","medium":"Wool","score":10}
 {"key":"mia:29051","source":"mia","sourceObjectId":"29051","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Silk, metallic threads, lampas weave with braided warp fringes","score":10}
 {"key":"mia:29287","source":"mia","sourceObjectId":"29287","objectClass":"other","regionGroup":"sub-saharan","culture":"Igbo","medium":"Cotton, burlap, poly-blend fabric, poly-blend thread, needlework","score":10}
-{"key":"mia:29338","source":"mia","sourceObjectId":"29338","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamana","medium":"Cotton, painted and dyed (bogolanfini)","score":10}
 {"key":"mia:29337","source":"mia","sourceObjectId":"29337","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamana","medium":"Cotton, mudcloth (bogolanfini), dyed","score":10}
 {"key":"mia:29336","source":"mia","sourceObjectId":"29336","objectClass":"other","regionGroup":"unspecified-africa","culture":null,"medium":"Cotton, synthetic","score":10}
+{"key":"mia:29338","source":"mia","sourceObjectId":"29338","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamana","medium":"Cotton, painted and dyed (bogolanfini)","score":10}
 {"key":"mia:29937","source":"mia","sourceObjectId":"29937","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Ida ou Nadif Amazigh (Berber )","medium":"Silver, enamel","score":40}
 {"key":"mia:30150","source":"mia","sourceObjectId":"30150","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
 {"key":"mia:30174","source":"mia","sourceObjectId":"30174","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
@@ -553,15 +553,15 @@
 {"key":"mia:30243","source":"mia","sourceObjectId":"30243","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
 {"key":"mia:30264","source":"mia","sourceObjectId":"30264","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
 {"key":"mia:30259","source":"mia","sourceObjectId":"30259","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
+{"key":"mia:30319","source":"mia","sourceObjectId":"30319","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
 {"key":"mia:30303","source":"mia","sourceObjectId":"30303","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
 {"key":"mia:30314","source":"mia","sourceObjectId":"30314","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
-{"key":"mia:30319","source":"mia","sourceObjectId":"30319","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
 {"key":"mia:30342","source":"mia","sourceObjectId":"30342","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":70}
 {"key":"mia:30338","source":"mia","sourceObjectId":"30338","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
 {"key":"mia:30336","source":"mia","sourceObjectId":"30336","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":40}
 {"key":"mia:30551","source":"mia","sourceObjectId":"30551","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
-{"key":"mia:30552","source":"mia","sourceObjectId":"30552","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
 {"key":"mia:30562","source":"mia","sourceObjectId":"30562","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
+{"key":"mia:30552","source":"mia","sourceObjectId":"30552","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Brass","score":10}
 {"key":"mia:30682","source":"mia","sourceObjectId":"30682","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Lwena","medium":"Wood, metal","score":90}
 {"key":"mia:30794","source":"mia","sourceObjectId":"30794","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Yaka","medium":"Wood","score":90}
 {"key":"mia:31431","source":"mia","sourceObjectId":"31431","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Nok","medium":"Terra-cotta","score":90}
@@ -570,20 +570,20 @@
 {"key":"mia:41010","source":"mia","sourceObjectId":"41010","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Wool, silk, plain weave","score":10}
 {"key":"mia:45274","source":"mia","sourceObjectId":"45274","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Tiv","medium":"Ceramic","score":60}
 {"key":"mia:50083","source":"mia","sourceObjectId":"50083","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Wood","score":40}
-{"key":"mia:55196","source":"mia","sourceObjectId":"55196","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Hemba","medium":"Wood","score":90}
 {"key":"mia:55218","source":"mia","sourceObjectId":"55218","objectClass":"mask","regionGroup":"sub-saharan","culture":"Bushoong Kuba","medium":"Wood, cloth, cowrie shells, beads, pigment, plant fibers","score":100}
 {"key":"mia:55199","source":"mia","sourceObjectId":"55199","objectClass":"other","regionGroup":"sub-saharan","culture":"Holo","medium":"Wood, copper, beads","score":10}
 {"key":"mia:55205","source":"mia","sourceObjectId":"55205","objectClass":"mask","regionGroup":"sub-saharan","culture":"Kanyok","medium":"Wood, pigment, plant fibers","score":100}
+{"key":"mia:55196","source":"mia","sourceObjectId":"55196","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Hemba","medium":"Wood","score":90}
 {"key":"mia:55426","source":"mia","sourceObjectId":"55426","objectClass":"mask","regionGroup":"sub-saharan","culture":"Pende","medium":"Wood, pigment, vegetable fiber cloth","score":100}
 {"key":"mia:59618","source":"mia","sourceObjectId":"59618","objectClass":"mask","regionGroup":"sub-saharan","culture":"Lega","medium":"Wood, kaolin, plant fibers","score":100}
 {"key":"mia:60555","source":"mia","sourceObjectId":"60555","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Plant fibers, needlework","score":10}
 {"key":"mia:60559","source":"mia","sourceObjectId":"60559","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba and Ndengese","medium":"Raffia, cut pile embroidery","score":10}
-{"key":"mia:60618","source":"mia","sourceObjectId":"60618","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":"Kongo","medium":"Wood, string","score":70}
 {"key":"mia:60615","source":"mia","sourceObjectId":"60615","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Ejagham","medium":"Wood, pigment, ivory (?)","score":90}
+{"key":"mia:60618","source":"mia","sourceObjectId":"60618","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":"Kongo","medium":"Wood, string","score":70}
 {"key":"mia:62408","source":"mia","sourceObjectId":"62408","objectClass":"other","regionGroup":"egypt","culture":"Coptic","medium":"Linen (?), wool (?)","score":3}
 {"key":"mia:63751","source":"mia","sourceObjectId":"63751","objectClass":"mask","regionGroup":"sub-saharan","culture":"Kuba","medium":"Wood, animal fur, nut shells, beads, cloth, copper, pigment","score":100}
-{"key":"mia:66731","source":"mia","sourceObjectId":"66731","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Lobi","medium":"Terra-cotta","score":60}
 {"key":"mia:66710","source":"mia","sourceObjectId":"66710","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Nupe","medium":"Terracotta, pigment","score":60}
+{"key":"mia:66731","source":"mia","sourceObjectId":"66731","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Lobi","medium":"Terra-cotta","score":60}
 {"key":"mia:66724","source":"mia","sourceObjectId":"66724","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Nupe","medium":"Terra-cotta","score":60}
 {"key":"mia:67489","source":"mia","sourceObjectId":"67489","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Nupe","medium":"Ceramic","score":60}
 {"key":"mia:81510","source":"mia","sourceObjectId":"81510","objectClass":"sculpture","regionGroup":"north-africa","culture":"Amazigh (Berber)","medium":"Cotton, rayon, machine embroidery","score":90}
@@ -1123,9 +1123,9 @@
 {"key":"mia:113279","source":"mia","sourceObjectId":"113279","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Cotton","score":10}
 {"key":"mia:113410","source":"mia","sourceObjectId":"113410","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":"Mende","medium":"Bush cow horn, silver","score":70}
 {"key":"mia:113413","source":"mia","sourceObjectId":"113413","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Mende","medium":"Ivory, silver","score":40}
+{"key":"mia:113414","source":"mia","sourceObjectId":"113414","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Mende","medium":"Ivory, silver","score":40}
 {"key":"mia:113477","source":"mia","sourceObjectId":"113477","objectClass":"mask","regionGroup":"sub-saharan","culture":"Mende or Southern Bullom (Sherbro)","medium":"Wood","score":100}
 {"key":"mia:113432","source":"mia","sourceObjectId":"113432","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Plant fibers, pigment","score":10}
-{"key":"mia:113414","source":"mia","sourceObjectId":"113414","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Mende","medium":"Ivory, silver","score":40}
 {"key":"mia:113471","source":"mia","sourceObjectId":"113471","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"medium":"Wood","score":100}
 {"key":"mia:113444","source":"mia","sourceObjectId":"113444","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":"Mende","medium":"Ivory, wood (?)","score":70}
 {"key":"mia:113497","source":"mia","sourceObjectId":"113497","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Mende","medium":"Silver","score":40}
@@ -1148,6 +1148,7 @@
 {"key":"mia:123377","source":"mia","sourceObjectId":"123377","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Luba","medium":"Hippopotamus ivory","score":40}
 {"key":"mia:123386","source":"mia","sourceObjectId":"123386","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Songye","medium":"Wood, metal","score":90}
 {"key":"mia:123367","source":"mia","sourceObjectId":"123367","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Lega","medium":"Ivory","score":90}
+{"key":"mia:123394","source":"mia","sourceObjectId":"123394","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Luba","medium":"Ivory","score":40}
 {"key":"mia:123384","source":"mia","sourceObjectId":"123384","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamana","medium":"Wood, plant fibers, metal","score":10}
 {"key":"mia:123365","source":"mia","sourceObjectId":"123365","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Wood, pigments","score":90}
 {"key":"mia:123391","source":"mia","sourceObjectId":"123391","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Wood","score":10}
@@ -1156,7 +1157,6 @@
 {"key":"mia:123410","source":"mia","sourceObjectId":"123410","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kongo","medium":"Wood, brass, and iron","score":90}
 {"key":"mia:123403","source":"mia","sourceObjectId":"123403","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Leele","medium":"Wood","score":60}
 {"key":"mia:123399","source":"mia","sourceObjectId":"123399","objectClass":"other","regionGroup":"sub-saharan","culture":"Zela","medium":"Wood","score":10}
-{"key":"mia:123394","source":"mia","sourceObjectId":"123394","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Luba","medium":"Ivory","score":40}
 {"key":"mia:123395","source":"mia","sourceObjectId":"123395","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Mende","medium":"Ivory, metal","score":60}
 {"key":"mia:124579","source":"mia","sourceObjectId":"124579","objectClass":"other","regionGroup":"sub-saharan","culture":"Baule","medium":"Cotton","score":10}
 {"key":"mia:124676","source":"mia","sourceObjectId":"124676","objectClass":"other","regionGroup":"sub-saharan","culture":"Fulani","medium":"Wool","score":10}
@@ -1166,28 +1166,28 @@
 {"key":"mia:126181","source":"mia","sourceObjectId":"126181","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Cotton","score":10}
 {"key":"mia:127610","source":"mia","sourceObjectId":"127610","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Topoke","medium":"Wood, plant fibers, pigments","score":40}
 {"key":"mia:127709","source":"mia","sourceObjectId":"127709","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Deep color etching","score":10}
-{"key":"mia:127688","source":"mia","sourceObjectId":"127688","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Budja","medium":"Wood, plant fibers","score":40}
 {"key":"mia:127712","source":"mia","sourceObjectId":"127712","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Deep color etching","score":10}
+{"key":"mia:127688","source":"mia","sourceObjectId":"127688","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Budja","medium":"Wood, plant fibers","score":40}
 {"key":"mia:128333","source":"mia","sourceObjectId":"128333","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Gelatin silver print","score":10}
 {"key":"mia:128337","source":"mia","sourceObjectId":"128337","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Gelatin silver print","score":10}
 {"key":"mia:129701","source":"mia","sourceObjectId":"129701","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Metal, snakeskin (?)","score":40}
 {"key":"mia:129736","source":"mia","sourceObjectId":"129736","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Plant fibers","score":10}
 {"key":"mia:129775","source":"mia","sourceObjectId":"129775","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamileke","medium":"Plant fibers","score":10}
 {"key":"mia:129772","source":"mia","sourceObjectId":"129772","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Plant fibers","score":70}
+{"key":"mia:129873","source":"mia","sourceObjectId":"129873","objectClass":"other","regionGroup":"sub-saharan","culture":"Kongo","medium":"Plant fibers","score":10}
 {"key":"mia:129886","source":"mia","sourceObjectId":"129886","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton","score":10}
 {"key":"mia:129882","source":"mia","sourceObjectId":"129882","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamenda","medium":"Plant fibers","score":10}
-{"key":"mia:129873","source":"mia","sourceObjectId":"129873","objectClass":"other","regionGroup":"sub-saharan","culture":"Kongo","medium":"Plant fibers","score":10}
 {"key":"mia:129884","source":"mia","sourceObjectId":"129884","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cotton","score":10}
 {"key":"mia:129893","source":"mia","sourceObjectId":"129893","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Cotton, wood, cowrie shells","score":10}
 {"key":"mia:129897","source":"mia","sourceObjectId":"129897","objectClass":"other","regionGroup":"sub-saharan","culture":"Pende","medium":"Beads, plant fibers","score":10}
 {"key":"mia:129924","source":"mia","sourceObjectId":"129924","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
-{"key":"mia:129944","source":"mia","sourceObjectId":"129944","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:129921","source":"mia","sourceObjectId":"129921","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
-{"key":"mia:129942","source":"mia","sourceObjectId":"129942","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:129932","source":"mia","sourceObjectId":"129932","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:129948","source":"mia","sourceObjectId":"129948","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:129952","source":"mia","sourceObjectId":"129952","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
+{"key":"mia:129944","source":"mia","sourceObjectId":"129944","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:129947","source":"mia","sourceObjectId":"129947","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
+{"key":"mia:129942","source":"mia","sourceObjectId":"129942","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:129953","source":"mia","sourceObjectId":"129953","objectClass":"other","regionGroup":"sub-saharan","culture":"Mbuti","medium":"Plant fibers, pigments","score":10}
 {"key":"mia:131786","source":"mia","sourceObjectId":"131786","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"medium":"Wood","score":108}
 {"key":"mia:132387","source":"mia","sourceObjectId":"132387","objectClass":"other","regionGroup":"unspecified-africa","culture":null,"medium":"Iron","score":10}
