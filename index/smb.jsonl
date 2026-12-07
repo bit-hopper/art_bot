@@ -2084,7 +2084,6 @@
 {"key":"smb:221358","source":"smb","sourceObjectId":"221358","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:221363","source":"smb","sourceObjectId":"221363","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":100}
 {"key":"smb:223539","source":"smb","sourceObjectId":"223539","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"score":100}
-{"key":"smb:223537","source":"smb","sourceObjectId":"223537","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"score":100}
 {"key":"smb:221357","source":"smb","sourceObjectId":"221357","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Baumwolle","score":10}
 {"key":"smb:221362","source":"smb","sourceObjectId":"221362","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Textil","score":70}
 {"key":"smb:221361","source":"smb","sourceObjectId":"221361","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
@@ -4226,6 +4225,7 @@
 {"key":"smb:3810545","source":"smb","sourceObjectId":"3810545","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Messing","score":10}
 {"key":"smb:3880450","source":"smb","sourceObjectId":"3880450","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:1289680","source":"smb","sourceObjectId":"1289680","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Gras","score":10}
+{"key":"smb:223537","source":"smb","sourceObjectId":"223537","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"score":100}
 {"key":"smb:243678","source":"smb","sourceObjectId":"243678","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:2323715","source":"smb","sourceObjectId":"2323715","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:201536","source":"smb","sourceObjectId":"201536","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","score":10}
@@ -10374,7 +10374,6 @@
 {"key":"smb:601341","source":"smb","sourceObjectId":"601341","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:601172","source":"smb","sourceObjectId":"601172","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:601200","source":"smb","sourceObjectId":"601200","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
-{"key":"smb:601141","source":"smb","sourceObjectId":"601141","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
 {"key":"smb:606302","source":"smb","sourceObjectId":"606302","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein","score":10}
 {"key":"smb:601782","source":"smb","sourceObjectId":"601782","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:601781","source":"smb","sourceObjectId":"601781","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
@@ -10387,7 +10386,6 @@
 {"key":"smb:601798","source":"smb","sourceObjectId":"601798","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Granit","score":10}
 {"key":"smb:601626","source":"smb","sourceObjectId":"601626","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Leder","score":10}
 {"key":"smb:601619","source":"smb","sourceObjectId":"601619","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
-{"key":"smb:601492","source":"smb","sourceObjectId":"601492","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
 {"key":"smb:601446","source":"smb","sourceObjectId":"601446","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:601435","source":"smb","sourceObjectId":"601435","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
 {"key":"smb:601999","source":"smb","sourceObjectId":"601999","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
@@ -10452,7 +10450,6 @@
 {"key":"smb:605541","source":"smb","sourceObjectId":"605541","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Sandstein","score":90}
 {"key":"smb:605546","source":"smb","sourceObjectId":"605546","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein","score":90}
 {"key":"smb:605545","source":"smb","sourceObjectId":"605545","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Sandstein","score":90}
-{"key":"smb:605543","source":"smb","sourceObjectId":"605543","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":40}
 {"key":"smb:590132","source":"smb","sourceObjectId":"590132","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:590119","source":"smb","sourceObjectId":"590119","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze","score":90}
 {"key":"smb:590168","source":"smb","sourceObjectId":"590168","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
@@ -10567,9 +10564,7 @@
 {"key":"smb:607038","source":"smb","sourceObjectId":"607038","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein","score":90}
 {"key":"smb:606972","source":"smb","sourceObjectId":"606972","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
 {"key":"smb:607035","source":"smb","sourceObjectId":"607035","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein","score":90}
-{"key":"smb:607111","source":"smb","sourceObjectId":"607111","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:607137","source":"smb","sourceObjectId":"607137","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
-{"key":"smb:607112","source":"smb","sourceObjectId":"607112","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
 {"key":"smb:607102","source":"smb","sourceObjectId":"607102","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:607139","source":"smb","sourceObjectId":"607139","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
 {"key":"smb:607093","source":"smb","sourceObjectId":"607093","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Leder","score":10}
@@ -10635,7 +10630,6 @@
 {"key":"smb:595779","source":"smb","sourceObjectId":"595779","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:598225","source":"smb","sourceObjectId":"598225","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Granit","score":10}
 {"key":"smb:598239","source":"smb","sourceObjectId":"598239","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
-{"key":"smb:596161","source":"smb","sourceObjectId":"596161","objectClass":"mask","regionGroup":"egypt","culture":null,"score":100}
 {"key":"smb:597878","source":"smb","sourceObjectId":"597878","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bronze","score":10}
 {"key":"smb:595802","source":"smb","sourceObjectId":"595802","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:595778","source":"smb","sourceObjectId":"595778","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
@@ -10796,7 +10790,6 @@
 {"key":"smb:592294","source":"smb","sourceObjectId":"592294","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
 {"key":"smb:592261","source":"smb","sourceObjectId":"592261","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:592263","source":"smb","sourceObjectId":"592263","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
-{"key":"smb:591945","source":"smb","sourceObjectId":"591945","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
 {"key":"smb:592265","source":"smb","sourceObjectId":"592265","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:592083","source":"smb","sourceObjectId":"592083","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
 {"key":"smb:591936","source":"smb","sourceObjectId":"591936","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
@@ -10805,7 +10798,6 @@
 {"key":"smb:592010","source":"smb","sourceObjectId":"592010","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":60}
 {"key":"smb:592298","source":"smb","sourceObjectId":"592298","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
 {"key":"smb:592293","source":"smb","sourceObjectId":"592293","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
-{"key":"smb:593008","source":"smb","sourceObjectId":"593008","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:592268","source":"smb","sourceObjectId":"592268","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:592260","source":"smb","sourceObjectId":"592260","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:592430","source":"smb","sourceObjectId":"592430","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
@@ -10814,11 +10806,9 @@
 {"key":"smb:593018","source":"smb","sourceObjectId":"593018","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Kupfer","score":40}
 {"key":"smb:593081","source":"smb","sourceObjectId":"593081","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
 {"key":"smb:592266","source":"smb","sourceObjectId":"592266","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
-{"key":"smb:592434","source":"smb","sourceObjectId":"592434","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:592809","source":"smb","sourceObjectId":"592809","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Stein","score":40}
 {"key":"smb:593960","source":"smb","sourceObjectId":"593960","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:594008","source":"smb","sourceObjectId":"594008","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
-{"key":"smb:592879","source":"smb","sourceObjectId":"592879","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze","score":90}
 {"key":"smb:593210","source":"smb","sourceObjectId":"593210","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:592882","source":"smb","sourceObjectId":"592882","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
 {"key":"smb:593205","source":"smb","sourceObjectId":"593205","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
@@ -11207,7 +11197,6 @@
 {"key":"smb:1559617","source":"smb","sourceObjectId":"1559617","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1559622","source":"smb","sourceObjectId":"1559622","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1559629","source":"smb","sourceObjectId":"1559629","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
-{"key":"smb:1559602","source":"smb","sourceObjectId":"1559602","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1559613","source":"smb","sourceObjectId":"1559613","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1559620","source":"smb","sourceObjectId":"1559620","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1559607","source":"smb","sourceObjectId":"1559607","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
@@ -11533,7 +11522,6 @@
 {"key":"smb:1924972","source":"smb","sourceObjectId":"1924972","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
 {"key":"smb:1936672","source":"smb","sourceObjectId":"1936672","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1937430","source":"smb","sourceObjectId":"1937430","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:1937443","source":"smb","sourceObjectId":"1937443","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1937665","source":"smb","sourceObjectId":"1937665","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
 {"key":"smb:1944722","source":"smb","sourceObjectId":"1944722","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:1944724","source":"smb","sourceObjectId":"1944724","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
@@ -11946,7 +11934,6 @@
 {"key":"smb:759445","source":"smb","sourceObjectId":"759445","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":40}
 {"key":"smb:759864","source":"smb","sourceObjectId":"759864","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:760001","source":"smb","sourceObjectId":"760001","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Stein","score":40}
-{"key":"smb:759842","source":"smb","sourceObjectId":"759842","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
 {"key":"smb:759450","source":"smb","sourceObjectId":"759450","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
 {"key":"smb:759452","source":"smb","sourceObjectId":"759452","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
 {"key":"smb:759778","source":"smb","sourceObjectId":"759778","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
@@ -12017,7 +12004,6 @@
 {"key":"smb:823548","source":"smb","sourceObjectId":"823548","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:823546","source":"smb","sourceObjectId":"823546","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:823531","source":"smb","sourceObjectId":"823531","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
-{"key":"smb:823547","source":"smb","sourceObjectId":"823547","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:822382","source":"smb","sourceObjectId":"822382","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:822384","source":"smb","sourceObjectId":"822384","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:771647","source":"smb","sourceObjectId":"771647","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
@@ -12078,7 +12064,6 @@
 {"key":"smb:775188","source":"smb","sourceObjectId":"775188","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein","score":10}
 {"key":"smb:775265","source":"smb","sourceObjectId":"775265","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:775097","source":"smb","sourceObjectId":"775097","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
-{"key":"smb:775311","source":"smb","sourceObjectId":"775311","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":60}
 {"key":"smb:775407","source":"smb","sourceObjectId":"775407","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
 {"key":"smb:775320","source":"smb","sourceObjectId":"775320","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:774838","source":"smb","sourceObjectId":"774838","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
@@ -12125,7 +12110,6 @@
 {"key":"smb:762504","source":"smb","sourceObjectId":"762504","objectClass":"mask","regionGroup":"egypt","culture":null,"medium":"Textil","score":100}
 {"key":"smb:762427","source":"smb","sourceObjectId":"762427","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:757923","source":"smb","sourceObjectId":"757923","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
-{"key":"smb:762824","source":"smb","sourceObjectId":"762824","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
 {"key":"smb:762755","source":"smb","sourceObjectId":"762755","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:762541","source":"smb","sourceObjectId":"762541","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Textil","score":10}
 {"key":"smb:762500","source":"smb","sourceObjectId":"762500","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Textil","score":10}
@@ -12636,11 +12620,27 @@
 {"key":"smb:606744","source":"smb","sourceObjectId":"606744","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:1393036","source":"smb","sourceObjectId":"1393036","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":3}
 {"key":"smb:762188","source":"smb","sourceObjectId":"762188","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein","score":10}
+{"key":"smb:1559602","source":"smb","sourceObjectId":"1559602","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
+{"key":"smb:607111","source":"smb","sourceObjectId":"607111","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"score":40}
+{"key":"smb:590165","source":"smb","sourceObjectId":"590165","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
+{"key":"smb:607112","source":"smb","sourceObjectId":"607112","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
+{"key":"smb:1937443","source":"smb","sourceObjectId":"1937443","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:592434","source":"smb","sourceObjectId":"592434","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
+{"key":"smb:596161","source":"smb","sourceObjectId":"596161","objectClass":"mask","regionGroup":"egypt","culture":null,"score":100}
+{"key":"smb:593008","source":"smb","sourceObjectId":"593008","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
+{"key":"smb:759842","source":"smb","sourceObjectId":"759842","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
+{"key":"smb:605543","source":"smb","sourceObjectId":"605543","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":40}
+{"key":"smb:601141","source":"smb","sourceObjectId":"601141","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
+{"key":"smb:775311","source":"smb","sourceObjectId":"775311","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":60}
+{"key":"smb:762824","source":"smb","sourceObjectId":"762824","objectClass":"sculpture","regionGroup":"egypt","culture":null,"score":90}
+{"key":"smb:823547","source":"smb","sourceObjectId":"823547","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:763629","source":"smb","sourceObjectId":"763629","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein","score":90}
 {"key":"smb:756468","source":"smb","sourceObjectId":"756468","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Granit","score":90}
 {"key":"smb:761455","source":"smb","sourceObjectId":"761455","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
 {"key":"smb:757881","source":"smb","sourceObjectId":"757881","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
-{"key":"smb:590165","source":"smb","sourceObjectId":"590165","objectClass":"pottery","regionGroup":"egypt","culture":null,"score":60}
+{"key":"smb:601492","source":"smb","sourceObjectId":"601492","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
+{"key":"smb:591945","source":"smb","sourceObjectId":"591945","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":10}
+{"key":"smb:592879","source":"smb","sourceObjectId":"592879","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze","score":90}
 {"key":"smb:757043","source":"smb","sourceObjectId":"757043","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein","score":90}
 {"key":"smb:757383","source":"smb","sourceObjectId":"757383","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
 {"key":"smb:762858","source":"smb","sourceObjectId":"762858","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Granit","score":90}
