@@ -13565,7 +13565,6 @@
 {"key":"met:570699","source":"met","sourceObjectId":"570699","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal, precious metal inlay","score":90}
 {"key":"met:570700","source":"met","sourceObjectId":"570700","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
 {"key":"met:570701","source":"met","sourceObjectId":"570701","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
-{"key":"met:570702","source":"met","sourceObjectId":"570702","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":40}
 {"key":"met:570703","source":"met","sourceObjectId":"570703","objectClass":"carved-instrument","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":70}
 {"key":"met:570704","source":"met","sourceObjectId":"570704","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":40}
 {"key":"met:570705","source":"met","sourceObjectId":"570705","objectClass":"carved-instrument","regionGroup":"egypt","culture":null,"medium":"Cupreous metal, precious metal inlay","score":70}
@@ -13817,6 +13816,7 @@
 {"key":"met:570640","source":"met","sourceObjectId":"570640","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Polychrome glass","score":10}
 {"key":"met:570641","source":"met","sourceObjectId":"570641","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Glass","score":10}
 {"key":"met:570642","source":"met","sourceObjectId":"570642","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Polychrome glass","score":30}
+{"key":"met:570702","source":"met","sourceObjectId":"570702","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":40}
 {"key":"met:571558","source":"met","sourceObjectId":"571558","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glazed travertine (Egyptian alabaster)","score":60}
 {"key":"met:571880","source":"met","sourceObjectId":"571880","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience, blue and black glaze","score":90}
 {"key":"met:571943","source":"met","sourceObjectId":"571943","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
