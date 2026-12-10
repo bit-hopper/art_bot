@@ -35,7 +35,7 @@ export interface TasteConfig {
    * After the record is fetched: a title or type naming one of `terms` (any region) or, for Egypt, `egypt_terms`, is kept with
    * probability `accept` and otherwise re-picked, at most `max_rejects` times per run so a post never fails on it.
    */
-  low_interest?: { accept: number; max_rejects: number; terms: string[]; egypt_terms: string[]; egypt_strict?: { accept: number; terms: string[] } };
+  low_interest?: { accept: number; max_rejects: number; terms: string[]; egypt_terms: string[]; egypt_strict?: { accept: number; terms: string[] }; egypt_osiris?: { accept: number; terms: string[] } };
   /**
    * Egypt only: a title or type naming one of `terms` as a whole word (heads, statues, coffins, stelae, wall reliefs) is always kept;
    * any other Egyptian record that is not pottery or a mask is kept with probability `other_accept`. Shares `low_interest.max_rejects`.

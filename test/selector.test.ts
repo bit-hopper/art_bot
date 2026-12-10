@@ -363,7 +363,10 @@ describe("taste (owner 2026-11-05: whole, refined objects over small Egyptian pi
   it("keeps Egyptian shabtis and figurines 1 time in 10, but only in Egypt, and never an Edo/Benin one (owner 2026-11-06)", () => {
     expect(keepProbability(eg("Shabti of Siptah"), taste)).toBe(0.1);
     expect(keepProbability(eg("Ushabti of Seti I"), taste)).toBe(0.1);
-    expect(keepProbability(eg("figurine d'Osiris"), taste)).toBe(0.1);
+    expect(keepProbability(eg("figurine d'Osiris"), taste)).toBe(0.02);   // Osiris figurines: 1 in 50 (owner 2026-12-10)
+    expect(keepProbability(eg("figurine d'Osiris à l'obélisque"), taste)).toBe(0.02);
+    expect(keepProbability(eg("figurine de chat"), taste)).toBe(0.1);     // other figurines stay at 1 in 10
+    expect(keepProbability(eg("statue de Ptah-Sokar-Osiris"), taste)).toBe(1);   // Osiris statues are not thinned
     expect(keepProbability(eg("Female figurine", { regionGroup: "sub-saharan" }), taste)).toBe(1);
     expect(keepProbability(eg("Figurine", { regionGroup: "sub-saharan", culture: "Edo peoples" }), taste)).toBe(1);
     expect(keepProbability(eg("amulette oudjat"), taste)).toBe(0.25);   // other small pieces keep the 1-in-4 rate
