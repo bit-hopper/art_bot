@@ -5126,6 +5126,9 @@
 {"key":"met:550792","source":"met","sourceObjectId":"550792","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood, gesso, paint","score":90}
 {"key":"met:550793","source":"met","sourceObjectId":"550793","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
 {"key":"met:550795","source":"met","sourceObjectId":"550795","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood, gesso, paint","score":90}
+{"key":"met:550796","source":"met","sourceObjectId":"550796","objectClass":"mask","regionGroup":"egypt","culture":null,"medium":"Wood, paint","score":100}
+{"key":"met:550797","source":"met","sourceObjectId":"550797","objectClass":"mask","regionGroup":"egypt","culture":null,"medium":"Wood, paint","score":100}
+{"key":"met:550798","source":"met","sourceObjectId":"550798","objectClass":"mask","regionGroup":"egypt","culture":null,"medium":"Wood, paint","score":100}
 {"key":"met:550799","source":"met","sourceObjectId":"550799","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood, paint","score":90}
 {"key":"met:550800","source":"met","sourceObjectId":"550800","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:550802","source":"met","sourceObjectId":"550802","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood (sycamore), paint, stucco","score":90}
@@ -12778,9 +12781,6 @@
 {"key":"met:570756","source":"met","sourceObjectId":"570756","objectClass":"mask","regionGroup":"egypt","culture":null,"medium":"Coffin: Wood, paint; Mummy: Linen bandages; Mask: Wax","score":100}
 {"key":"met:570757","source":"met","sourceObjectId":"570757","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:571079","source":"met","sourceObjectId":"571079","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Flint","score":10}
-{"key":"met:571223","source":"met","sourceObjectId":"571223","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Flint","score":10}
-{"key":"met:571227","source":"met","sourceObjectId":"571227","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Flint","score":10}
-{"key":"met:571228","source":"met","sourceObjectId":"571228","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Flint","score":10}
 {"key":"met:571362","source":"met","sourceObjectId":"571362","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Limestone","score":10}
 {"key":"met:571598","source":"met","sourceObjectId":"571598","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Bronze","score":60}
 {"key":"met:571620","source":"met","sourceObjectId":"571620","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Sandstone","score":10}
@@ -17518,6 +17518,7 @@
 {"key":"met:479636","source":"met","sourceObjectId":"479636","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian possibly","medium":"Glass","score":40}
 {"key":"met:479656","source":"met","sourceObjectId":"479656","objectClass":"other","regionGroup":"egypt","culture":"Egyptian","medium":"Papyrus, ink","score":3}
 {"key":"met:479681","source":"met","sourceObjectId":"479681","objectClass":"other","regionGroup":"egypt","culture":"Egyptian","medium":"Tempera on paper","score":10}
+{"key":"met:709305","source":"met","sourceObjectId":"709305","objectClass":"pottery","regionGroup":"egypt","culture":"Coptic","medium":"Glass","score":30}
 {"key":"met:812961","source":"met","sourceObjectId":"812961","objectClass":"other","regionGroup":"egypt","culture":"Egyptian","medium":"Polychrome wool and undyed linen; tapestry weave","score":10}
 {"key":"met:812963","source":"met","sourceObjectId":"812963","objectClass":"other","regionGroup":"egypt","culture":"Egyptian","medium":"Silk","score":10}
 {"key":"met:812964","source":"met","sourceObjectId":"812964","objectClass":"other","regionGroup":"egypt","culture":"Egyptian","medium":"Linen, wool","score":10}
