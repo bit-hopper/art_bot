@@ -49,6 +49,13 @@ condition_image_threshold: 0.6    # calibrated 2026-11-05 on the 582 posted imag
 condition_fail_closed_sources: [louvre, smb, met]   # owner 2026-11-06: corroded bronzes come from these; if the model cannot run, refuse the pick (the next hour retries) rather than post unchecked
 condition_terms: [corroded, corrosion, encrusted, encrustation, concretion, korrodiert, korrosion, verkrustet, verkrustung, corrodé, corrodée, incrusté, incrustée, concrétion, oxydé]
 
+# Withered metal (owner 2026-12-15: "such withered artifacts lack any awe"; a corroded Osiris bronze got through at 0.54 on the check above
+# because it lumps a ruler or colour chart in with corrosion). For a record whose medium or object type names one of these metals, the
+# image is also asked one direct question: corroded or clean. Calibrated on the bot's 425 past metal posts: ranks 1 to 14 (0.91 and
+# up) were all crusted or fragmentary pieces, rank 15 (0.84) was a necklace. Same fail-closed sources as condition_image_threshold. 0 turns it off.
+metal_corrosion_threshold: 0.9
+metal_medium_terms: [bronze, copper, kupfer, cuivre, cuivreux, brass, messing, laiton, iron, eisen, fer, metal, metall, métal, alloy, legierung, alliage, silver, silber, argent]   # lead and tin are left out: "lead glaze" and "tin glaze" describe pottery
+
 # Human hair (owner, 2026-11-12: smb:223559, a Bafo "menschlicher Kopf" that "looks like a corpse"; "no human hair"). Supersedes the
 # 2026-11-0x ruling that hair as a decorative material was fine. Blocked whenever the medium or title names human hair, museum wording in
 # the original language (the check runs before translation). Plain "hair", "Haar" or animal hair is untouched. The look of the object

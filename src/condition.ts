@@ -43,6 +43,49 @@ const clip: CorrosionScorer = async (img) => {
 };
 
 /**
+ * Owner 2026-12-15: "such withered artifacts lack any awe" (a corroded Osiris bronze with a ruler beside it scored 0.54 on the check
+ * above and was posted; the clean steel coil smb:216881, a colour chart beside it, scored 0.81 and was refused). The check above lumps
+ * four "poor" looks into one softmax, and a ruler or colour chart outweighs corrosion. For records whose medium is metal this second
+ * check asks one direct question instead: a corroded, crusted metal object against a clean one. Calibrated on the bot's 425 past
+ * posts with a metal medium (2026-12-15): the Osiris scored 0.99 and ranked 1; ranks 1 to 14 (0.91 and up) were all crusted, pitted or
+ * fragmentary bronzes and iron, rank 15 (0.84) was a necklace; so 0.9 separates them. Same model, same fail-open or fail-closed rule.
+ */
+const METAL_BAD = "a heavily corroded, crusted, green-encrusted bronze object";
+const METAL_GOOD = "a clean, well-preserved, smooth bronze object";
+
+/** Probability of the "corroded" prompt against the "clean" one, 0 to 1. */
+export type MetalScorer = (img: PreparedImage) => Promise<number>;
+
+const clipMetal: MetalScorer = async (img) => {
+  const { pipeline, RawImage } = await import("@huggingface/transformers");
+  loaded ??= pipeline("zero-shot-image-classification", MODEL) as unknown as NonNullable<typeof loaded>;
+  const classify = await loaded;
+  const raw = await RawImage.fromBlob(new Blob([img.bytes as BlobPart], { type: img.mime }));
+  const out = await classify(raw, [METAL_BAD, METAL_GOOD]);
+  return out.find((o) => o.label === METAL_BAD)?.score ?? 0;
+};
+
+/** True when the record's own medium or object type names a metal (whole words, plurals folded), so the metal check applies. */
+export function isMetalRecord(text: string, terms: string[] | undefined): boolean {
+  if (!terms?.length) return false;
+  const toks = text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean).flatMap((t) => [t, t.replace(/s$/, ""), t.replace(/es$/, "")]);
+  return terms.some((w) => toks.includes(w.toLowerCase()));
+}
+
+/** The reason to reject a metal object whose picture looks corroded or withered, or null. Failure handling as in `conditionReason`. */
+export async function metalCorrosionReason(img: PreparedImage, threshold: number | undefined, score: MetalScorer = clipMetal, opts: ConditionOptions = {}): Promise<string | null> {
+  if (!threshold) return null;
+  try {
+    const s = await score(img);
+    return s >= threshold ? `image looks like a corroded, withered metal object (score ${s.toFixed(2)})` : null;
+  } catch (e) {
+    loaded = null;
+    opts.onError?.(e);
+    return opts.failClosed ? `image not checked for condition (${e instanceof Error ? e.message : e})` : null;
+  }
+}
+
+/**
  * Owner 2026-11-12: smb:223559 (a Bafo "menschlicher Kopf" with real hair, inset teeth and a skin-like face) "looks like a corpse"
  * and "a jumpscare". Same model, a second label set: the SCARY prompts against calm rivals. Calibrated on that one image and the
  * bot's last 50 posts: it scored 0.10 against 0.07 for a scarab and 0.04 for a face mask, and the other 46 scored under 0.01.

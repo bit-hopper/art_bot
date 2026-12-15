@@ -166,6 +166,10 @@ export interface Denylist {
   human_hair_terms?: string[];
   /** Owner 2026-12-15: object kinds with no awe, refused outright when the title or object type names them (not thinned, never let through after max_rejects). */
   low_awe_title_terms?: string[];
+  /** Owner 2026-12-15: for a record whose medium names a metal, the score (0 to 1) of "corroded" against "clean" from which the image is refused; unset or 0 turns it off. */
+  metal_corrosion_threshold?: number;
+  /** Whole words in the medium or object type that make a record a metal object for the check above. */
+  metal_medium_terms?: string[];
   /** CLIP score (0 to 1) from which an image counts as uncanny (corpse-like, horror prop); unset or 0 turns the image check off. Fails open. */
   uncanny_image_threshold?: number;
   /** Museum wording that gets the post a Bluesky "nudity" self-label (sensitive-media blur) instead of a block. */

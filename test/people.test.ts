@@ -3,7 +3,7 @@ import { normaliseMiaRecord } from "../src/adapters/mia.js";
 import { loadDenylist, loadProfile } from "../src/config.js";
 import { denyReason } from "../src/denylist.js";
 import type { PreparedImage } from "../src/image.js";
-import { conditionReason, uncannyReason } from "../src/condition.js";
+import { conditionReason, isMetalRecord, metalCorrosionReason, uncannyReason } from "../src/condition.js";
 import { isPhotograph, photographPeopleReason } from "../src/people.js";
 import { readFileSync } from "node:fs";
 
@@ -52,6 +52,33 @@ describe("uncanny, corpse-like objects (image check)", () => {
 
   it("is on in the shipped config", () => {
     expect(deny.uncanny_image_threshold).toBe(0.08);
+  });
+});
+
+describe("corroded metal objects (metal-only image check)", () => {
+  it("rejects a corroded-looking metal image at or above 0.9, and passes one below it", async () => {
+    expect(await metalCorrosionReason(img, 0.9, async () => 0.99)).toMatch(/withered metal object \(score 0\.99\)/);
+    expect(await metalCorrosionReason(img, 0.9, async () => 0.9)).toMatch(/withered/);
+    expect(await metalCorrosionReason(img, 0.9, async () => 0.84)).toBeNull();
+    expect(await metalCorrosionReason(img, undefined, async () => 1)).toBeNull();
+  });
+
+  it("fails open, or closed for sources that must not post unchecked", async () => {
+    const boom = async () => { throw new Error("offline"); };
+    expect(await metalCorrosionReason(img, 0.9, boom)).toBeNull();
+    expect(await metalCorrosionReason(img, 0.9, boom, { failClosed: true })).toMatch(/not checked/);
+  });
+
+  it("applies only to records whose medium or type names a metal", () => {
+    const terms = deny.metal_medium_terms;
+    expect(isMetalRecord("copper alloy", terms)).toBe(true);
+    expect(isMetalRecord("alliage cuivreux", terms)).toBe(true);
+    expect(isMetalRecord("Bronze, Gelbguss figurine", terms)).toBe(true);
+    expect(isMetalRecord("Bronzes", terms)).toBe(true);
+    expect(isMetalRecord("terracotta", terms)).toBe(false);
+    expect(isMetalRecord("Holz, Leder", terms)).toBe(false);
+    expect(isMetalRecord("ferrule of wood", terms)).toBe(false);
+    expect(isMetalRecord("copper alloy", undefined)).toBe(false);
   });
 });
 
