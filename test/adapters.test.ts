@@ -380,6 +380,15 @@ describe("denylist", () => {
     expect(why({ title: "Shabti of Siptah" })).toBeNull();   // other museums' shabtis stay under the 1-in-10 taste rule
   });
 
+  it("refuses every 'stèle cintrée' (owner 2026-12-15), but not other stelae", () => {
+    const base = normaliseMiaRecord(json("mia/sande-mask-1937.json"), profile);
+    const why = (o: Partial<typeof base>) => denyReason({ ...base, ...o }, deny);
+    expect(why({ title: "stèle cintrée de Ptahmès" })).toBe('no awe "stèle cintrée"');
+    expect(why({ title: "Stele cintree" })).toMatch(/no awe/);
+    expect(why({ title: "stèles cintrées", objectType: "stèle" })).toMatch(/no awe/);
+    expect(why({ title: "Stèle de Ramsès II" })).toBeNull();
+  });
+
   it("blocks anything made with human hair (smb:223559), but not plain or animal hair, nor a toothy boar mask", () => {
     const base = normaliseMiaRecord(json("mia/sande-mask-1937.json"), profile);
     const why = (o: Partial<typeof base>) => denyReason({ ...base, ...o }, deny);
