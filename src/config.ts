@@ -29,9 +29,9 @@ export interface TasteConfig {
   /**
    * Owner 2026-12-15: Egyptian pieces worked in ivory, gold, silver, garnet, lapis or inlay (the Met's ivory whip handle in the shape of a horse and ivory
    * gazelle) are wanted. A row of the Egyptian region whose medium names one of `terms` is drawn `boost` times as often, and after the fetch such a
-   * piece is kept always, unless its title or type names one of `thinned_terms` (shabtis, amulets, scarabs, beads, seals, fragments...).
+   * piece is kept always (`class_terms`: materials that count only for the listed object classes, such as glass for vessels and sculpture, because most Egyptian glass is beads), unless its title or type names one of `thinned_terms` (shabtis, amulets, scarabs, beads, seals, fragments...).
    */
-  precious_egypt?: { boost: number; terms: string[]; thinned_terms: string[] };
+  precious_egypt?: { boost: number; terms: string[]; thinned_terms: string[]; class_terms?: Array<{ terms: string[]; classes: string[] }> };
   /** Owner 2026-12-15: more refined jewellery. A row of kind `jewelry` whose medium names a precious material is drawn `factor` times as often, on top of `kind_boost` and `material`. */
   precious_jewelry_boost?: { factor: number; terms: string[] };
   sahara_metal_boost?: { factor: number; cultures: string[]; medium_terms: string[] };

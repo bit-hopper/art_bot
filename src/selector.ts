@@ -26,7 +26,7 @@ export function rowWeight(row: IndexRow, recent6: LedgerRow[], sourceWeights: Re
   if (row.kind && taste?.kind_boost?.[row.kind]) w *= taste.kind_boost[row.kind]!;
   if (row.named && taste?.named_boost) w *= taste.named_boost;
   const pe = taste?.precious_egypt;
-  if (pe && row.regionGroup === "egypt" && row.medium && hasWholeWord(row.medium, pe.terms)) w *= pe.boost;
+  if (pe && row.regionGroup === "egypt" && isPreciousMedium(row.medium, row.objectClass, pe)) w *= pe.boost;
   const pj = taste?.precious_jewelry_boost;
   if (pj && row.kind === "jewelry" && row.medium && hasWholeWord(row.medium, pj.terms)) w *= pj.factor;
   const sm = taste?.sahara_metal_boost;
@@ -48,10 +48,15 @@ export function keepProbability(a: Artwork, taste?: TasteConfig): number {
   return base;
 }
 
+/** The medium names a precious material (`terms`), or one that counts for this object class only (glass for a vessel, not for a bead). */
+function isPreciousMedium(medium: string | null | undefined, cls: ObjectClass, pe: NonNullable<TasteConfig["precious_egypt"]>): boolean {
+  return !!medium && (hasWholeWord(medium, pe.terms) || (pe.class_terms ?? []).some((c) => c.classes.includes(cls) && hasWholeWord(medium, c.terms)));
+}
+
 /** An Egyptian piece whose medium names a precious material and whose type is not a trinket kind: spared the period thinning too. */
 function isPreciousEgypt(a: Artwork, taste?: TasteConfig): boolean {
   const pe = taste?.precious_egypt;
-  return !!pe && a.regionGroup === "egypt" && !!a.medium && hasWholeWord(a.medium, pe.terms) && !matchesTerms([a.title, a.objectType].filter(Boolean).join(" \n "), [...pe.thinned_terms, ...(taste?.low_interest?.terms ?? [])]);
+  return !!pe && a.regionGroup === "egypt" && isPreciousMedium(a.medium, a.objectClass, pe) && !matchesTerms([a.title, a.objectType].filter(Boolean).join(" \n "), [...pe.thinned_terms, ...(taste?.low_interest?.terms ?? [])]);
 }
 
 /** Jewellery by the record's own type or title (a pin, pendant, earring, necklace, headband...); the same reading as the index row's `kind`. */
@@ -78,7 +83,7 @@ function baseKeepProbability(a: Artwork, taste?: TasteConfig): number {
   if (li?.egypt_osiris && a.regionGroup === "egypt" && matchesTerms(text, li.egypt_osiris.terms)) return li.egypt_osiris.accept;
   // Owner 2026-12-15: an Egyptian piece in ivory, gold, garnet or inlay (a horse whip handle, a gazelle "figurine") is not a shabti-like trinket.
   const pe = taste?.precious_egypt;
-  if (pe && a.regionGroup === "egypt" && a.medium && hasWholeWord(a.medium, pe.terms) && !matchesTerms(text, [...pe.thinned_terms, ...(li?.terms ?? [])])) return 1;
+  if (pe && a.regionGroup === "egypt" && isPreciousMedium(a.medium, a.objectClass, pe) && !matchesTerms(text, [...pe.thinned_terms, ...(li?.terms ?? [])])) return 1;
   if (li?.egypt_strict && a.regionGroup === "egypt" && matchesTerms(text, li.egypt_strict.terms)) return li.egypt_strict.accept;
   if (li && (matchesTerms(text, li.terms) || (a.regionGroup === "egypt" && matchesTerms(text, li.egypt_terms)))) return li.accept;
   // Owner 2026-12-15: small refined jewellery is wanted (gold earrings, pendants, hairpins); only amulets, beads and fragments are not, and

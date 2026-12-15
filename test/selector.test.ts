@@ -418,6 +418,19 @@ describe("taste (owner 2026-11-05: whole, refined objects over small Egyptian pi
     expect(keepProbability(e("Seal impression", "Sealing", "Silver"), taste)).toBe(0.25);
   });
 
+  it("counts glass for Egyptian vessels and sculpture, not for beads and inlays (the Met's glass pomegranate bottle, owner 2026-12-15)", () => {
+    const t = profile.taste!;
+    const off = { ...t, precious_egypt: undefined };
+    const bottle = { ...row(1, "met", "pottery", "egypt"), medium: "Glass" };
+    expect(rowWeight(bottle, [], {}, t)).toBe(rowWeight(bottle, [], {}, off) * 3);
+    const bead = { ...bottle, objectClass: "other-carved-cast" as const };
+    expect(rowWeight(bead, [], {}, t)).toBe(rowWeight(bead, [], {}, off));
+    const e = (title: string, cls: ObjectClass, medium = "Glass") => art(row(1, "met", cls, "egypt"), { title, objectType: title, medium, dateDisplay: "Late Period" });
+    expect(keepProbability(e("Bottle in the Shape of a Pomegranate", "pottery"), taste)).toBe(1);
+    expect(keepProbability(e("Fish-shaped bottle", "sculpture"), taste)).toBe(1);   // a sculpture, not thinned for its period
+    expect(keepProbability(e("Bead", "other-carved-cast"), taste)).toBe(0.125);   // 1 in 4 for a bead, halved again for a Late Period date
+  });
+
   it("draws Egyptian rows in ivory, gold, garnet or inlay 3 times as often, and only Egyptian ones (owner 2026-12-15)", () => {
     const t = profile.taste!;
     const off = { ...t, precious_egypt: undefined };

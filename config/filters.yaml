@@ -19,6 +19,8 @@ profiles:
       precious_egypt:           # owner 2026-12-15: the Met's ivory whip handle in the shape of a horse (544853) and ivory gazelle (544068) "bear the awe factor" and were not coming up (class `other` weight 10; "figurine" kept 1 in 10). Egyptian rows in these materials: 2,349 rows, 2.1% of the draw before
         boost: 3
         terms: [ivory, elfenbein, gold, silver, silber, electrum, garnet, lapis, carnelian, turquoise, amber, inlay, gilt, crystal, ebony]
+        class_terms:              # glass counts for vessels and sculpture only: most Egyptian glass is beads. The Met's glass pomegranate bottle (546259, Ramesside) is the model
+          - { terms: [glass, glas], classes: [pottery, sculpture] }
         thinned_terms: [shabti, ushabti, uschebti, oushebti, ouchebti, chaouabti, serviteur, amulet, amulette, amulett, scarab, scarabée, skarabäus, bead, perle, seal, sealing, empreinte, ostrac, ostrak, stopper, bouchon, osiris]   # still thinned by the rules above even in a precious material; fragments too (low_interest.terms)
       precious_jewelry_boost:   # owner 2026-12-15: "more refined jewellery, more boost if it bears gold or other precious material"; kind jewelry only, stacks on kind_boost (x3) and material (x2 for gold and silver)
         factor: 2
