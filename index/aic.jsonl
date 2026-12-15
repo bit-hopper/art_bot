@@ -12,35 +12,35 @@
 {"key":"aic:633","source":"aic","sourceObjectId":"633","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Glass","score":40}
 {"key":"aic:635","source":"aic","sourceObjectId":"635","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Stone","score":40}
 {"key":"aic:805","source":"aic","sourceObjectId":"805","objectClass":"other","regionGroup":"egypt","culture":"Third intermediate period","medium":"Papyrus and pigment","score":10}
-{"key":"aic:823","source":"aic","sourceObjectId":"823","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:824","source":"aic","sourceObjectId":"824","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:826","source":"aic","sourceObjectId":"826","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:827","source":"aic","sourceObjectId":"827","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:828","source":"aic","sourceObjectId":"828","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:829","source":"aic","sourceObjectId":"829","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:830","source":"aic","sourceObjectId":"830","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:831","source":"aic","sourceObjectId":"831","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:832","source":"aic","sourceObjectId":"832","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:833","source":"aic","sourceObjectId":"833","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
+{"key":"aic:823","source":"aic","sourceObjectId":"823","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:824","source":"aic","sourceObjectId":"824","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:826","source":"aic","sourceObjectId":"826","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:827","source":"aic","sourceObjectId":"827","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:828","source":"aic","sourceObjectId":"828","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:829","source":"aic","sourceObjectId":"829","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:830","source":"aic","sourceObjectId":"830","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:831","source":"aic","sourceObjectId":"831","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:832","source":"aic","sourceObjectId":"832","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:833","source":"aic","sourceObjectId":"833","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
 {"key":"aic:835","source":"aic","sourceObjectId":"835","objectClass":"sculpture","regionGroup":"egypt","culture":"New kingdom","medium":"Copper alloy","score":90}
-{"key":"aic:838","source":"aic","sourceObjectId":"838","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glass","score":40}
-{"key":"aic:839","source":"aic","sourceObjectId":"839","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Glass","score":40}
-{"key":"aic:840","source":"aic","sourceObjectId":"840","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glass","score":40}
-{"key":"aic:841","source":"aic","sourceObjectId":"841","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glass","score":40}
-{"key":"aic:842","source":"aic","sourceObjectId":"842","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glass","score":40}
-{"key":"aic:843","source":"aic","sourceObjectId":"843","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glass","score":40}
+{"key":"aic:838","source":"aic","sourceObjectId":"838","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:839","source":"aic","sourceObjectId":"839","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:840","source":"aic","sourceObjectId":"840","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:841","source":"aic","sourceObjectId":"841","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:842","source":"aic","sourceObjectId":"842","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:843","source":"aic","sourceObjectId":"843","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glass","kind":"jewelry","score":40}
 {"key":"aic:844","source":"aic","sourceObjectId":"844","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Stone","score":40}
-{"key":"aic:925","source":"aic","sourceObjectId":"925","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Greco-roman (egyptian)","medium":"Glass","score":40}
-{"key":"aic:926","source":"aic","sourceObjectId":"926","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:927","source":"aic","sourceObjectId":"927","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:935","source":"aic","sourceObjectId":"935","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:936","source":"aic","sourceObjectId":"936","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:939","source":"aic","sourceObjectId":"939","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:940","source":"aic","sourceObjectId":"940","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:941","source":"aic","sourceObjectId":"941","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:942","source":"aic","sourceObjectId":"942","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:943","source":"aic","sourceObjectId":"943","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","score":40}
-{"key":"aic:1690","source":"aic","sourceObjectId":"1690","objectClass":"other","regionGroup":"egypt","culture":"Ottoman","medium":"Ink and gold on paper with leather binding","score":10}
+{"key":"aic:925","source":"aic","sourceObjectId":"925","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Greco-roman (egyptian)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:926","source":"aic","sourceObjectId":"926","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:927","source":"aic","sourceObjectId":"927","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:935","source":"aic","sourceObjectId":"935","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:936","source":"aic","sourceObjectId":"936","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:939","source":"aic","sourceObjectId":"939","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:940","source":"aic","sourceObjectId":"940","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:941","source":"aic","sourceObjectId":"941","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:942","source":"aic","sourceObjectId":"942","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:943","source":"aic","sourceObjectId":"943","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Islamic (culture or style)","medium":"Glass","kind":"jewelry","score":40}
+{"key":"aic:1690","source":"aic","sourceObjectId":"1690","objectClass":"other","regionGroup":"egypt","culture":"Ottoman","medium":"Ink and gold on paper with leather binding","kind":"islamic","score":10}
 {"key":"aic:5519","source":"aic","sourceObjectId":"5519","objectClass":"other","regionGroup":"egypt","culture":"Roman period (egyptian)","medium":"Lime (linden) wood, beeswax, pigments, gold, textile, and natural resin","score":10}
 {"key":"aic:5520","source":"aic","sourceObjectId":"5520","objectClass":"other","regionGroup":"egypt","culture":"Roman period (egyptian)","medium":"Lime (linden) wood, beeswax, pigments, gold, textile, and natural resin","score":10}
 {"key":"aic:5522","source":"aic","sourceObjectId":"5522","objectClass":"sculpture","regionGroup":"egypt","culture":"Egyptian","medium":"Wood and plaster","score":90}
@@ -112,7 +112,7 @@
 {"key":"aic:25062","source":"aic","sourceObjectId":"25062","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Asante","medium":"Copper alloy","score":90}
 {"key":"aic:25900","source":"aic","sourceObjectId":"25900","objectClass":"mask","regionGroup":"sub-saharan","culture":"Coastal West Africa","medium":"Wood and pigment","score":100}
 {"key":"aic:28110","source":"aic","sourceObjectId":"28110","objectClass":"other","regionGroup":"egypt","culture":"Third intermediate period","medium":"Faience","score":10}
-{"key":"aic:28410","source":"aic","sourceObjectId":"28410","objectClass":"other","regionGroup":"north-africa","culture":"Islamic (culture or style)","medium":"Ink and gold on parchment","score":10}
+{"key":"aic:28410","source":"aic","sourceObjectId":"28410","objectClass":"other","regionGroup":"north-africa","culture":"Islamic (culture or style)","medium":"Ink and gold on parchment","kind":"islamic","score":10}
 {"key":"aic:28825","source":"aic","sourceObjectId":"28825","objectClass":"sculpture","regionGroup":"egypt","culture":"Ptolemaic","medium":"Glazed stone","score":90}
 {"key":"aic:30731","source":"aic","sourceObjectId":"30731","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Shamaye","medium":"Wood, brass, and ivory","score":90}
 {"key":"aic:31581","source":"aic","sourceObjectId":"31581","objectClass":"mask","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Wood and pigment","score":100}
@@ -193,8 +193,8 @@
 {"key":"aic:64370","source":"aic","sourceObjectId":"64370","objectClass":"pottery","regionGroup":"egypt","culture":"Predynastic","medium":"Ceramic and pigment","score":60}
 {"key":"aic:64376","source":"aic","sourceObjectId":"64376","objectClass":"sculpture","regionGroup":"egypt","culture":"Egyptian","medium":"Limestone and pigment","score":90}
 {"key":"aic:64913","source":"aic","sourceObjectId":"64913","objectClass":"pottery","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Travertine (Egyptian alabaster)","score":60}
-{"key":"aic:65627","source":"aic","sourceObjectId":"65627","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Ptolemaic","medium":"Glass and gold","score":40}
-{"key":"aic:67374","source":"aic","sourceObjectId":"67374","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Ptolemaic","medium":"Glass","score":40}
+{"key":"aic:65627","source":"aic","sourceObjectId":"65627","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Ptolemaic","medium":"Glass and gold","kind":"jewelry","score":40}
+{"key":"aic:67374","source":"aic","sourceObjectId":"67374","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Ptolemaic","medium":"Glass","kind":"jewelry","score":40}
 {"key":"aic:67486","source":"aic","sourceObjectId":"67486","objectClass":"pottery","regionGroup":"egypt","culture":"Egyptian","medium":"Glass, core-formed technique","score":60}
 {"key":"aic:67851","source":"aic","sourceObjectId":"67851","objectClass":"other","regionGroup":"egypt","culture":"Ptolemaic","medium":"Glass, mosaic technique","score":10}
 {"key":"aic:67853","source":"aic","sourceObjectId":"67853","objectClass":"other","regionGroup":"egypt","culture":"Ptolemaic","medium":"Glass, mosaic technique","score":10}
@@ -276,9 +276,9 @@
 {"key":"aic:120301","source":"aic","sourceObjectId":"120301","objectClass":"other","regionGroup":"egypt","culture":"Ptolemaic","medium":"Limestone","score":10}
 {"key":"aic:120302","source":"aic","sourceObjectId":"120302","objectClass":"pottery","regionGroup":"egypt","culture":"New kingdom","medium":"Travertine (Egyptian alabaster)","score":60}
 {"key":"aic:120322","source":"aic","sourceObjectId":"120322","objectClass":"mask","regionGroup":"sub-saharan","culture":"Lega","medium":"Wood, pigment, and fiber","score":100}
-{"key":"aic:120326","source":"aic","sourceObjectId":"120326","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Baule","medium":"Gold","score":40}
-{"key":"aic:120330","source":"aic","sourceObjectId":"120330","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Baule","medium":"Gold","score":40}
-{"key":"aic:120332","source":"aic","sourceObjectId":"120332","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Baule","medium":"Gold","score":40}
+{"key":"aic:120326","source":"aic","sourceObjectId":"120326","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Baule","medium":"Gold","kind":"jewelry","score":40}
+{"key":"aic:120330","source":"aic","sourceObjectId":"120330","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Baule","medium":"Gold","kind":"jewelry","score":40}
+{"key":"aic:120332","source":"aic","sourceObjectId":"120332","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Baule","medium":"Gold","kind":"jewelry","score":40}
 {"key":"aic:120334","source":"aic","sourceObjectId":"120334","objectClass":"pottery","regionGroup":"egypt","culture":"New kingdom","medium":"Travertine (Egyptian alabaster)","score":60}
 {"key":"aic:120336","source":"aic","sourceObjectId":"120336","objectClass":"pottery","regionGroup":"egypt","culture":"New kingdom","medium":"Serpentinite","score":60}
 {"key":"aic:120347","source":"aic","sourceObjectId":"120347","objectClass":"sculpture","regionGroup":"egypt","culture":"Twenty-sixth dynasty","medium":"Copper alloy and gold","score":90}
@@ -329,7 +329,7 @@
 {"key":"aic:130108","source":"aic","sourceObjectId":"130108","objectClass":"pottery","regionGroup":"egypt","culture":"Early dynastic (egyptian)","medium":"Travertine (Egyptian alabaster)","score":60}
 {"key":"aic:132068","source":"aic","sourceObjectId":"132068","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Glass","score":40}
 {"key":"aic:132070","source":"aic","sourceObjectId":"132070","objectClass":"mask","regionGroup":"egypt","culture":"Ptolemaic","medium":"Glass, mosaic glass technique","score":100}
-{"key":"aic:132072","source":"aic","sourceObjectId":"132072","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Phoenician","medium":"Glass, rod-formed technique","score":40}
+{"key":"aic:132072","source":"aic","sourceObjectId":"132072","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Phoenician","medium":"Glass, rod-formed technique","kind":"jewelry","score":40}
 {"key":"aic:132128","source":"aic","sourceObjectId":"132128","objectClass":"other","regionGroup":"egypt","culture":"Old kingdom","medium":"Limestone","score":10}
 {"key":"aic:132507","source":"aic","sourceObjectId":"132507","objectClass":"pottery","regionGroup":"egypt","culture":"New kingdom","medium":"Ceramic","score":60}
 {"key":"aic:132512","source":"aic","sourceObjectId":"132512","objectClass":"pottery","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Faience","score":60}
@@ -488,7 +488,7 @@
 {"key":"aic:134336","source":"aic","sourceObjectId":"134336","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Second intermediate period","medium":"Glazed steatite","score":40}
 {"key":"aic:134337","source":"aic","sourceObjectId":"134337","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glazed steatite","score":40}
 {"key":"aic:134338","source":"aic","sourceObjectId":"134338","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glazed steatite","score":40}
-{"key":"aic:134340","source":"aic","sourceObjectId":"134340","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Stone","score":40}
+{"key":"aic:134340","source":"aic","sourceObjectId":"134340","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Stone","kind":"scepter","score":40}
 {"key":"aic:134341","source":"aic","sourceObjectId":"134341","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Glazed steatite","score":40}
 {"key":"aic:134342","source":"aic","sourceObjectId":"134342","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
 {"key":"aic:134343","source":"aic","sourceObjectId":"134343","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Stone","score":40}
@@ -603,7 +603,7 @@
 {"key":"aic:134649","source":"aic","sourceObjectId":"134649","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Middle kingdom","medium":"Amethyst","score":40}
 {"key":"aic:135124","source":"aic","sourceObjectId":"135124","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Faience","score":40}
 {"key":"aic:135125","source":"aic","sourceObjectId":"135125","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
-{"key":"aic:135126","source":"aic","sourceObjectId":"135126","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
+{"key":"aic:135126","source":"aic","sourceObjectId":"135126","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
 {"key":"aic:135127","source":"aic","sourceObjectId":"135127","objectClass":"sculpture","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Wood, textile, and pigment","score":90}
 {"key":"aic:135128","source":"aic","sourceObjectId":"135128","objectClass":"other","regionGroup":"egypt","culture":"Ptolemaic","medium":"Linen, cartonnage, human remains","score":10}
 {"key":"aic:135132","source":"aic","sourceObjectId":"135132","objectClass":"sculpture","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Copper alloy","score":90}
@@ -616,7 +616,7 @@
 {"key":"aic:135173","source":"aic","sourceObjectId":"135173","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
 {"key":"aic:135178","source":"aic","sourceObjectId":"135178","objectClass":"pottery","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Travertine (Egyptian alabaster)","score":60}
 {"key":"aic:135186","source":"aic","sourceObjectId":"135186","objectClass":"pottery","regionGroup":"egypt","culture":"Twelfth dynasty","medium":"Anhydrite","score":60}
-{"key":"aic:135534","source":"aic","sourceObjectId":"135534","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Glass beads, cloth, and leather","score":40}
+{"key":"aic:135534","source":"aic","sourceObjectId":"135534","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Glass beads, cloth, and leather","kind":"jewelry","score":40}
 {"key":"aic:135538","source":"aic","sourceObjectId":"135538","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Cloth, glass beads, and thread","score":10}
 {"key":"aic:135539","source":"aic","sourceObjectId":"135539","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Fante","medium":"Blackened terracotta","score":90}
 {"key":"aic:135545","source":"aic","sourceObjectId":"135545","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Babessi","medium":"Blackened terracotta","score":60}
@@ -634,7 +634,7 @@
 {"key":"aic:135843","source":"aic","sourceObjectId":"135843","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Stone","score":40}
 {"key":"aic:135844","source":"aic","sourceObjectId":"135844","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Stone","score":40}
 {"key":"aic:135845","source":"aic","sourceObjectId":"135845","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Stone","score":40}
-{"key":"aic:135846","source":"aic","sourceObjectId":"135846","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Carnelian","score":40}
+{"key":"aic:135846","source":"aic","sourceObjectId":"135846","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Carnelian","kind":"jewelry","score":40}
 {"key":"aic:135847","source":"aic","sourceObjectId":"135847","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Stone","score":40}
 {"key":"aic:135848","source":"aic","sourceObjectId":"135848","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Stone","score":40}
 {"key":"aic:135850","source":"aic","sourceObjectId":"135850","objectClass":"pottery","regionGroup":"egypt","culture":"Predynastic","medium":"Ceramic","score":60}
@@ -717,7 +717,7 @@
 {"key":"aic:136087","source":"aic","sourceObjectId":"136087","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Faience","score":40}
 {"key":"aic:136089","source":"aic","sourceObjectId":"136089","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Faience","score":40}
 {"key":"aic:136090","source":"aic","sourceObjectId":"136090","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Faience","score":40}
-{"key":"aic:136091","source":"aic","sourceObjectId":"136091","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Bronze","score":40}
+{"key":"aic:136091","source":"aic","sourceObjectId":"136091","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Bronze","kind":"jewelry","score":40}
 {"key":"aic:136092","source":"aic","sourceObjectId":"136092","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Faience","score":40}
 {"key":"aic:136093","source":"aic","sourceObjectId":"136093","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Faience","score":40}
 {"key":"aic:136096","source":"aic","sourceObjectId":"136096","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Twelfth dynasty","medium":"Carnelian","score":40}
@@ -858,7 +858,7 @@
 {"key":"aic:140347","source":"aic","sourceObjectId":"140347","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:140348","source":"aic","sourceObjectId":"140348","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:140349","source":"aic","sourceObjectId":"140349","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
-{"key":"aic:140350","source":"aic","sourceObjectId":"140350","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
+{"key":"aic:140350","source":"aic","sourceObjectId":"140350","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","kind":"scepter","score":40}
 {"key":"aic:140351","source":"aic","sourceObjectId":"140351","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:140352","source":"aic","sourceObjectId":"140352","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:140353","source":"aic","sourceObjectId":"140353","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Faience","score":40}
@@ -902,8 +902,8 @@
 {"key":"aic:140647","source":"aic","sourceObjectId":"140647","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Gold","score":40}
 {"key":"aic:140649","source":"aic","sourceObjectId":"140649","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Faience","score":40}
 {"key":"aic:140651","source":"aic","sourceObjectId":"140651","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Faience and modern cotton fiber","score":40}
-{"key":"aic:140654","source":"aic","sourceObjectId":"140654","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
-{"key":"aic:140655","source":"aic","sourceObjectId":"140655","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
+{"key":"aic:140654","source":"aic","sourceObjectId":"140654","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
+{"key":"aic:140655","source":"aic","sourceObjectId":"140655","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
 {"key":"aic:140661","source":"aic","sourceObjectId":"140661","objectClass":"other","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":10}
 {"key":"aic:140665","source":"aic","sourceObjectId":"140665","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:140678","source":"aic","sourceObjectId":"140678","objectClass":"other","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":10}
@@ -925,7 +925,7 @@
 {"key":"aic:140709","source":"aic","sourceObjectId":"140709","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Middle kingdom","medium":"Carnelian","score":40}
 {"key":"aic:140710","source":"aic","sourceObjectId":"140710","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:140712","source":"aic","sourceObjectId":"140712","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
-{"key":"aic:140718","source":"aic","sourceObjectId":"140718","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Twelfth dynasty","medium":"Shell","score":40}
+{"key":"aic:140718","source":"aic","sourceObjectId":"140718","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Twelfth dynasty","medium":"Shell","kind":"jewelry","score":40}
 {"key":"aic:140720","source":"aic","sourceObjectId":"140720","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:140721","source":"aic","sourceObjectId":"140721","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Faience","score":40}
 {"key":"aic:140722","source":"aic","sourceObjectId":"140722","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Steatite","score":40}
@@ -1036,7 +1036,7 @@
 {"key":"aic:140935","source":"aic","sourceObjectId":"140935","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:140936","source":"aic","sourceObjectId":"140936","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:140943","source":"aic","sourceObjectId":"140943","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Faience","score":40}
-{"key":"aic:140945","source":"aic","sourceObjectId":"140945","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Faience","score":40}
+{"key":"aic:140945","source":"aic","sourceObjectId":"140945","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Third intermediate period","medium":"Faience","kind":"jewelry","score":40}
 {"key":"aic:140946","source":"aic","sourceObjectId":"140946","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Faience","score":40}
 {"key":"aic:140947","source":"aic","sourceObjectId":"140947","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Late period (egyptian)","medium":"Faience","score":40}
 {"key":"aic:140951","source":"aic","sourceObjectId":"140951","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
@@ -1088,17 +1088,17 @@
 {"key":"aic:141170","source":"aic","sourceObjectId":"141170","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Amarna period","medium":"Faience","score":40}
 {"key":"aic:141171","source":"aic","sourceObjectId":"141171","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Amarna period","medium":"Faience","score":40}
 {"key":"aic:141172","source":"aic","sourceObjectId":"141172","objectClass":"other","regionGroup":"egypt","culture":"Nineteenth dynasty","medium":"Stone","score":10}
-{"key":"aic:141173","source":"aic","sourceObjectId":"141173","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
+{"key":"aic:141173","source":"aic","sourceObjectId":"141173","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
 {"key":"aic:141175","source":"aic","sourceObjectId":"141175","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Faience","score":40}
 {"key":"aic:141176","source":"aic","sourceObjectId":"141176","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Faience","score":40}
-{"key":"aic:141177","source":"aic","sourceObjectId":"141177","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Carnelian","score":40}
+{"key":"aic:141177","source":"aic","sourceObjectId":"141177","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Carnelian","kind":"jewelry","score":40}
 {"key":"aic:141178","source":"aic","sourceObjectId":"141178","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Faience","score":40}
 {"key":"aic:141179","source":"aic","sourceObjectId":"141179","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Faience","score":40}
 {"key":"aic:141180","source":"aic","sourceObjectId":"141180","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Amarna period","medium":"Faience","score":40}
 {"key":"aic:141181","source":"aic","sourceObjectId":"141181","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Amarna period","medium":"Faience","score":40}
 {"key":"aic:141182","source":"aic","sourceObjectId":"141182","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Amarna period","medium":"Faience","score":40}
 {"key":"aic:141183","source":"aic","sourceObjectId":"141183","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Faience","score":40}
-{"key":"aic:141212","source":"aic","sourceObjectId":"141212","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
+{"key":"aic:141212","source":"aic","sourceObjectId":"141212","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
 {"key":"aic:141213","source":"aic","sourceObjectId":"141213","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Faience","score":40}
 {"key":"aic:141214","source":"aic","sourceObjectId":"141214","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Faience","score":40}
 {"key":"aic:141215","source":"aic","sourceObjectId":"141215","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Faience","score":40}
@@ -1118,7 +1118,7 @@
 {"key":"aic:141229","source":"aic","sourceObjectId":"141229","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:141230","source":"aic","sourceObjectId":"141230","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:141231","source":"aic","sourceObjectId":"141231","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
-{"key":"aic:141232","source":"aic","sourceObjectId":"141232","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
+{"key":"aic:141232","source":"aic","sourceObjectId":"141232","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","kind":"jewelry","score":40}
 {"key":"aic:141233","source":"aic","sourceObjectId":"141233","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:141234","source":"aic","sourceObjectId":"141234","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:141235","source":"aic","sourceObjectId":"141235","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
@@ -1130,14 +1130,14 @@
 {"key":"aic:141241","source":"aic","sourceObjectId":"141241","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:141242","source":"aic","sourceObjectId":"141242","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:141243","source":"aic","sourceObjectId":"141243","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
-{"key":"aic:141244","source":"aic","sourceObjectId":"141244","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
-{"key":"aic:141245","source":"aic","sourceObjectId":"141245","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
-{"key":"aic:141246","source":"aic","sourceObjectId":"141246","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
-{"key":"aic:141247","source":"aic","sourceObjectId":"141247","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
-{"key":"aic:141248","source":"aic","sourceObjectId":"141248","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
-{"key":"aic:141249","source":"aic","sourceObjectId":"141249","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
-{"key":"aic:141250","source":"aic","sourceObjectId":"141250","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
-{"key":"aic:141251","source":"aic","sourceObjectId":"141251","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","score":40}
+{"key":"aic:141244","source":"aic","sourceObjectId":"141244","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
+{"key":"aic:141245","source":"aic","sourceObjectId":"141245","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
+{"key":"aic:141246","source":"aic","sourceObjectId":"141246","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
+{"key":"aic:141247","source":"aic","sourceObjectId":"141247","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
+{"key":"aic:141248","source":"aic","sourceObjectId":"141248","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
+{"key":"aic:141249","source":"aic","sourceObjectId":"141249","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
+{"key":"aic:141250","source":"aic","sourceObjectId":"141250","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
+{"key":"aic:141251","source":"aic","sourceObjectId":"141251","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience","kind":"jewelry","score":40}
 {"key":"aic:141252","source":"aic","sourceObjectId":"141252","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:141253","source":"aic","sourceObjectId":"141253","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
 {"key":"aic:141254","source":"aic","sourceObjectId":"141254","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Faience","score":40}
@@ -1152,7 +1152,7 @@
 {"key":"aic:141266","source":"aic","sourceObjectId":"141266","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Middle kingdom","medium":"Amethyst","score":40}
 {"key":"aic:141269","source":"aic","sourceObjectId":"141269","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Glass","score":40}
 {"key":"aic:141271","source":"aic","sourceObjectId":"141271","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Egyptian","medium":"Stone","score":40}
-{"key":"aic:141273","source":"aic","sourceObjectId":"141273","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Roman period (egyptian)","medium":"Glass","score":40}
+{"key":"aic:141273","source":"aic","sourceObjectId":"141273","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Roman period (egyptian)","medium":"Glass","kind":"jewelry","score":40}
 {"key":"aic:141274","source":"aic","sourceObjectId":"141274","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Coptic (period)","medium":"Stone","score":40}
 {"key":"aic:141275","source":"aic","sourceObjectId":"141275","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Roman period (egyptian)","medium":"Faience","score":40}
 {"key":"aic:141278","source":"aic","sourceObjectId":"141278","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Eighteenth dynasty","medium":"Glass","score":40}
@@ -1177,7 +1177,7 @@
 {"key":"aic:144353","source":"aic","sourceObjectId":"144353","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Dogon","medium":"Wood and sacrificial material","score":90}
 {"key":"aic:145678","source":"aic","sourceObjectId":"145678","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Zulu","medium":"Wood and pigment","score":40}
 {"key":"aic:145679","source":"aic","sourceObjectId":"145679","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Zulu","medium":"Blackened terracotta","score":60}
-{"key":"aic:145930","source":"aic","sourceObjectId":"145930","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Baule","medium":"Gold","score":40}
+{"key":"aic:145930","source":"aic","sourceObjectId":"145930","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Baule","medium":"Gold","kind":"jewelry","score":40}
 {"key":"aic:146861","source":"aic","sourceObjectId":"146861","objectClass":"pottery","regionGroup":"sub-saharan","culture":"20th Century","medium":"Terracotta and slip","score":60}
 {"key":"aic:146935","source":"aic","sourceObjectId":"146935","objectClass":"mask","regionGroup":"sub-saharan","culture":"Bamana","medium":"Wood, horn, quills, and sacrificial material","score":100}
 {"key":"aic:146937","source":"aic","sourceObjectId":"146937","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Bamana","medium":"Wood and pigment","score":90}
@@ -1186,8 +1186,8 @@
 {"key":"aic:146961","source":"aic","sourceObjectId":"146961","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante","medium":"Wood and gold leaf","score":10}
 {"key":"aic:147661","source":"aic","sourceObjectId":"147661","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Kwahu","medium":"Terracotta","score":60}
 {"key":"aic:147662","source":"aic","sourceObjectId":"147662","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Baatonu","medium":"Terracotta","score":60}
-{"key":"aic:148324","source":"aic","sourceObjectId":"148324","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Kuba","medium":"Jute, raffia, cowrie shells, and beads","score":40}
-{"key":"aic:148325","source":"aic","sourceObjectId":"148325","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Kuba","medium":"Jute, raffia, cowrie shells, and beads","score":40}
+{"key":"aic:148324","source":"aic","sourceObjectId":"148324","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Kuba","medium":"Jute, raffia, cowrie shells, and beads","kind":"jewelry","score":40}
+{"key":"aic:148325","source":"aic","sourceObjectId":"148325","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Kuba","medium":"Jute, raffia, cowrie shells, and beads","kind":"jewelry","score":40}
 {"key":"aic:148326","source":"aic","sourceObjectId":"148326","objectClass":"other","regionGroup":"sub-saharan","culture":"Kuba","medium":"Jute, raffia, cowrie shells, and beads","score":10}
 {"key":"aic:148330","source":"aic","sourceObjectId":"148330","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Bamileke","medium":"Wood and pigments","score":90}
 {"key":"aic:148333","source":"aic","sourceObjectId":"148333","objectClass":"other","regionGroup":"sub-saharan","culture":"Lobi","medium":"Wood","score":10}
@@ -1339,20 +1339,20 @@
 {"key":"aic:185818","source":"aic","sourceObjectId":"185818","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Dogon","medium":"Wood","score":90}
 {"key":"aic:185854","source":"aic","sourceObjectId":"185854","objectClass":"mask","regionGroup":"sub-saharan","culture":"Bamana","medium":"Wood, copper, and indigo","score":100}
 {"key":"aic:185857","source":"aic","sourceObjectId":"185857","objectClass":"mask","regionGroup":"sub-saharan","culture":"Igbo","medium":"Wood and pigment","score":100}
-{"key":"aic:185862","source":"aic","sourceObjectId":"185862","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Luba","medium":"Hippopotamus tooth","score":40}
+{"key":"aic:185862","source":"aic","sourceObjectId":"185862","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Luba","medium":"Hippopotamus tooth","kind":"jewelry","score":40}
 {"key":"aic:185863","source":"aic","sourceObjectId":"185863","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Dogon","medium":"Copper alloy","score":40}
-{"key":"aic:185865","source":"aic","sourceObjectId":"185865","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Igbo","medium":"Ivory","score":40}
+{"key":"aic:185865","source":"aic","sourceObjectId":"185865","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Igbo","medium":"Ivory","kind":"jewelry","score":40}
 {"key":"aic:186387","source":"aic","sourceObjectId":"186387","objectClass":"other","regionGroup":"sub-saharan","culture":"Ethiopia","medium":"Copper, bronze, and brass","score":10}
 {"key":"aic:186622","source":"aic","sourceObjectId":"186622","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Wongo","medium":"Wood","score":60}
-{"key":"aic:186645","source":"aic","sourceObjectId":"186645","objectClass":"other","regionGroup":"sub-saharan","culture":"Swahili","medium":"Wood","score":10}
-{"key":"aic:186646","source":"aic","sourceObjectId":"186646","objectClass":"other","regionGroup":"sub-saharan","culture":"Swahili","medium":"Wood","score":10}
-{"key":"aic:186647","source":"aic","sourceObjectId":"186647","objectClass":"other","regionGroup":"sub-saharan","culture":"Swahili","medium":"Wood","score":10}
+{"key":"aic:186645","source":"aic","sourceObjectId":"186645","objectClass":"other","regionGroup":"sub-saharan","culture":"Swahili","medium":"Wood","kind":"islamic","score":10}
+{"key":"aic:186646","source":"aic","sourceObjectId":"186646","objectClass":"other","regionGroup":"sub-saharan","culture":"Swahili","medium":"Wood","kind":"islamic","score":10}
+{"key":"aic:186647","source":"aic","sourceObjectId":"186647","objectClass":"other","regionGroup":"sub-saharan","culture":"Swahili","medium":"Wood","kind":"islamic","score":10}
 {"key":"aic:186668","source":"aic","sourceObjectId":"186668","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Nupe","medium":"Terracotta","score":60}
 {"key":"aic:186669","source":"aic","sourceObjectId":"186669","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Nupe","medium":"Terracotta","score":60}
 {"key":"aic:186672","source":"aic","sourceObjectId":"186672","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Mfumte","medium":"Terracotta","score":60}
 {"key":"aic:186677","source":"aic","sourceObjectId":"186677","objectClass":"other","regionGroup":"sub-saharan","culture":"Akan","medium":"Bronze","score":10}
 {"key":"aic:186714","source":"aic","sourceObjectId":"186714","objectClass":"other","regionGroup":"sub-saharan","culture":"Nuna","medium":"Wood and leather","score":10}
-{"key":"aic:186717","source":"aic","sourceObjectId":"186717","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Senufo","medium":"Copper alloy","score":40}
+{"key":"aic:186717","source":"aic","sourceObjectId":"186717","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Senufo","medium":"Copper alloy","kind":"jewelry","score":40}
 {"key":"aic:187141","source":"aic","sourceObjectId":"187141","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kwere","medium":"Wood and kaolin","score":90}
 {"key":"aic:187528","source":"aic","sourceObjectId":"187528","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Fang","medium":"Wood and copper","score":90}
 {"key":"aic:189595","source":"aic","sourceObjectId":"189595","objectClass":"mask","regionGroup":"sub-saharan","culture":"Bamana","medium":"Wood, metal, brass tacks, and grasses","score":100}
@@ -1392,8 +1392,8 @@
 {"key":"aic:193107","source":"aic","sourceObjectId":"193107","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante","medium":"Copper alloy","score":10}
 {"key":"aic:193108","source":"aic","sourceObjectId":"193108","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Senufo","medium":"Copper alloy","score":40}
 {"key":"aic:193109","source":"aic","sourceObjectId":"193109","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Senufo","medium":"Copper alloy","score":40}
-{"key":"aic:193110","source":"aic","sourceObjectId":"193110","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Frafra","medium":"Copper alloy","score":40}
-{"key":"aic:193111","source":"aic","sourceObjectId":"193111","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Asante","medium":"Copper alloy","score":40}
+{"key":"aic:193110","source":"aic","sourceObjectId":"193110","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Frafra","medium":"Copper alloy","kind":"jewelry","score":40}
+{"key":"aic:193111","source":"aic","sourceObjectId":"193111","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Asante","medium":"Copper alloy","kind":"jewelry","score":40}
 {"key":"aic:193432","source":"aic","sourceObjectId":"193432","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante","medium":"Calabash, sticks, cloth, and string","score":10}
 {"key":"aic:193433","source":"aic","sourceObjectId":"193433","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante","medium":"Calabash","score":10}
 {"key":"aic:193434","source":"aic","sourceObjectId":"193434","objectClass":"other","regionGroup":"sub-saharan","culture":"Asante","medium":"Calabash","score":10}
@@ -1443,11 +1443,11 @@
 {"key":"aic:199858","source":"aic","sourceObjectId":"199858","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Glass beads, cloth, and string","score":10}
 {"key":"aic:199859","source":"aic","sourceObjectId":"199859","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Glass beads, cloth, and string","score":10}
 {"key":"aic:201819","source":"aic","sourceObjectId":"201819","objectClass":"other","regionGroup":"north-africa","culture":"Tekna","medium":"Nylon and polypropylene hair, amber, coral, shell, silver, carnelian, and glass ","score":10}
-{"key":"aic:201820","source":"aic","sourceObjectId":"201820","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Tekna","medium":"Wood, silver, copper, amber, silk, and carnelian","score":40}
-{"key":"aic:201821","source":"aic","sourceObjectId":"201821","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Moors","medium":"Wood, leather, iron, brass, copper, and Bakelite","score":40}
-{"key":"aic:201822","source":"aic","sourceObjectId":"201822","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Trarza","medium":"Silver and copper alloy","score":40}
-{"key":"aic:201823","source":"aic","sourceObjectId":"201823","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Tekna","medium":"Silver and copper alloy","score":40}
-{"key":"aic:201824","source":"aic","sourceObjectId":"201824","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Tekna","medium":"Silver and copper alloy","score":40}
+{"key":"aic:201820","source":"aic","sourceObjectId":"201820","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Tekna","medium":"Wood, silver, copper, amber, silk, and carnelian","kind":"jewelry","score":40}
+{"key":"aic:201821","source":"aic","sourceObjectId":"201821","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Moors","medium":"Wood, leather, iron, brass, copper, and Bakelite","kind":"jewelry","score":40}
+{"key":"aic:201822","source":"aic","sourceObjectId":"201822","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Trarza","medium":"Silver and copper alloy","kind":"jewelry","score":40}
+{"key":"aic:201823","source":"aic","sourceObjectId":"201823","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Tekna","medium":"Silver and copper alloy","kind":"jewelry","score":40}
+{"key":"aic:201824","source":"aic","sourceObjectId":"201824","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Tekna","medium":"Silver and copper alloy","kind":"jewelry","score":40}
 {"key":"aic:203350","source":"aic","sourceObjectId":"203350","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Nyamwezi","medium":"Wood and metal","score":90}
 {"key":"aic:207313","source":"aic","sourceObjectId":"207313","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Zulu","medium":"Wood with burnt wood","score":90}
 {"key":"aic:207325","source":"aic","sourceObjectId":"207325","objectClass":"other","regionGroup":"sub-saharan","culture":"Baule","medium":"Leather, fur, gourd, shell, and wood","score":10}
@@ -1456,7 +1456,7 @@
 {"key":"aic:213619","source":"aic","sourceObjectId":"213619","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Asante","medium":"Wood and pigment","score":90}
 {"key":"aic:215009","source":"aic","sourceObjectId":"215009","objectClass":"other","regionGroup":"egypt","culture":"Mamluk","medium":"Ink, opaque watercolor, and gold on paper","score":10}
 {"key":"aic:215630","source":"aic","sourceObjectId":"215630","objectClass":"other","regionGroup":"sub-saharan","culture":"Ndengese","medium":"Six strips joined: raffia, plain weaves; pieced; appliquéd with raffia, plain we","score":10}
-{"key":"aic:216809","source":"aic","sourceObjectId":"216809","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Tuareg","medium":"Amber, copal, or synthetic materials resembling amber","score":40}
+{"key":"aic:216809","source":"aic","sourceObjectId":"216809","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Tuareg","medium":"Amber, copal, or synthetic materials resembling amber","kind":"jewelry","score":40}
 {"key":"aic:218594","source":"aic","sourceObjectId":"218594","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Igbo","medium":"Wood, pigment, and iron","score":90}
 {"key":"aic:229885","source":"aic","sourceObjectId":"229885","objectClass":"other","regionGroup":"sub-saharan","culture":"Zulu","medium":"Grass fiber, fat, ochre, metal, and pigment","score":10}
 {"key":"aic:229886","source":"aic","sourceObjectId":"229886","objectClass":"other","regionGroup":"sub-saharan","culture":"Zulu","medium":"Human hair, twine, cloth, and pigment","score":10}
@@ -1504,40 +1504,40 @@
 {"key":"aic:259404","source":"aic","sourceObjectId":"259404","objectClass":"other","regionGroup":"sub-saharan","culture":"Kenyan","medium":"Animal horn and metal","score":10}
 {"key":"aic:259405","source":"aic","sourceObjectId":"259405","objectClass":"other","regionGroup":"sub-saharan","culture":"Kenyan","medium":"Animal horn, metal, and leather","score":10}
 {"key":"aic:260026","source":"aic","sourceObjectId":"260026","objectClass":"other","regionGroup":"sub-saharan","culture":"Sotho","medium":"Glass beads, cloth, and fibre","score":10}
-{"key":"aic:260070","source":"aic","sourceObjectId":"260070","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, beads, shells, and metal","score":40}
-{"key":"aic:260072","source":"aic","sourceObjectId":"260072","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Igbo","medium":"Brass","score":40}
+{"key":"aic:260070","source":"aic","sourceObjectId":"260070","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, beads, shells, and metal","kind":"jewelry","score":40}
+{"key":"aic:260072","source":"aic","sourceObjectId":"260072","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Igbo","medium":"Brass","kind":"jewelry","score":40}
 {"key":"aic:261522","source":"aic","sourceObjectId":"261522","objectClass":"mask","regionGroup":"sub-saharan","culture":"Dan","medium":"Wood, pigment, fibers, and aluminum","score":100}
 {"key":"aic:263717","source":"aic","sourceObjectId":"263717","objectClass":"other","regionGroup":"sub-saharan","culture":"Swahili","medium":"African hardwood","score":10}
 {"key":"aic:264993","source":"aic","sourceObjectId":"264993","objectClass":"mask","regionGroup":"sub-saharan","culture":"Ejagham","medium":"Wood, antelope hide, pigment, cane, and fibers","score":100}
 {"key":"aic:267041","source":"aic","sourceObjectId":"267041","objectClass":"other","regionGroup":"sub-saharan","culture":"South african","medium":"Wood and metal","score":10}
-{"key":"aic:269205","source":"aic","sourceObjectId":"269205","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, beads, shell, and metal","score":40}
+{"key":"aic:269205","source":"aic","sourceObjectId":"269205","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, beads, shell, and metal","kind":"jewelry","score":40}
 {"key":"aic:269206","source":"aic","sourceObjectId":"269206","objectClass":"other","regionGroup":"sub-saharan","culture":"Fang","medium":"Fiber, cane, cowrie shells, copper tacks, and plastic buttons","score":10}
 {"key":"aic:269207","source":"aic","sourceObjectId":"269207","objectClass":"other","regionGroup":"sub-saharan","culture":"Democratic republic of the congo","medium":"Plant fibers","score":10}
 {"key":"aic:271363","source":"aic","sourceObjectId":"271363","objectClass":"other","regionGroup":"sub-saharan","culture":"Iraqw","medium":"Animal hide, glass beads, and thread","score":10}
 {"key":"aic:271708","source":"aic","sourceObjectId":"271708","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Swazi (nguni)","medium":"Wood and pokerwork","score":90}
 {"key":"aic:271709","source":"aic","sourceObjectId":"271709","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Ovahimba","medium":"Wood, pokerwork, ochre, and fiber string","score":90}
 {"key":"aic:271731","source":"aic","sourceObjectId":"271731","objectClass":"other","regionGroup":"sub-saharan","culture":"Turkana","medium":"Goatskin, glass beads, leather, and metal","score":10}
-{"key":"aic:271734","source":"aic","sourceObjectId":"271734","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, metal, and glass beads","score":40}
+{"key":"aic:271734","source":"aic","sourceObjectId":"271734","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, metal, and glass beads","kind":"jewelry","score":40}
 {"key":"aic:271735","source":"aic","sourceObjectId":"271735","objectClass":"other","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, metal, and glass beads","score":10}
 {"key":"aic:271798","source":"aic","sourceObjectId":"271798","objectClass":"other","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, metal, and glass beads","score":10}
-{"key":"aic:271799","source":"aic","sourceObjectId":"271799","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Rendile","medium":"Fibers, beads, animal hide, and pigment","score":40}
+{"key":"aic:271799","source":"aic","sourceObjectId":"271799","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Rendile","medium":"Fibers, beads, animal hide, and pigment","kind":"jewelry","score":40}
 {"key":"aic:271804","source":"aic","sourceObjectId":"271804","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Maasai","medium":"Calabash, animal hide, and glass and plastic beads","score":60}
 {"key":"aic:271827","source":"aic","sourceObjectId":"271827","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Turkana","medium":"Wood, animal hide, glass beads, cowrie shells, and pigment","score":60}
 {"key":"aic:271830","source":"aic","sourceObjectId":"271830","objectClass":"other","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, glass beads, buttons, and metal wire","score":10}
 {"key":"aic:271831","source":"aic","sourceObjectId":"271831","objectClass":"other","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, glass beads, buttons, and metal wire","score":10}
 {"key":"aic:271837","source":"aic","sourceObjectId":"271837","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Maasai","medium":"Horn, beads, metal, and animal hide","score":60}
 {"key":"aic:271838","source":"aic","sourceObjectId":"271838","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Maasai","medium":"Ivory","score":60}
-{"key":"aic:271906","source":"aic","sourceObjectId":"271906","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, glass beads, and metal","score":40}
+{"key":"aic:271906","source":"aic","sourceObjectId":"271906","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Animal hide, glass beads, and metal","kind":"jewelry","score":40}
 {"key":"aic:273275","source":"aic","sourceObjectId":"273275","objectClass":"pottery","regionGroup":"sub-saharan","culture":"20th Century","medium":"Gourd, terracotta, and copper wire","score":60}
 {"key":"aic:273357","source":"aic","sourceObjectId":"273357","objectClass":"mask","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Wood, pigment, and string","score":100}
 {"key":"aic:273411","source":"aic","sourceObjectId":"273411","objectClass":"other","regionGroup":"sub-saharan","culture":"Luo","medium":"Glass beads, cotton, rattan, and warthog tusks","score":10}
 {"key":"aic:273469","source":"aic","sourceObjectId":"273469","objectClass":"other","regionGroup":"sub-saharan","culture":"Yoruba","medium":"Glass beads, cotton, and cloth","score":10}
 {"key":"aic:273470","source":"aic","sourceObjectId":"273470","objectClass":"other","regionGroup":"north-africa","culture":"Moroccan","medium":"Silver","score":10}
 {"key":"aic:273599","source":"aic","sourceObjectId":"273599","objectClass":"other","regionGroup":"sub-saharan","culture":"Hausa","medium":"Animal hide, ink, and pigment","score":10}
-{"key":"aic:273600","source":"aic","sourceObjectId":"273600","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Moroccan","medium":"Coral, amber, glass beads, brass beads, conus, and other shells","score":40}
-{"key":"aic:273601","source":"aic","sourceObjectId":"273601","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"20th Century","medium":"Silver, amber, glass beads, coral, cord, and wool","score":40}
+{"key":"aic:273600","source":"aic","sourceObjectId":"273600","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Moroccan","medium":"Coral, amber, glass beads, brass beads, conus, and other shells","kind":"jewelry","score":40}
+{"key":"aic:273601","source":"aic","sourceObjectId":"273601","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"20th Century","medium":"Silver, amber, glass beads, coral, cord, and wool","kind":"jewelry","score":40}
 {"key":"aic:273602","source":"aic","sourceObjectId":"273602","objectClass":"other","regionGroup":"sub-saharan","culture":"Swahili","medium":"Silver","score":10}
-{"key":"aic:273611","source":"aic","sourceObjectId":"273611","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Beads and wire","score":40}
+{"key":"aic:273611","source":"aic","sourceObjectId":"273611","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Beads and wire","kind":"jewelry","score":40}
 {"key":"aic:273612","source":"aic","sourceObjectId":"273612","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Maasai","medium":"Beads","score":40}
 {"key":"aic:273615","source":"aic","sourceObjectId":"273615","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Wood and metal","score":10}
 {"key":"aic:273616","source":"aic","sourceObjectId":"273616","objectClass":"other","regionGroup":"sub-saharan","culture":"Bamileke","medium":"Cloth and glass beads","score":10}
@@ -1547,10 +1547,10 @@
 {"key":"aic:273620","source":"aic","sourceObjectId":"273620","objectClass":"mask","regionGroup":"sub-saharan","culture":"Mende","medium":"Wood","score":100}
 {"key":"aic:273625","source":"aic","sourceObjectId":"273625","objectClass":"other","regionGroup":"sub-saharan","culture":"Nkundo","medium":"Raffia, cowrie shells, and glass beads","score":10}
 {"key":"aic:273627","source":"aic","sourceObjectId":"273627","objectClass":"other","regionGroup":"sub-saharan","culture":"Oromo","medium":"Wood","score":10}
-{"key":"aic:273628","source":"aic","sourceObjectId":"273628","objectClass":"other","regionGroup":"sub-saharan","culture":"Senufo","medium":"Copper alloy and iron","score":10}
-{"key":"aic:273629","source":"aic","sourceObjectId":"273629","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Dan","medium":"Copper alloy and cord","score":40}
-{"key":"aic:273630","source":"aic","sourceObjectId":"273630","objectClass":"other","regionGroup":"sub-saharan","culture":"Senufo","medium":"Copper alloy","score":10}
-{"key":"aic:273752","source":"aic","sourceObjectId":"273752","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Ida ou Nadif","medium":"Silver, enamel, niello, glass, leather, and fabric","score":40}
+{"key":"aic:273628","source":"aic","sourceObjectId":"273628","objectClass":"other","regionGroup":"sub-saharan","culture":"Senufo","medium":"Copper alloy and iron","kind":"scepter","score":10}
+{"key":"aic:273629","source":"aic","sourceObjectId":"273629","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":"Dan","medium":"Copper alloy and cord","kind":"jewelry","score":40}
+{"key":"aic:273630","source":"aic","sourceObjectId":"273630","objectClass":"other","regionGroup":"sub-saharan","culture":"Senufo","medium":"Copper alloy","kind":"scepter","score":10}
+{"key":"aic:273752","source":"aic","sourceObjectId":"273752","objectClass":"other-carved-cast","regionGroup":"north-africa","culture":"Ida ou Nadif","medium":"Silver, enamel, niello, glass, leather, and fabric","kind":"jewelry","score":40}
 {"key":"aic:274011","source":"aic","sourceObjectId":"274011","objectClass":"mask","regionGroup":"sub-saharan","culture":null,"medium":"Wood","score":100}
 {"key":"aic:274014","source":"aic","sourceObjectId":"274014","objectClass":"mask","regionGroup":"sub-saharan","culture":"Igbo","medium":"Wood and pigment","score":100}
 {"key":"aic:274087","source":"aic","sourceObjectId":"274087","objectClass":"other","regionGroup":"sub-saharan","culture":"Arts of Africa","medium":"Raffia palm fiber","score":10}
@@ -1581,7 +1581,7 @@
 {"key":"aic:276605","source":"aic","sourceObjectId":"276605","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Silver","score":40}
 {"key":"aic:276606","source":"aic","sourceObjectId":"276606","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Silver (and iron or tin? And animal skin (hide?), and paper or vellum)","score":40}
 {"key":"aic:276611","source":"aic","sourceObjectId":"276611","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Plant fiber, leather, and natural dyes","score":10}
-{"key":"aic:276612","source":"aic","sourceObjectId":"276612","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Shell, leather, beads, and fabric","score":40}
+{"key":"aic:276612","source":"aic","sourceObjectId":"276612","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Shell, leather, beads, and fabric","kind":"jewelry","score":40}
 {"key":"aic:276613","source":"aic","sourceObjectId":"276613","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Silver and copper","score":10}
 {"key":"aic:276614","source":"aic","sourceObjectId":"276614","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Leather, stone, and metal","score":10}
 {"key":"aic:276615","source":"aic","sourceObjectId":"276615","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Leather","score":10}
@@ -1606,7 +1606,7 @@
 {"key":"aic:280546","source":"aic","sourceObjectId":"280546","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Wood, brass, fiber, and ostrich feathers","score":10}
 {"key":"aic:280547","source":"aic","sourceObjectId":"280547","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Wood, copper, brass, and iron","score":10}
 {"key":"aic:284457","source":"aic","sourceObjectId":"284457","objectClass":"sculpture","regionGroup":"unspecified-africa","culture":null,"medium":"Iron, vegetal fiber, and monitor lizard skin","score":90}
-{"key":"aic:284458","source":"aic","sourceObjectId":"284458","objectClass":"sculpture","regionGroup":"unspecified-africa","culture":null,"medium":"Iron and copper alloy","score":90}
+{"key":"aic:284458","source":"aic","sourceObjectId":"284458","objectClass":"sculpture","regionGroup":"unspecified-africa","culture":null,"medium":"Iron and copper alloy","kind":"scepter","score":90}
 {"key":"aic:284490","source":"aic","sourceObjectId":"284490","objectClass":"sculpture","regionGroup":"unspecified-africa","culture":null,"medium":"Copper and wood","score":90}
 {"key":"aic:284491","source":"aic","sourceObjectId":"284491","objectClass":"sculpture","regionGroup":"unspecified-africa","culture":null,"medium":"Iron, leather (antelope), textile, and vegetal fiber","score":90}
 {"key":"aic:284492","source":"aic","sourceObjectId":"284492","objectClass":"sculpture","regionGroup":"unspecified-africa","culture":null,"medium":"Iron, wood, and brass","score":90}
