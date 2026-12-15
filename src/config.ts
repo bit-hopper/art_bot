@@ -168,6 +168,8 @@ export interface Denylist {
   low_awe_title_terms?: string[];
   /** Owner 2026-12-15: for a record whose medium names a metal, the score (0 to 1) of "corroded" against "clean" from which the image is refused; unset or 0 turns it off. */
   metal_corrosion_threshold?: number;
+  /** Whole words in the title or object type that exempt a record from the check above (necklaces: beads and silverwork, not corrosion). */
+  metal_check_exempt_terms?: string[];
   /** Whole words in the medium or object type that make a record a metal object for the check above. */
   metal_medium_terms?: string[];
   /** CLIP score (0 to 1) from which an image counts as uncanny (corpse-like, horror prop); unset or 0 turns the image check off. Fails open. */

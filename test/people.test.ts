@@ -3,7 +3,7 @@ import { normaliseMiaRecord } from "../src/adapters/mia.js";
 import { loadDenylist, loadProfile } from "../src/config.js";
 import { denyReason } from "../src/denylist.js";
 import type { PreparedImage } from "../src/image.js";
-import { conditionReason, isMetalRecord, metalCorrosionReason, uncannyReason } from "../src/condition.js";
+import { conditionReason, isMetalRecord, metalCheckApplies, metalCorrosionReason, uncannyReason } from "../src/condition.js";
 import { isPhotograph, photographPeopleReason } from "../src/people.js";
 import { readFileSync } from "node:fs";
 
@@ -56,10 +56,11 @@ describe("uncanny, corpse-like objects (image check)", () => {
 });
 
 describe("corroded metal objects (metal-only image check)", () => {
-  it("rejects a corroded-looking metal image at or above 0.9, and passes one below it", async () => {
-    expect(await metalCorrosionReason(img, 0.9, async () => 0.99)).toMatch(/withered metal object \(score 0\.99\)/);
-    expect(await metalCorrosionReason(img, 0.9, async () => 0.9)).toMatch(/withered/);
-    expect(await metalCorrosionReason(img, 0.9, async () => 0.84)).toBeNull();
+  it("rejects a corroded-looking metal image at or above the threshold, and passes one below it", async () => {
+    expect(await metalCorrosionReason(img, 0.65, async () => 0.99)).toMatch(/withered metal object \(score 0\.99\)/);
+    expect(await metalCorrosionReason(img, 0.65, async () => 0.65)).toMatch(/withered/);
+    expect(await metalCorrosionReason(img, 0.65, async () => 0.61)).toBeNull();
+    expect(deny.metal_corrosion_threshold).toBe(0.65);
     expect(await metalCorrosionReason(img, undefined, async () => 1)).toBeNull();
   });
 
@@ -67,6 +68,15 @@ describe("corroded metal objects (metal-only image check)", () => {
     const boom = async () => { throw new Error("offline"); };
     expect(await metalCorrosionReason(img, 0.9, boom)).toBeNull();
     expect(await metalCorrosionReason(img, 0.9, boom, { failClosed: true })).toMatch(/not checked/);
+  });
+
+  it("exempts necklaces (the silver and amber Amazigh tasdit) but not bracelets", () => {
+    const rec = (o: object) => metalCheckApplies(o, deny);
+    expect(rec({ title: "Necklace (tasdit)", objectType: "Necklace", medium: "Silver, amber, glass, coral" })).toBe(false);
+    expect(rec({ title: "Halskette", objectType: "Halskette", medium: "Messing, Glas" })).toBe(false);
+    expect(rec({ title: "Bracelet", objectType: "Bracelet", medium: "Copper alloy" })).toBe(true);
+    expect(rec({ title: "figurine d'Osiris", objectType: "figurine", medium: "alliage cuivreux" })).toBe(true);
+    expect(rec({ title: "Vase", objectType: "vase", medium: "terracotta" })).toBe(false);
   });
 
   it("applies only to records whose medium or type names a metal", () => {

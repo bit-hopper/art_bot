@@ -6,7 +6,7 @@
 import { enabledAdapters } from "./adapters/index.js";
 import { loadDenylist, loadProfile, loadSourceWeights } from "./config.js";
 import { denyReason, sensitiveLabel } from "./denylist.js";
-import { conditionReason, isMetalRecord, metalCorrosionReason, uncannyReason } from "./condition.js";
+import { conditionReason, metalCheckApplies, metalCorrosionReason, uncannyReason } from "./condition.js";
 import { isPhotograph, photographPeopleReason } from "./people.js";
 import { HttpClient } from "./http.js";
 import { downloadImage, prepareImage, type PreparedImage } from "./image.js";
@@ -60,7 +60,7 @@ async function pickOne(): Promise<{ artwork: Artwork; image: PreparedImage } | n
     checkImage: async (a, img) => (isPhotograph(a, deny) ? await photographPeopleReason(img) : null) ?? (await conditionReason(img, deny.condition_image_threshold, undefined, {
       failClosed: (deny.condition_fail_closed_sources ?? []).includes(a.source),
       onError: (e) => log({ event: "condition-check-failed", key: a.key, error: String(e instanceof Error ? e.message : e) }),
-    })) ?? (isMetalRecord([a.medium, a.objectType].filter(Boolean).join(" "), deny.metal_medium_terms)
+    })) ?? (metalCheckApplies(a, deny)
       ? await metalCorrosionReason(img, deny.metal_corrosion_threshold, undefined, {
           failClosed: (deny.condition_fail_closed_sources ?? []).includes(a.source),
           onError: (e) => log({ event: "condition-check-failed", key: a.key, error: String(e instanceof Error ? e.message : e) }),

@@ -51,9 +51,15 @@ condition_terms: [corroded, corrosion, encrusted, encrustation, concretion, korr
 
 # Withered metal (owner 2026-12-15: "such withered artifacts lack any awe"; a corroded Osiris bronze got through at 0.54 on the check above
 # because it lumps a ruler or colour chart in with corrosion). For a record whose medium or object type names one of these metals, the
-# image is also asked one direct question: corroded or clean. Calibrated on the bot's 425 past metal posts: ranks 1 to 14 (0.91 and
-# up) were all crusted or fragmentary pieces, rank 15 (0.84) was a necklace. Same fail-closed sources as condition_image_threshold. 0 turns it off.
-metal_corrosion_threshold: 0.9
+# image is also asked one direct question: corroded or clean. Calibrated on the bot's 425 past metal posts and read by hand (owner,
+# 2026-12-15: "apart from the necklace, nothing else on the sheet should be posted"): ranks 1 to 24 (0.67 and up) were crusted, pitted,
+# dull or catalogue-style pieces except rank 15, a silver and amber necklace (0.84), exempted below; from rank 25 (0.61, a green baboon
+# sculpture) down the pieces were good (a Chokwe mask 0.54, a Benin arm cuff 0.46, a Dan mask 0.43), so 0.65 is as low as it can go.
+# Same fail-closed sources as condition_image_threshold. 0 turns it off.
+metal_corrosion_threshold: 0.65
+# Judged as jewellery, not as metal: a necklace's beauty is in its beads, amber and silverwork, and the model reads those as dull metal.
+# Whole words in the title or object type. Bracelets, rings and cuffs are not exempt (a green corroded bracelet scored 0.78).
+metal_check_exempt_terms: [necklace, collier, halskette, kette, tasdit]
 metal_medium_terms: [bronze, copper, kupfer, cuivre, cuivreux, brass, messing, laiton, iron, eisen, fer, metal, metall, métal, alloy, legierung, alliage, silver, silber, argent]   # lead and tin are left out: "lead glaze" and "tin glaze" describe pottery
 
 # Human hair (owner, 2026-11-12: smb:223559, a Bafo "menschlicher Kopf" that "looks like a corpse"; "no human hair"). Supersedes the

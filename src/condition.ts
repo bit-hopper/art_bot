@@ -47,8 +47,9 @@ const clip: CorrosionScorer = async (img) => {
  * above and was posted; the clean steel coil smb:216881, a colour chart beside it, scored 0.81 and was refused). The check above lumps
  * four "poor" looks into one softmax, and a ruler or colour chart outweighs corrosion. For records whose medium is metal this second
  * check asks one direct question instead: a corroded, crusted metal object against a clean one. Calibrated on the bot's 425 past
- * posts with a metal medium (2026-12-15): the Osiris scored 0.99 and ranked 1; ranks 1 to 14 (0.91 and up) were all crusted, pitted or
- * fragmentary bronzes and iron, rank 15 (0.84) was a necklace; so 0.9 separates them. Same model, same fail-open or fail-closed rule.
+ * posts with a metal medium (2026-12-15): the Osiris scored 0.99 and ranked 1; ranks 1 to 24 (0.67 and up) were crusted, pitted, dull
+ * or catalogue-style bronzes and iron except one beaded necklace (0.84, exempted by title), and the good pieces start at 0.61, so
+ * the threshold is 0.65. Same model, same fail-open or fail-closed rule.
  */
 const METAL_BAD = "a heavily corroded, crusted, green-encrusted bronze object";
 const METAL_GOOD = "a clean, well-preserved, smooth bronze object";
@@ -70,6 +71,12 @@ export function isMetalRecord(text: string, terms: string[] | undefined): boolea
   if (!terms?.length) return false;
   const toks = text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean).flatMap((t) => [t, t.replace(/s$/, ""), t.replace(/es$/, "")]);
   return terms.some((w) => toks.includes(w.toLowerCase()));
+}
+
+/** True when the metal check applies to this record: its medium or type names a metal and its title or type is not an exempt kind (a necklace). */
+export function metalCheckApplies(a: { medium?: string | null; objectType?: string | null; title?: string | null }, deny: { metal_medium_terms?: string[]; metal_check_exempt_terms?: string[] }): boolean {
+  if (!isMetalRecord([a.medium, a.objectType].filter(Boolean).join(" "), deny.metal_medium_terms)) return false;
+  return !isMetalRecord([a.title, a.objectType].filter(Boolean).join(" "), deny.metal_check_exempt_terms);
 }
 
 /** The reason to reject a metal object whose picture looks corroded or withered, or null. Failure handling as in `conditionReason`. */
