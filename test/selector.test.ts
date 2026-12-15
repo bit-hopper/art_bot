@@ -54,8 +54,17 @@ describe("ledger", () => {
     const l = new Ledger(null, [posted(row(1, "met", "mask"), 1)]);
     const other = art(row(2, "met", "mask"));
     expect(l.isDuplicate({ ...other, accessionNumber: "acc-met:1" })).toBe(true);
-    expect(l.isDuplicate({ ...other, title: "TITLE   met:1" })).toBe(true);
+    expect(l.isDuplicate({ ...other, accessionNumber: null, title: "TITLE   met:1" })).toBe(true);      // same title, no accession to compare
+    expect(l.isDuplicate({ ...other, title: "TITLE   met:1" })).toBe(false);                          // same title, different accession: a different object (owner 2026-12-15)
     expect(l.isDuplicate({ ...other, source: "cleveland", accessionNumber: "ACC-met:1", title: "x" })).toBe(false);
+
+    // A posted record with no accession number cannot be told apart by one, so the title still blocks.
+    const bare = new Ledger(null, [{ ...posted(row(5, "met", "mask"), 1), title: "Helmet Mask", accessionNumber: null }]);
+    expect(bare.isDuplicate(art(row(6, "met", "mask"), { title: "Helmet Mask", accessionNumber: "2011.196" }))).toBe(true);
+
+    const cle = new Ledger(null, [{ ...posted(row(7, "cleveland", "mask"), 1), title: "Helmet Mask", accessionNumber: "1972.336" }]);
+    expect(cle.isDuplicate(art(row(8, "cleveland", "mask"), { title: "Helmet Mask", accessionNumber: "2011.196" }))).toBe(false);
+    expect(cle.isDuplicate(art(row(9, "cleveland", "mask"), { title: "Helmet Mask", accessionNumber: "1972.336" }))).toBe(true);   // the accession guard still catches a re-ingest
 
     const smb = new Ledger(null, [{ ...posted(row(3, "smb", "mask"), 1), title: "Maske", accessionNumber: "III C 1" }]);
     const next = art(row(4, "smb", "mask"), { title: "Maske", objectType: "Maske", accessionNumber: "III C 2" });

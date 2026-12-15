@@ -31,10 +31,22 @@ const norm = (s: string) => s.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCa
  * candidate also collides on (source, accession) or (source, title). A title equal to the object type ("Maske") is
  * the SMB fallback for untitled objects, not an identity, so it never counts.
  */
-function guards(a: Pick<Artwork, "source" | "accessionNumber" | "title" | "objectType">): string[] {
+function guards(a: Pick<Artwork, "source" | "accessionNumber" | "title" | "objectType">, side: "posted" | "candidate"): string[] {
   const out: string[] = [];
   if (a.accessionNumber) out.push(`acc|${a.source}|${norm(a.accessionNumber)}`);
-  if (a.title && norm(a.title) !== norm(a.objectType ?? "")) out.push(`title|${a.source}|${norm(a.title)}`);
+  if (a.title && (side === "posted" || norm(a.title) !== norm(a.objectType ?? ""))) {
+    // Owner 2026-12-15: generic titles ("Helmet Mask", "Kopf eines Königs") are shared by different objects, so two records that both
+    // carry an accession number and differ in it never collide on title (the accession guard above already catches a re-ingest).
+    // A title only counts when one side has no accession number to compare: `titleany` is every posted title, `titleblank` the posted
+    // ones without an accession.
+    const t = `${a.source}|${norm(a.title)}`;
+    if (side === "posted") {
+      out.push(`titleany|${t}`);
+      if (!a.accessionNumber) out.push(`titleblank|${t}`);
+    } else {
+      out.push(a.accessionNumber ? `titleblank|${t}` : `titleany|${t}`);
+    }
+  }
   return out;
 }
 
@@ -77,7 +89,7 @@ export class Ledger {
     this.guardSet.clear();
     for (const r of this.latest.values()) {
       if (r.status === "failed") continue;
-      for (const g of guards({ source: r.source, accessionNumber: r.accessionNumber, title: r.title, objectType: null })) this.guardSet.add(g);
+      for (const g of guards({ source: r.source, accessionNumber: r.accessionNumber, title: r.title, objectType: null }, "posted")) this.guardSet.add(g);
     }
   }
 
@@ -108,7 +120,7 @@ export class Ledger {
   /** Secondary guard, run after `fetchArtwork` when accession and title are known. */
   isDuplicate(a: Artwork): boolean {
     if (this.dirty) this.rebuildGuards();
-    return this.blocks(a.key) || guards(a).some((g) => this.guardSet.has(g));
+    return this.blocks(a.key) || guards(a, "candidate").some((g) => this.guardSet.has(g));
   }
 
   /** Posts that count as published, oldest first (`failed` and bare `claimed` rows do not). */
