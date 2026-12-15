@@ -55,6 +55,11 @@ condition_terms: [corroded, corrosion, encrusted, encrustation, concretion, korr
 # (teeth, a realistic face) is judged by the image check below, not by these words: a boar mask with teeth (smb Yoruba "Maske") must stay.
 human_hair_terms: ["haar (menschlich)", "haar (mensch)", "haare (menschlich)", "menschenhaar", "menschenhaare", "menschliches haar", "menschliche haare", "haar, menschlich", "human hair", "hair (human)", "hair, human", "cheveux humains", "cheveu humain", "cheveux (humains)"]
 
+# No awe (owner 2026-12-15: the Louvre's "serviteur funéraire" shabtis, 51 of the bot's 1511 posts to date and 10 since the 1-in-10 shabti
+# rule, were all "very ugly, no awe at all"). Refused outright on the title or object type, not thinned: a taste rule stops rejecting
+# after max_rejects, and a pool this large kept letting them through. Phrases, the classifier's token rules (plurals folded).
+low_awe_title_terms: ["serviteur funéraire", "serviteurs funéraires", "serviteur funeraire", "serviteurs funeraires", "funerary servant", "funerary servants"]
+
 # Image check for a corpse-like or horror-prop look (owner 2026-11-12: "looks like a corpse"; it must pass the boar mask smb Yoruba "Maske", 3mzqwg7yed424, which scores 0.005). Local CLIP, fails open. 0.08 sits between the target
 # (0.10 full photo, 0.099 crop, 0.086 thumbnail) and the highest of 49 other posts (a scarab, 0.074). Tune on more examples; 0 turns it off.
 uncanny_image_threshold: 0.08

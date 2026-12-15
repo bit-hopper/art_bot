@@ -368,6 +368,18 @@ describe("denylist", () => {
     expect(why({ medium: "Bronze with green patina", description: "A well-preserved bronze with a green patina" })).toBeNull();
   });
 
+  it("refuses the Louvre's funerary servants outright (owner 2026-12-15), but not other funerary objects", () => {
+    const base = normaliseMiaRecord(json("mia/sande-mask-1937.json"), profile);
+    const why = (o: Partial<typeof base>) => denyReason({ ...base, ...o }, deny);
+    expect(why({ title: "serviteur funéraire momiforme" })).toBe('no awe "serviteur funéraire"');
+    expect(why({ title: "serviteur funéraire contremaître" })).toMatch(/no awe/);
+    expect(why({ title: "coffret à serviteurs funéraires" })).toMatch(/no awe/);
+    expect(why({ title: "mummy-shaped funerary servant" })).toMatch(/no awe/);
+    expect(why({ title: "Maske", description: "found with serviteurs funéraires" })).toBeNull();   // title and type only
+    expect(why({ title: "papyrus funéraire" })).toBeNull();
+    expect(why({ title: "Shabti of Siptah" })).toBeNull();   // other museums' shabtis stay under the 1-in-10 taste rule
+  });
+
   it("blocks anything made with human hair (smb:223559), but not plain or animal hair, nor a toothy boar mask", () => {
     const base = normaliseMiaRecord(json("mia/sande-mask-1937.json"), profile);
     const why = (o: Partial<typeof base>) => denyReason({ ...base, ...o }, deny);

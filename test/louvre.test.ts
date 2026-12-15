@@ -14,6 +14,14 @@ const fx = path.join(path.dirname(fileURLToPath(import.meta.url)), "fixtures", "
 const json = (f: string) => JSON.parse(readFileSync(path.join(fx, f), "utf8"));
 const profile = loadProfile();
 const cfg = loadSourceConfig<LouvreSourceConfig>("louvre");
+// The fixture is a "serviteur funéraire", which the no-awe title rule (owner 2026-12-15) now keeps out of the index; the index tests
+// only need a postable record, so they run without that one rule. The rule itself is tested in adapters.test.ts.
+const denyWithoutNoAwe = { ...loadDenylist(), low_awe_title_terms: [] as string[] };
+class TestAdapter extends LouvreAdapter {
+  constructor(c: LouvreSourceConfig, p: typeof profile, h: HttpClient, o: ConstructorParameters<typeof LouvreAdapter>[3] = {}) {
+    super(c, p, h, { deny: denyWithoutNoAwe, ...o });
+  }
+}
 
 function fake(route: (url: string) => string | Response) {
   const urls: string[] = [];
@@ -94,7 +102,7 @@ describe("Louvre normalisation", () => {
 });
 
 describe("Louvre denylist and classifier", () => {
-  const deny = loadDenylist();
+  const deny = denyWithoutNoAwe;
   const base = normaliseLouvreRecord(json("shabti.json"), profile, cfg.exclude_terms);
 
   it("blocks a mummy or human remains in French, but not 'momiforme' (a shabti's mummy shape)", () => {
@@ -137,7 +145,7 @@ describe("Louvre index build", () => {
 
   it("lists ids from the sitemaps (cl01 only), keeps Egyptian postable objects, drops paintings and fragments", async () => {
     const { http, urls } = fake(route);
-    const rows = await collect(new LouvreAdapter(cfg, profile, http).buildIndex());
+    const rows = await collect(new TestAdapter(cfg, profile, http).buildIndex());
     expect(rows.map((r) => r.key)).toEqual(["louvre:cl010026595"]);
     expect(rows[0]).toMatchObject({ regionGroup: "egypt", objectClass: "sculpture", score: 90 });
     const fetched = urls.filter((u) => u.endsWith(".json")).map((u) => u.split("/").pop());
@@ -148,21 +156,21 @@ describe("Louvre index build", () => {
   it("fetches each object once: a second build reads the cache and the saved id list", async () => {
     const cache = new JsonCache<LouvreCacheEntry>(null);
     const idsCache = new JsonCache<LouvreIdsEntry>(null);
-    await collect(new LouvreAdapter(cfg, profile, fake(route).http, { cache, idsCache }).buildIndex());
+    await collect(new TestAdapter(cfg, profile, fake(route).http, { cache, idsCache }).buildIndex());
     const again = fake(route);
-    const rows = await collect(new LouvreAdapter(cfg, profile, again.http, { cache, idsCache }).buildIndex());
+    const rows = await collect(new TestAdapter(cfg, profile, again.http, { cache, idsCache }).buildIndex());
     expect(rows.map((r) => r.key)).toEqual(["louvre:cl010026595"]);
     expect(again.urls).toHaveLength(0);
   });
 
   it("stops at the per-run cap and, when blocked, keeps what the cache holds", async () => {
     const cache = new JsonCache<LouvreCacheEntry>(null);
-    const capped = new LouvreAdapter({ ...cfg, max_new_per_run: 1 }, profile, fake(route).http, { cache });
+    const capped = new TestAdapter({ ...cfg, max_new_per_run: 1 }, profile, fake(route).http, { cache });
     await collect(capped.buildIndex());
     expect(capped.incomplete).toBe(true);
 
     const blocked = fake((u) => (u.endsWith(".json") ? new Response("", { status: 429 }) : route(u)));
-    const b = new LouvreAdapter(cfg, profile, blocked.http, { cache });
+    const b = new TestAdapter(cfg, profile, blocked.http, { cache });
     await collect(b.buildIndex());
     expect(b.incomplete).toBe(true);
   });
@@ -174,7 +182,7 @@ describe("Louvre index build", () => {
       return JSON.stringify({ ...json("shabti.json"), arkId: id, collection });
     };
     const { http, urls } = fake((u) => (u.endsWith("sitemap0.xml") ? sitemap(...ids) : u.endsWith(".json") ? rec(u.split("/").pop()!.replace(".json", "")) : route(u)));
-    const rows = await collect(new LouvreAdapter({ ...cfg, probe_stride: 4 }, profile, http).buildIndex());
+    const rows = await collect(new TestAdapter({ ...cfg, probe_stride: 4 }, profile, http).buildIndex());
     const fetched = urls.filter((u) => u.endsWith(".json")).map((u) => u.split("/").pop()!.slice(-6, -5)).sort();
     // probes 1, 5 and 9; the stretch 1..5 touches Egypt so 2-4 are fetched; 5..9 are both paintings so 6-8 are not
     expect(fetched).toEqual(["1", "2", "3", "4", "5", "9"]);
@@ -186,7 +194,7 @@ describe("Louvre index build", () => {
     const rec = (id: string) => JSON.stringify({ ...json("shabti.json"), arkId: id, collection: "Département des Antiquités grecques, étrusques et romaines" });
     const fetchedWith = async (on: boolean) => {
       const { http, urls } = fake((u) => (u.endsWith("sitemap0.xml") ? sitemap(...ids) : u.endsWith(".json") ? rec(u.split("/").pop()!.replace(".json", "")) : route(u)));
-      await collect(new LouvreAdapter({ ...cfg, probe_stride: 4, crawl_origin_stretches: on, origin_collections: ["Département des Antiquités grecques, étrusques et romaines"] }, profile, http).buildIndex());
+      await collect(new TestAdapter({ ...cfg, probe_stride: 4, crawl_origin_stretches: on, origin_collections: ["Département des Antiquités grecques, étrusques et romaines"] }, profile, http).buildIndex());
       return urls.filter((u) => u.endsWith(".json")).map((u) => u.split("/").pop()!.slice(-6, -5)).sort();
     };
     expect(await fetchedWith(false)).toEqual(["1", "5", "9"]);
@@ -197,19 +205,19 @@ describe("Louvre index build", () => {
     const idsCache = new JsonCache<LouvreIdsEntry>(null);
     idsCache.set("ids", { day: 0, ids: ["cl010026595"] });
     const { http } = fake((u) => (u.endsWith(".xml") ? new Response("", { status: 403 }) : route(u)));
-    const rows = await collect(new LouvreAdapter(cfg, profile, http, { idsCache }).buildIndex());
+    const rows = await collect(new TestAdapter(cfg, profile, http, { idsCache }).buildIndex());
     expect(rows.map((r) => r.key)).toEqual(["louvre:cl010026595"]);
   });
 
   it("keeps denylist hits out of the index (here: a record that names human remains)", async () => {
     const label = { ...json("shabti.json"), arkId: "cl010001775", description: "restes humains retrouvés à l'intérieur" };
     const { http } = fake((u) => (u.endsWith("sitemap0.xml") ? sitemap("cl010001775", "cl010026595") : u.endsWith("cl010001775.json") ? JSON.stringify(label) : route(u)));
-    expect((await collect(new LouvreAdapter(cfg, profile, http).buildIndex())).map((r) => r.key)).toEqual(["louvre:cl010026595"]);
+    expect((await collect(new TestAdapter(cfg, profile, http).buildIndex())).map((r) => r.key)).toEqual(["louvre:cl010026595"]);
   });
 
   it("fetchArtwork returns the normalised record", async () => {
     const { http } = fake(route);
-    const a = await new LouvreAdapter(cfg, profile, http).fetchArtwork("cl010026595");
+    const a = await new TestAdapter(cfg, profile, http).fetchArtwork("cl010026595");
     expect(a.key).toBe("louvre:cl010026595");
   });
 });

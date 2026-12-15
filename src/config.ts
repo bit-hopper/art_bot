@@ -164,6 +164,8 @@ export interface Denylist {
   condition_terms?: string[];
   /** Owner 2026-11-12: no human hair. Blocked when the medium or title names it (museum wording, original language). */
   human_hair_terms?: string[];
+  /** Owner 2026-12-15: object kinds with no awe, refused outright when the title or object type names them (not thinned, never let through after max_rejects). */
+  low_awe_title_terms?: string[];
   /** CLIP score (0 to 1) from which an image counts as uncanny (corpse-like, horror prop); unset or 0 turns the image check off. Fails open. */
   uncanny_image_threshold?: number;
   /** Museum wording that gets the post a Bluesky "nudity" self-label (sensitive-media blur) instead of a block. */
