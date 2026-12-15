@@ -119,7 +119,10 @@ describe("selector pieces", () => {
     const other = (region: "north-africa" | "sub-saharan" | "egypt", culture: string | null) => rowWeight(row(3, "met", "sculpture", region, culture), [], {}, t);
     expect(other("north-africa", null)).toBe(plain * ib.factor);                          // the Met's North African rows have no culture
     expect(other("sub-saharan", "Islamic (culture or style)")).toBe(plain * ib.factor);   // AIC
-    expect(other("egypt", "Islamic (culture or style)")).toBe(plain);                     // Egypt's Mamluk and Fatimid pieces are not part of this
+    expect(other("egypt", "Islamic (culture or style)")).toBe(plain * ib.factor);         // Egypt's Islamic pieces are boosted too (owner 2026-12-15: "etc")
+    expect(other("egypt", "Egypt, Mamluk sultanate (1250–1517)")).toBe(plain * ib.factor);
+    expect(other("egypt", "Egypt, Fatimid period, Caliphate of al-Mustansir")).toBe(plain * ib.factor);
+    expect(other("egypt", "Late period (egyptian)")).toBe(plain);                          // pharaonic Egypt is not
     expect(other("north-africa", "Morocco, Fes")).toBe(plain * f);                       // heritage wins, no stacking
     expect(other("sub-saharan", "Yoruba")).toBe(plain);
   });
@@ -400,6 +403,7 @@ describe("taste (owner 2026-11-05: whole, refined objects over small Egyptian pi
     const k = (over: Partial<Artwork>) => eg("Statuette", { dateDisplay: "Late Period", ...over });
     expect(keepProbability(k({}), taste)).toBe(0.3);                                                        // plain Egyptian, other period: 0.6 x 0.5
     expect(keepProbability(k({ culture: "Kushite, Napatan" }), taste)).toBe(1);                              // no period or subject thinning
+    expect(keepProbability(k({ culture: "Egypt, Mamluk sultanate (1250–1517)" }), taste)).toBe(1);          // Islamic Egypt: no period or subject thinning either
     expect(keepProbability(k({ culture: "Nubian (Kerma)", title: "Female figurine", objectType: "Female figurine" }), taste)).toBe(0.1);   // the shabti/figurine rule still applies
     expect(keepProbability(eg("Female figurine", { culture: "Nubian" }), taste)).toBe(0.1);
   });

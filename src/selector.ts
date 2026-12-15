@@ -21,7 +21,7 @@ export function rowWeight(row: IndexRow, recent6: LedgerRow[], sourceWeights: Re
   w *= taste?.class_boost?.[row.objectClass] ?? 1;
   if (taste?.culture_boost && row.culture && matchesTerms(row.culture, taste.culture_boost.terms)) w *= taste.culture_boost.factor;
   if (taste?.heritage_boost && row.culture && hasWholeWord(row.culture, taste.heritage_boost.terms)) w *= taste.heritage_boost.factor;
-  else if (taste?.islamic_boost && row.regionGroup !== "egypt" && (taste.islamic_boost.regions.includes(row.regionGroup) || (row.culture && hasWholeWord(row.culture, taste.islamic_boost.terms)))) w *= taste.islamic_boost.factor;
+  else if (taste?.islamic_boost && (taste.islamic_boost.regions.includes(row.regionGroup) || (row.culture && hasWholeWord(row.culture, taste.islamic_boost.terms)))) w *= taste.islamic_boost.factor;
   if (row.kind && taste?.kind_boost?.[row.kind]) w *= taste.kind_boost[row.kind]!;
   const m = taste?.material;
   if (m && row.medium) {
@@ -50,7 +50,8 @@ export function keepProbability(a: Artwork, taste?: TasteConfig): number {
 
 /** A record of the wider Africana boost (Nubia, Kush, the Sahel, the Amazigh...): spared the Egypt-only period and subject rules. */
 function isHeritage(a: Artwork, taste?: TasteConfig): boolean {
-  return !!(taste?.heritage_boost && a.culture && hasWholeWord(a.culture, taste.heritage_boost.terms));
+  // Islamic pieces (Mamluk, Fatimid...) are spared too, owner 2026-12-15: an Egyptian Mamluk lamp is not "another period" to thin.
+  return !!(a.culture && ((taste?.heritage_boost && hasWholeWord(a.culture, taste.heritage_boost.terms)) || (taste?.islamic_boost && hasWholeWord(a.culture, taste.islamic_boost.terms))));
 }
 
 function baseKeepProbability(a: Artwork, taste?: TasteConfig): number {

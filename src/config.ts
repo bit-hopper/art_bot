@@ -34,9 +34,10 @@ export interface TasteConfig {
    */
   heritage_boost?: { terms: string[]; factor: number };
   /**
-   * Owner 2026-12-15: Islamic art from North and West Africa (Morocco, Algeria, Mali...). A row outside Egypt is drawn `factor` times as
-   * often when its region is one of `regions` (the Met's North African rows carry no culture at all, only the region) or its culture
-   * names one of `terms` ("Islamic (culture or style)" at AIC). Not stacked on the heritage boost: a row that has that one is left at it.
+   * Owner 2026-12-15: Islamic art from North and West Africa (Morocco, Algeria, Mali...) and Egypt (Mamluk, Fatimid...). A row is drawn
+   * `factor` times as often when its region is one of `regions` (the Met's North African rows carry no culture at all, only the region)
+   * or its culture names one of `terms`. Not stacked on the heritage boost: a row that has that one is left at it. After the fetch, a
+   * record whose culture names a term is exempt from the Egypt-only period and subject rules, like a heritage record.
    */
   islamic_boost?: { terms: string[]; regions: string[]; factor: number };
   /**
