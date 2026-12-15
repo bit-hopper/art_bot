@@ -23,6 +23,8 @@ export interface Keywords {
 export interface TasteConfig {
   /** Multiplies the pick weight of every row of a class. */
   class_boost?: Partial<Record<ObjectClass, number>>;
+  /** Owner 2026-12-15: rows whose `kind` (set at index time from the type or title) is jewelry or scepter are drawn this many times as often. */
+  kind_boost?: Partial<Record<"jewelry" | "scepter", number>>;
   /** Rows whose culture names one of these (Edo, Benin) are drawn `factor` times as often. */
   culture_boost?: { terms: string[]; factor: number };
   /**

@@ -108,6 +108,16 @@ describe("selector pieces", () => {
     expect(cappedClasses(pots, undefined).size).toBe(0);
   });
 
+  it("draws jewellery and sceptre rows 3 times as often, and Baule rows at the heritage factor (owner 2026-12-15)", () => {
+    const t = profile.taste!;
+    const plain = row(1, "met", "other-carved-cast", "sub-saharan", "Yoruba");
+    expect(t.kind_boost).toEqual({ jewelry: 3, scepter: 3 });
+    expect(rowWeight({ ...plain, kind: "jewelry" }, [], {}, t)).toBe(rowWeight(plain, [], {}, t) * 3);
+    expect(rowWeight({ ...plain, kind: "scepter" }, [], {}, t)).toBe(rowWeight(plain, [], {}, t) * 3);
+    expect(rowWeight({ ...plain, kind: "jewelry" }, [], {}, undefined)).toBe(rowWeight(plain, [], {}, undefined));   // no taste, no boost
+    expect(rowWeight(row(2, "mia", "sculpture", "sub-saharan", "Baule peoples"), [], {}, t)).toBe(rowWeight(row(3, "mia", "sculpture", "sub-saharan", "Yoruba"), [], {}, t) * t.heritage_boost!.factor);
+  });
+
   it("draws a heritage-boost row far more often, and a Benin row at its own factor (owner 2026-11-29)", () => {
     const t = profile.taste!;
     const plain = row(1, "met", "sculpture", "sub-saharan", "Yoruba");

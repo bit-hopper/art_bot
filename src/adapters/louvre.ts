@@ -4,7 +4,7 @@ import { denyReason } from "../denylist.js";
 import { HttpClient, HttpError, StopCrawlError } from "../http.js";
 import type { JsonCache } from "../state.js";
 import type { Artwork, IndexRow, MuseumAdapter, RegionGroup } from "../types.js";
-import { classifyRecord, indexMedium, isFlatFragment, mapLimit, nonEmpty, regionGroupFromPlace, scoreFor } from "./common.js";
+import { classifyRecord, indexMedium, isFlatFragment, mapLimit, nonEmpty, regionGroupFromPlace, scoreFor, indexKind } from "./common.js";
 
 const SITE = "https://collections.louvre.fr";
 const SITEMAP_INDEX = `${SITE}/sitemap.xml`;
@@ -42,7 +42,7 @@ export interface LouvreSourceConfig extends SourceConfig {
 /** Bumped when the selection rule changes, so ids rejected under an older rule are fetched again. */
 export const CACHE_VERSION = 2;
 /** Rows indexed before index rows carried `medium` are re-fetched (rows only, not the whole crawl) until they carry it. */
-const MEDIUM_VERSION = 1;
+const MEDIUM_VERSION = 2;   // 2: index rows carry `kind` (jewelry, scepter), owner 2026-12-15; cached rows are re-fetched a run at a time
 
 export interface LouvreCacheEntry {
   day: number;
@@ -311,7 +311,7 @@ export class LouvreAdapter implements MuseumAdapter {
       const row: IndexRow | null =
         !wanted || !a.imageUrl || a.rightsStatus === "blocked" || weight <= 0 || denyReason(a, this.deny) !== null
           ? null
-          : { key: a.key, source: "louvre", sourceObjectId: a.sourceObjectId, objectClass: a.objectClass, regionGroup: a.regionGroup, culture: a.culture, medium: indexMedium(a.medium), score: scoreFor(weight, { fragment: isFlatFragment(a.objectType, a.title) }) };
+          : { key: a.key, source: "louvre", sourceObjectId: a.sourceObjectId, objectClass: a.objectClass, regionGroup: a.regionGroup, culture: a.culture, medium: indexMedium(a.medium), kind: indexKind(a.objectType, a.title), score: scoreFor(weight, { fragment: isFlatFragment(a.objectType, a.title) }) };
       const dept = a.department ?? undefined;
       remember(id, wanted && !a.imageUrl && !r.isMuseesNationauxRecuperation ? { day: today, v: CACHE_VERSION, mv: MEDIUM_VERSION, row, dept, retry: true } : { day: today, v: CACHE_VERSION, mv: MEDIUM_VERSION, row, dept });
     };

@@ -38,6 +38,20 @@ export function indexMedium(medium: string | null | undefined): string | undefin
   return t ? t.slice(0, 80) : undefined;
 }
 
+// Owner 2026-12-15: more jewellery (any culture, as long as it is Africana, which every indexed row is) and more sceptres. Beads, amulets
+// and seals are left out on purpose: the Egyptian ones are thinned by the taste rules, and a bare "ring" is too ambiguous ("altar ring").
+// German compounds end in the word ("Goldarmring"), so those are matched as suffixes.
+const JEWELRY = /\b(?:jewel(?:ry|lery)|necklace|bracelet|bangle|earring|pendant|anklet|armlet|fibula|brooch|diadem|torque|choker|collier|bague|bijou|bijoux|pendentif|parure|boucles? d['’]oreilles?|(?:finger|signet|nose|arm|neck|ear) ring)s?\b|\w*(?:armring|halsring|ohrring|fingerring|siegelring|halskette|armband|armreif|ohrschmuck|schmuck|anhänger|fibel)s?\b/i;
+const SCEPTER = /\b(?:scepter|sceptre|szepter|zepter)s?\b/i;
+
+/** "jewelry" or "scepter" when the record's own type or title names one, else undefined (jewellery first when both do). */
+export function indexKind(...texts: Array<string | null | undefined>): "jewelry" | "scepter" | undefined {
+  const t = texts.filter(Boolean).join(" ");
+  if (JEWELRY.test(t)) return "jewelry";
+  if (SCEPTER.test(t)) return "scepter";
+  return undefined;
+}
+
 const FRAGMENT = /fragment|bruchst/i;
 const SHERD = /fragment|bruchst|sherd|scherbe|tesson/i;
 const FLAT = /textil|papyr|kelim|gewebe|stoff|tapestry|tunic|tunika|clavus|segment|curtain|vorhang|behang|hanging|linen|leinen|wool|wolle|cloth|garment|kleidung|seide|silk|weav|woven/i;

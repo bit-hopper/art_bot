@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { africanOrigin, classifyRecord, isFlatFragment, isSherd, regionGroupFromPlace, scoreFor } from "../src/adapters/common.js";
+import { africanOrigin, classifyRecord, indexKind, isFlatFragment, isSherd, regionGroupFromPlace, scoreFor } from "../src/adapters/common.js";
 import { metOriginOk, normaliseMetObject } from "../src/adapters/met.js";
 import { loadProfile } from "../src/config.js";
 
@@ -102,5 +102,31 @@ describe("africanOrigin (owner 2026-10-08: origin decides, not travel)", () => {
     const o = { objectID: 326618, department: "Ancient West Asian Art", culture: "Sasanian", region: "Egypt", primaryImageSmall: "https://x/y.jpg", isPublicDomain: true };
     expect(normaliseMetObject(o, loadProfile(), false).regionGroup).toBe("egypt");
     expect(normaliseMetObject({ ...o, region: "Egypt (?)", culture: undefined }, loadProfile(), false).regionGroup).toBe("egypt");
+  });
+});
+
+describe("index row kind (owner 2026-12-15: more jewellery and sceptres)", () => {
+  it("names jewellery in English, French and German compounds, and sceptres", () => {
+    expect(indexKind("Necklace", "Necklace (tasdit)")).toBe("jewelry");
+    expect(indexKind("Bracelet", null)).toBe("jewelry");
+    expect(indexKind("Pendant", "Leaf Pendant")).toBe("jewelry");
+    expect(indexKind("collier à pendentif", null)).toBe("jewelry");
+    expect(indexKind("Armring", null)).toBe("jewelry");
+    expect(indexKind("Goldarmring", "Armringe")).toBe("jewelry");
+    expect(indexKind("Halskette", null)).toBe("jewelry");
+    expect(indexKind("Armband", null)).toBe("jewelry");
+    expect(indexKind("Zepter", "Zepter")).toBe("scepter");
+    expect(indexKind("Scepter", "Scepter: Kpelie")).toBe("scepter");
+    expect(indexKind("sceptre", null)).toBe("scepter");
+  });
+
+  it("leaves other objects alone: beads, amulets, seals, a bare ring, wood and clay", () => {
+    expect(indexKind("amulette", "amulette oudjat")).toBeUndefined();
+    expect(indexKind("Bead", "tubular bead")).toBeUndefined();
+    expect(indexKind("Altar Ring", "Altar Ring, Edo")).toBeUndefined();
+    expect(indexKind("Seal", "scarab seal")).toBeUndefined();
+    expect(indexKind("Mask", "Mask: Mwana Pwo")).toBeUndefined();
+    expect(indexKind(null, undefined)).toBeUndefined();
+    expect(indexKind("Frame zither", "Rahmenzither ohne Resonator")).toBeUndefined();
   });
 });

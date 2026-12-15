@@ -4,7 +4,7 @@ import { loadProfile, loadSmbConfig, type FilterProfile, type SmbSourceConfig } 
 import { HttpClient } from "../http.js";
 import { htmlToText } from "../text.js";
 import type { Artwork, IndexRow, MuseumAdapter, RegionGroup, RightsStatus } from "../types.js";
-import { classifyRecord, indexMedium, isFlatFragment, isSherd, scoreFor } from "./common.js";
+import { classifyRecord, indexMedium, isFlatFragment, isSherd, scoreFor, indexKind } from "./common.js";
 
 const SITE = "https://search.smb.museum";
 const PAGE_SIZE = 300; // server caps `limit` at 300 (M0 spike)
@@ -262,7 +262,10 @@ export class SmbAdapter implements MuseumAdapter {
     const byId = new Map<string, { cls: ReturnType<typeof classifyRecord>; terms: Set<string>; egypt: boolean }>();
     const flat = new Set<string>();
     const sherds = new Set<string>();
+    const kinds = new Map<string, "jewelry" | "scepter">();
     const clsOf = (row: SearchRow) => {
+      const kind = indexKind(row.objekttyp, row.titel);
+      if (kind) kinds.set(row.id, kind);
       if (isFlatFragment(row.objekttyp, row.titel)) flat.add(row.id);
       const cls = classifyRecord(row.objekttyp, row.titel, this.profile);
       if (isSherd(cls, row.objekttyp, row.titel)) sherds.add(row.id);
@@ -318,6 +321,7 @@ export class SmbAdapter implements MuseumAdapter {
         // Search rows carry no culture; only the featured terms (Benin) are known here, from the term the row was found under.
         culture: (this.cfg.featured_cultures ?? []).find((c) => e.terms.has(c)) ?? null,
         medium: indexMedium(materials.get(id)?.join("; ")),
+        kind: kinds.get(id),
         score: scoreFor(weight, { fragment: flat.has(id), sherd: sherds.has(id) }),
       };
     }

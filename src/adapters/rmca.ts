@@ -3,7 +3,7 @@ import { loadProfile, loadSourceConfig, type FilterProfile, type SourceConfig } 
 import { HttpClient } from "../http.js";
 import { decodeEntities } from "../text.js";
 import type { Artwork, IndexRow, MuseumAdapter } from "../types.js";
-import { classifyRecord, nonEmpty, regionGroupFromPlace, scoreFor } from "./common.js";
+import { classifyRecord, nonEmpty, regionGroupFromPlace, scoreFor, indexKind } from "./common.js";
 
 /**
  * Royal Museum for Central Africa (AfricaMuseum, Tervuren). Its only machine-readable collection is the old human-sciences
@@ -157,7 +157,7 @@ export class RmcaAdapter implements MuseumAdapter {
         const a = normaliseRmca(r.objectId, r.imageUrl, r.fields, this.profile, this.rules);
         const weight = classWeight(a.objectClass, this.profile);
         if (a.rightsStatus === "blocked" || weight <= 0) continue;
-        yield { key: a.key, source: "rmca", sourceObjectId: r.objectId, objectClass: a.objectClass, regionGroup: a.regionGroup, culture: a.culture, score: scoreFor(weight) };
+        yield { key: a.key, source: "rmca", sourceObjectId: r.objectId, objectClass: a.objectClass, regionGroup: a.regionGroup, culture: a.culture, kind: indexKind(a.objectType, a.title), score: scoreFor(weight) };
       }
     }
   }
