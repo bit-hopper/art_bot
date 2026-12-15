@@ -344,7 +344,8 @@ describe("taste (owner 2026-11-05: whole, refined objects over small Egyptian pi
   it("boosts pottery and Edo/Benin rows at pick time, and nothing else", () => {
     const w = (r: IndexRow) => rowWeight(r, [], {}, taste);
     expect(w(row(1, "met", "sculpture"))).toBe(90);
-    expect(w({ ...row(2, "met", "other"), objectClass: "pottery", score: 60 })).toBe(60 * taste.class_boost!.pottery!);   // 75: pottery sits just below sculpture (owner 2026-11-29)
+    expect(w({ ...row(2, "met", "other"), objectClass: "pottery", score: 60 })).toBe(60 * taste.pottery_boost!.plain);   // plain pottery is not boosted (owner 2026-12-15)
+    expect(w({ ...row(2, "met", "other"), objectClass: "pottery", score: 60, decorated: true })).toBe(60 * taste.pottery_boost!.decorated);   // 105: decorated pottery sits just above sculpture
     expect(w(row(3, "met", "sculpture", "sub-saharan", "Edo peoples"))).toBe(90 * 12);
     expect(w(row(4, "cleveland", "sculpture", "sub-saharan", "Nigeria, Benin Kingdom, Ẹdo peoples"))).toBe(90 * 12);
     expect(w(row(5, "mia", "sculpture", "sub-saharan", "Bedouin"))).toBe(90);
@@ -404,6 +405,19 @@ describe("taste (owner 2026-11-05: whole, refined objects over small Egyptian pi
     expect(keepProbability(e("Necklace of beads", "Late Period"), taste)).toBe(0.25);
     expect(keepProbability(e("Amulet", "New Kingdom"), taste)).toBe(0.25);
     expect(keepProbability(e("Jar", "Late Period"), taste)).toBe(0.3);   // other objects of another period: still 3 in 5 times 1 in 2
+  });
+
+  it("boosts decorated whole pottery and leaves plain pottery alone (owner 2026-12-15)", () => {
+    const w = (r: IndexRow) => rowWeight(r, [], {}, taste);
+    const pot = { ...row(1, "louvre", "other"), objectClass: "pottery" as const, score: 60 };
+    expect(taste.pottery_boost).toEqual({ decorated: 1.75, plain: 1 });
+    expect(w(pot)).toBe(60);
+    expect(w({ ...pot, decorated: true })).toBe(105);
+    expect(w({ ...pot, medium: "Pottery, paint" })).toBe(105);          // a row indexed before the flag: the medium says painted
+    expect(w({ ...pot, medium: "Terracotta, slip, incised" })).toBe(105);
+    expect(w({ ...pot, medium: "Terracotta" })).toBe(60);
+    expect(w({ ...pot, medium: "Terracotta, plain" })).toBe(60);
+    expect(w({ ...row(2, "met", "other"), score: 60, medium: "Wood, paint" })).toBe(w({ ...row(2, "met", "other"), score: 60 }) * 1);   // not pottery: the flag is for pots only
   });
 
   it("keeps Egyptian pieces in ivory, gold or inlay (the Met's whip handle and gazelle), but not their trinket kinds (owner 2026-12-15)", () => {

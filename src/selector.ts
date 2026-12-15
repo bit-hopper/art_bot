@@ -1,7 +1,7 @@
 import { hasWholeWord, matchesTerms } from "./classify.js";
 import type { FilterProfile, TasteConfig } from "./config.js";
 import type { Ledger, LedgerRow } from "./ledger.js";
-import { indexKind } from "./adapters/common.js";
+import { indexDecorated, indexKind } from "./adapters/common.js";
 import { hasDateInfo, isNewKingdom } from "./period.js";
 import type { Artwork, IndexRow, ObjectClass } from "./types.js";
 
@@ -19,7 +19,8 @@ const norm = (s: string | null) => (s ?? "").trim().toLowerCase();
 export function rowWeight(row: IndexRow, recent6: LedgerRow[], sourceWeights: Record<string, number>, taste?: TasteConfig): number {
   const n = recent6.filter((r) => r.source === row.source).length;
   let w = row.score * (sourceWeights[row.source] ?? 1) * 0.5 ** n;
-  w *= taste?.class_boost?.[row.objectClass] ?? 1;
+  if (row.objectClass === "pottery" && taste?.pottery_boost) w *= row.decorated || indexDecorated([], [row.medium]) ? taste.pottery_boost.decorated : taste.pottery_boost.plain;
+  else w *= taste?.class_boost?.[row.objectClass] ?? 1;
   if (taste?.culture_boost && row.culture && matchesTerms(row.culture, taste.culture_boost.terms)) w *= taste.culture_boost.factor;
   if (taste?.heritage_boost && row.culture && hasWholeWord(row.culture, taste.heritage_boost.terms)) w *= taste.heritage_boost.factor;
   else if (taste?.islamic_boost && (row.kind === "islamic" || taste.islamic_boost.regions.includes(row.regionGroup) || (row.culture && hasWholeWord(row.culture, taste.islamic_boost.terms)))) w *= taste.islamic_boost.factor;

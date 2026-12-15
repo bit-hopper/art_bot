@@ -3,7 +3,7 @@ import { loadProfile, loadSourceConfig, type FilterProfile, type SourceConfig } 
 import { HttpClient, HttpError, StopCrawlError } from "../http.js";
 import type { JsonCache } from "../state.js";
 import type { Artwork, IndexRow, MuseumAdapter, RegionGroup } from "../types.js";
-import { africanOrigin, classifyRecord, isFlatFragment, indexMedium, isSherd, mapLimit, nonEmpty, regionGroupFromPlace, scoreFor, indexKind } from "./common.js";
+import { africanOrigin, classifyRecord, isFlatFragment, indexMedium, isSherd, mapLimit, nonEmpty, regionGroupFromPlace, scoreFor, indexKind, decoratedFlag } from "./common.js";
 
 const API = "https://collectionapi.metmuseum.org/public/collection";
 const PAGE = 500;
@@ -214,7 +214,7 @@ export class MetAdapter implements MuseumAdapter {
               ? null
               : {
                   key: a.key, source: "met", sourceObjectId: a.sourceObjectId, objectClass: a.objectClass,
-                  regionGroup: a.regionGroup, culture: a.culture, medium: indexMedium(a.medium), kind: indexKind(a.objectType, a.title), score: scoreFor(weight, { highlight: o.isHighlight, fragment: isFlatFragment(a.objectType, a.title), sherd: isSherd(a.objectClass, a.objectType, a.title) }),
+                  regionGroup: a.regionGroup, culture: a.culture, medium: indexMedium(a.medium), kind: indexKind(a.objectType, a.title), ...decoratedFlag(a.objectClass, [a.objectType, a.title], [a.medium]), score: scoreFor(weight, { highlight: o.isHighlight, fragment: isFlatFragment(a.objectType, a.title), sherd: isSherd(a.objectClass, a.objectType, a.title) }),
                 };
           const entry = { day: today, row, v: CLASS_VERSION };
           if (cache) cache.set(String(id), entry);

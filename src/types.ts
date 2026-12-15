@@ -65,6 +65,8 @@ export interface IndexRow {
   medium?: string;
   /** "jewelry", "scepter", "islamic" or (Louvre New Kingdom rows only) "relief" when the record's type or title says so (owner 2026-12-15: draw more of them); absent otherwise. See `indexKind`. */
   kind?: "jewelry" | "scepter" | "islamic" | "relief";
+  /** Set on a whole pottery row that the record itself calls decorated (painted, glazed, incised, inlaid, a "Décor :" line...); see `indexDecorated`. Owner 2026-12-15: decorated pottery is boosted, plain pottery is not. */
+  decorated?: true;
   /** Set when the object bears a name (the Louvre's `namesAndTitles`: the person it was made for or dedicated by). Only on New Kingdom rows today; see `TasteConfig.named_boost`. */
   named?: true;
   /** class weight x quality factor (spec 4.2). */

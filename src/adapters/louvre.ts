@@ -5,7 +5,7 @@ import { HttpClient, HttpError, StopCrawlError } from "../http.js";
 import type { JsonCache } from "../state.js";
 import { isNewKingdom } from "../period.js";
 import type { Artwork, IndexRow, MuseumAdapter, ObjectClass, RegionGroup } from "../types.js";
-import { classifyRecord, indexMedium, isFlatFragment, mapLimit, nonEmpty, regionGroupFromPlace, scoreFor, indexKind } from "./common.js";
+import { classifyRecord, indexMedium, isFlatFragment, mapLimit, nonEmpty, regionGroupFromPlace, scoreFor, indexKind, decoratedFlag } from "./common.js";
 
 const SITE = "https://collections.louvre.fr";
 const SITEMAP_INDEX = `${SITE}/sitemap.xml`;
@@ -375,7 +375,7 @@ export class LouvreAdapter implements MuseumAdapter {
       const row: IndexRow | null =
         !wanted || !a.imageUrl || a.rightsStatus === "blocked" || weight <= 0 || denyReason(a, this.deny) !== null
           ? null
-          : { key: a.key, source: "louvre", sourceObjectId: a.sourceObjectId, objectClass: a.objectClass, regionGroup: a.regionGroup, culture: a.culture, medium: indexMedium(a.medium), kind: louvreKind(a, this.cfg.egypt_collections), ...(named ? { named: true as const } : {}), score: scoreFor(weight, { fragment: isFlatFragment(a.objectType, a.title) }) };
+          : { key: a.key, source: "louvre", sourceObjectId: a.sourceObjectId, objectClass: a.objectClass, regionGroup: a.regionGroup, culture: a.culture, medium: indexMedium(a.medium), kind: louvreKind(a, this.cfg.egypt_collections), ...decoratedFlag(a.objectClass, [a.objectType, a.title], [a.medium, a.description]), ...(named ? { named: true as const } : {}), score: scoreFor(weight, { fragment: isFlatFragment(a.objectType, a.title) }) };
       const dept = a.department ?? undefined;
       remember(id, wanted && !a.imageUrl && !r.isMuseesNationauxRecuperation ? { day: today, v: CACHE_VERSION, mv: MEDIUM_VERSION, row, dept, retry: true } : { day: today, v: CACHE_VERSION, mv: MEDIUM_VERSION, row, dept });
     };

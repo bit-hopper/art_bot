@@ -23,6 +23,12 @@ export interface Keywords {
 export interface TasteConfig {
   /** Multiplies the pick weight of every row of a class. */
   class_boost?: Partial<Record<ObjectClass, number>>;
+  /**
+   * Owner 2026-12-15: decorated, whole pottery is boosted (`decorated`), plain pottery is not (`plain`). Replaces `class_boost.pottery`. A row is decorated
+   * when it carries `decorated` (set at index time from the record's type, title, medium and description) or, for rows indexed before that, when its
+   * medium names a decoration ("Pottery, paint").
+   */
+  pottery_boost?: { decorated: number; plain: number };
   /** Owner 2026-12-15: rows whose `kind` (set at index time from the type or title) is jewelry or scepter are drawn this many times as often. */
   kind_boost?: Partial<Record<"jewelry" | "scepter" | "islamic" | "relief", number>>;
   /** Owner 2026-12-15: more Saharan and Maghreb metalwork (Tuareg, Amazigh, Moroccan, Algerian...). A row of that region or culture whose medium names a metal is drawn `factor` times as often, on top of `heritage_boost` and `material`. */

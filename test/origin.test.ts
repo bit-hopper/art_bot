@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { africanOrigin, classifyRecord, indexKind, isFlatFragment, isSherd, regionGroupFromPlace, scoreFor } from "../src/adapters/common.js";
+import { africanOrigin, classifyRecord, decoratedFlag, indexDecorated, indexKind, isFlatFragment, isSherd, regionGroupFromPlace, scoreFor } from "../src/adapters/common.js";
 import { metOriginOk, normaliseMetObject } from "../src/adapters/met.js";
 import { loadProfile } from "../src/config.js";
 
@@ -102,6 +102,27 @@ describe("africanOrigin (owner 2026-10-08: origin decides, not travel)", () => {
     const o = { objectID: 326618, department: "Ancient West Asian Art", culture: "Sasanian", region: "Egypt", primaryImageSmall: "https://x/y.jpg", isPublicDomain: true };
     expect(normaliseMetObject(o, loadProfile(), false).regionGroup).toBe("egypt");
     expect(normaliseMetObject({ ...o, region: "Egypt (?)", culture: undefined }, loadProfile(), false).regionGroup).toBe("egypt");
+  });
+});
+
+describe("index row decorated flag (owner 2026-12-15: decorated, whole pottery is wanted, plain pottery is not)", () => {
+  it("is true for a decoration named in type, title, medium or description, and false for plain, fragmentary or undecorated records", () => {
+    expect(indexDecorated(["amphore ; bouteille ; jarre"], ["terre cuite", "à deux anses ; Décor : quadrillage ; guirlande végétale"])).toBe(true);   // the painted Ramesside amphora
+    expect(indexDecorated(["Jug and lid, ox head", "Jug and Lid with the Head of a Bull or Calf"], ["Limestone, paint"])).toBe(true);
+    expect(indexDecorated(["pot ; vase à onguent"], ["ivoire", "tête d'Hathor ; Décor : uraeus ; rosette"])).toBe(true);
+    expect(indexDecorated(["Gefäß"], ["Ton, bemalt"])).toBe(true);
+    expect(indexDecorated(["vase miniature ; vase-bas"], ["calcaire"])).toBe(false);   // plain
+    expect(indexDecorated(["jarre"], ["terre cuite", "percé"])).toBe(false);
+    expect(indexDecorated(["Fragment of a painted bowl"], ["Pottery, paint"])).toBe(false);   // broken: never counts as decorated
+    expect(indexDecorated(["Sherd", "Painted sherd"], [])).toBe(false);
+    expect(indexDecorated(["Bowl"], ["Pottery, undecorated"])).toBe(false);
+    expect(indexDecorated(["Bowl"], ["Pottery, restored from fragments, painted"])).toBe(true);   // the medium may mention repair
+  });
+
+  it("flags pottery rows only", () => {
+    expect(decoratedFlag("pottery", ["Jar"], ["Pottery, paint"])).toEqual({ decorated: true });
+    expect(decoratedFlag("mask", ["Mask"], ["Wood, paint"])).toEqual({});
+    expect(decoratedFlag("pottery", ["Jar"], ["Pottery"])).toEqual({});
   });
 });
 

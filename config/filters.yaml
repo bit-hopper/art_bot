@@ -10,7 +10,10 @@ profiles:
     # Owner 2026-11-05: more objects that awe (whole decorated pottery, cast Benin works), fewer small Egyptian pieces that are
     # mostly corroded or remains of something larger. Applied when a post is picked; the material rules read the `medium` each index row carries.
     taste:
-      class_boost: { pottery: 1.25, other: 0.5 }   # pottery 2 -> 1.25 on 2026-11-29: at 2 it out-weighed sculpture (120 v 90); now 75, with the 15% class cap as a backstop
+      class_boost: { other: 0.5 }   # pottery moved to pottery_boost below (2026-12-15); it was 1.25 for all pottery (2 -> 1.25 on 2026-11-29: at 2 it out-weighed sculpture, 120 v 90)
+      pottery_boost:            # owner 2026-12-15: decorated, whole vases, jugs, cups and pots are awe (the painted Ramesside amphora, the Met's jug with a bull's head); plain pottery is not boosted
+        decorated: 1.75         # 60 x 1.75 = 105, just above sculpture (90); the 15% pottery class cap below is the backstop
+        plain: 1                # plain pottery draws at its class weight, 60 (was 75 with the old flat 1.25)
       islamic_boost:            # owner 2026-12-15: any Islamic art from anywhere in Africa (Morocco, Mali, Egypt, Zanzibar, Mauritania, Somalia...); read from the culture, from the row's `kind` (type or title: Qur'an, mosque, mihrab...), and for North Africa from the region, since the Met's rows there have no culture
         factor: 10
         regions: [north-africa]   # about 640 index rows; most are class `other`, so the 0.5 class boost and the post-fetch material rules still apply

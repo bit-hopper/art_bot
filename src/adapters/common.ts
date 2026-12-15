@@ -1,4 +1,4 @@
-import { classify } from "../classify.js";
+import { classify, hasWholeWord } from "../classify.js";
 import type { FilterProfile } from "../config.js";
 import type { ObjectClass, RegionGroup } from "../types.js";
 
@@ -53,6 +53,26 @@ export function indexKind(...texts: Array<string | null | undefined>): "jewelry"
   if (JEWELRY.test(t)) return "jewelry";
   if (SCEPTER.test(t)) return "scepter";
   return undefined;
+}
+
+// Owner 2026-12-15: a decorated vase is awe (the painted Ramesside amphora, the Met's jug with a bull's head), plain pottery is not. Whole words, plural folded.
+const DECORATED_TERMS = ["painted", "paint", "polychrome", "pigment", "slip", "glaze", "glazed", "gilt", "gilded", "enamel", "enameled", "enamelled", "inlay", "inlaid", "incised", "engraved", "stamped", "impressed", "decorated", "decoration", "decor", "ornamented", "ornament", "patterned", "applique", "appliqué", "relief", "bemalt", "bemalung", "verziert", "verzierung", "dekor", "dekoriert", "geritzt", "ritzverzierung", "glasiert", "engobe", "ornamentiert", "décor", "décoré", "décorée", "peint", "peinte", "peinture", "incisé", "incisée", "gravé", "gravée", "glaçuré", "glaçurée", "émail", "émaillé", "ornement", "orné", "ornée"];
+const PLAIN_TERMS = ["undecorated", "unpainted", "unverziert", "unbemalt", "plain"];
+const BROKEN_TERMS = ["fragment", "fragmentary", "sherd", "shard", "bruchstück", "scherbe", "scherben", "tesson", "broken", "brisé", "brisée", "cassé", "cassée"];
+
+/**
+ * True when a record is decorated and whole: `head` (object type, title) or `more` (medium, description) names a decoration, none says plain,
+ * and the type or title does not call it a fragment or broken. Medium and description are not checked for breakage ("restored from fragments").
+ */
+export function indexDecorated(head: Array<string | null | undefined>, more: Array<string | null | undefined> = []): boolean {
+  const h = head.filter(Boolean).join(" \n ");
+  const all = [...head, ...more].filter(Boolean).join(" \n ");
+  return hasWholeWord(all, DECORATED_TERMS) && !hasWholeWord(all, PLAIN_TERMS) && !hasWholeWord(h, BROKEN_TERMS);
+}
+
+/** `{ decorated: true }` for a pottery row the record calls decorated and whole, else nothing: spread into the index row. */
+export function decoratedFlag(cls: ObjectClass, head: Array<string | null | undefined>, more: Array<string | null | undefined> = []): { decorated?: true } {
+  return cls === "pottery" && indexDecorated(head, more) ? { decorated: true } : {};
 }
 
 const FRAGMENT = /fragment|bruchst/i;
