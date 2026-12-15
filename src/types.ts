@@ -63,8 +63,8 @@ export interface IndexRow {
   culture: string | null;
   /** The medium, up to 80 characters, so the pick can favour worked materials; SMB rows carry the material terms they matched. Absent when unknown. */
   medium?: string;
-  /** "jewelry", "scepter" or "islamic" when the record's type or title says so (owner 2026-12-15: draw more of them); absent otherwise. See `indexKind`. */
-  kind?: "jewelry" | "scepter" | "islamic";
+  /** "jewelry", "scepter", "islamic" or (Louvre New Kingdom rows only) "relief" when the record's type or title says so (owner 2026-12-15: draw more of them); absent otherwise. See `indexKind`. */
+  kind?: "jewelry" | "scepter" | "islamic" | "relief";
   /** Set when the object bears a name (the Louvre's `namesAndTitles`: the person it was made for or dedicated by). Only on New Kingdom rows today; see `TasteConfig.named_boost`. */
   named?: true;
   /** class weight x quality factor (spec 4.2). */

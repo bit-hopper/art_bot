@@ -1,6 +1,7 @@
 import { hasWholeWord, matchesTerms } from "./classify.js";
 import type { FilterProfile, TasteConfig } from "./config.js";
 import type { Ledger, LedgerRow } from "./ledger.js";
+import { indexKind } from "./adapters/common.js";
 import { hasDateInfo, isNewKingdom } from "./period.js";
 import type { Artwork, IndexRow, ObjectClass } from "./types.js";
 
@@ -24,6 +25,10 @@ export function rowWeight(row: IndexRow, recent6: LedgerRow[], sourceWeights: Re
   else if (taste?.islamic_boost && (row.kind === "islamic" || taste.islamic_boost.regions.includes(row.regionGroup) || (row.culture && hasWholeWord(row.culture, taste.islamic_boost.terms)))) w *= taste.islamic_boost.factor;
   if (row.kind && taste?.kind_boost?.[row.kind]) w *= taste.kind_boost[row.kind]!;
   if (row.named && taste?.named_boost) w *= taste.named_boost;
+  const pj = taste?.precious_jewelry_boost;
+  if (pj && row.kind === "jewelry" && row.medium && hasWholeWord(row.medium, pj.terms)) w *= pj.factor;
+  const sm = taste?.sahara_metal_boost;
+  if (sm && row.medium && ((row.regionGroup === "north-africa" && !(row.culture && /egypt/i.test(row.culture))) || (row.culture && hasWholeWord(row.culture, sm.cultures))) && hasWholeWord(row.medium, sm.medium_terms)) w *= sm.factor;
   const m = taste?.material;
   if (m && row.medium) {
     if (hasWholeWord(row.medium, m.boost_terms)) w *= m.boost;
@@ -37,8 +42,13 @@ export function keepProbability(a: Artwork, taste?: TasteConfig): number {
   const base = baseKeepProbability(a, taste);
   const nk = taste?.new_kingdom;
   // Owner 2026-11-22: New Kingdom Egypt is favoured, so a dated Egyptian record from another period is kept less often.
-  if (nk && a.regionGroup === "egypt" && a.objectClass !== "mask" && !isHeritage(a, taste) && hasDateInfo(a) && !isNewKingdom(a, nk.terms)) return base * nk.other_accept;
+  if (nk && a.regionGroup === "egypt" && a.objectClass !== "mask" && !isHeritage(a, taste) && !isJewelry(a) && hasDateInfo(a) && !isNewKingdom(a, nk.terms)) return base * nk.other_accept;
   return base;
+}
+
+/** Jewellery by the record's own type or title (a pin, pendant, earring, necklace, headband...); the same reading as the index row's `kind`. */
+function isJewelry(a: Artwork): boolean {
+  return indexKind(a.objectType, a.title) === "jewelry";
 }
 
 /** A record of the wider Africana boost (Nubia, Kush, the Sahel, the Amazigh...): spared the Egypt-only period and subject rules. */
@@ -53,12 +63,16 @@ function baseKeepProbability(a: Artwork, taste?: TasteConfig): number {
   const text = [a.title, a.objectType].filter(Boolean).join(" \n ");
   // Owner 2026-12-15: a plaster cast is a copy and has no awe (SMB "Gipsabguss einer Maske", Benin, was posted). Checked before the
   // culture boost on purpose: a cast of a Benin mask is not a Benin work.
-  if (li?.casts && matchesTerms(text, li.casts.terms)) return li.casts.accept;
+  // Owner 2026-12-15: except an Egyptian moulage of a temple relief (the painted Hatshepsut moulage, louvre:cl010371936, is among the best Egyptian pieces).
+  if (li?.casts && matchesTerms(text, li.casts.terms) && !(a.regionGroup === "egypt" && matchesTerms(text, li.casts.egypt_spare_terms ?? []))) return li.casts.accept;
   // Featured cultures (Edo/Benin, the same terms as the pick boost) are never down-weighted: the Met's "Fragment of a leopard head" stays.
   if (taste?.culture_boost && a.culture && matchesTerms(a.culture, taste.culture_boost.terms)) return 1;
   if (li?.egypt_osiris && a.regionGroup === "egypt" && matchesTerms(text, li.egypt_osiris.terms)) return li.egypt_osiris.accept;
   if (li?.egypt_strict && a.regionGroup === "egypt" && matchesTerms(text, li.egypt_strict.terms)) return li.egypt_strict.accept;
   if (li && (matchesTerms(text, li.terms) || (a.regionGroup === "egypt" && matchesTerms(text, li.egypt_terms)))) return li.accept;
+  // Owner 2026-12-15: small refined jewellery is wanted (gold earrings, pendants, hairpins); only amulets, beads and fragments are not, and
+  // those were caught above. So Egyptian jewellery is not thinned as "another kind of object".
+  if (a.regionGroup === "egypt" && isJewelry(a)) return 1;
   if (hi && a.regionGroup === "egypt" && a.objectClass !== "pottery" && a.objectClass !== "mask" && !isHeritage(a, taste)) return hasWholeWord(text, hi.terms) ? 1 : hi.other_accept;
   const ca = taste?.catch_all;
   if (ca && a.objectClass === "other" && a.medium) {

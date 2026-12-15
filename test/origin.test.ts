@@ -109,6 +109,7 @@ describe("index row kind (owner 2026-12-15: more jewellery and sceptres)", () =>
   it("names jewellery in English, French and German compounds, and sceptres", () => {
     expect(indexKind("Necklace", "Necklace (tasdit)")).toBe("jewelry");
     expect(indexKind("Bracelet", null)).toBe("jewelry");
+    for (const t of ["Hairpin", "Frontal Headband", "Haarnadel", "Tiara", "épingle à cheveux", "Ear plug"]) expect(indexKind(t, null), t).toBe("jewelry");
     expect(indexKind("Pendant", "Leaf Pendant")).toBe("jewelry");
     expect(indexKind("collier à pendentif", null)).toBe("jewelry");
     expect(indexKind("Armring", null)).toBe("jewelry");

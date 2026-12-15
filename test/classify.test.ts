@@ -12,6 +12,9 @@ const cases: Array<[string, ObjectClass]> = [
   ["Kopfaufsatzmaske", "mask"],
   ["Mumienmaske (Grabausstattung / Mumienhülle)", "mask"],
   ["Gürtelmaske (Hip mask)", "mask"],
+  ["Hairpin", "other-carved-cast"],              // owner 2026-12-15: hair and head ornaments are jewellery, not class `other`
+  ["Frontal Headband", "other-carved-cast"],
+  ["Haarnadel", "other-carved-cast"],
   ["Maskengewand", "other"],                     // costume, not a mask
   ["Klapper für Maskentanz", "other"],           // rattle
   ["Statue (Rundbild)", "sculpture"],

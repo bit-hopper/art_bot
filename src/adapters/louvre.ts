@@ -56,7 +56,7 @@ export interface LouvreSourceConfig extends SourceConfig {
 }
 
 /** Bumped when the selection rule changes, so ids rejected under an older rule are fetched again. */
-export const CACHE_VERSION = 2;
+export const CACHE_VERSION = 3;   // 3: a cast is dated by its model (2026-12-15), so the New Kingdom moulages refused before are fetched again; about 5 nightly runs
 /** Rows indexed before index rows carried `medium` are re-fetched (rows only, not the whole crawl) until they carry it. */
 const MEDIUM_VERSION = 3;   // 2: index rows carry `kind` (jewelry, scepter), owner 2026-12-15; 3: the New Kingdom rule and `named`, the same day. Cached rows are re-fetched a run at a time (the rule drops the ones it refuses)
 
@@ -91,7 +91,7 @@ export interface LouvreRecord {
   title?: string;
   denominationTitle?: Array<{ type?: string; value?: string }>;
   displayDateCreated?: string;
-  dateCreated?: Array<{ text?: string; startYear?: number; endYear?: number }>;
+  dateCreated?: Array<{ text?: string; startYear?: number; endYear?: number; type?: string }>;
   currentLocation?: string;
   room?: string;
   isMuseesNationauxRecuperation?: boolean;
@@ -162,7 +162,11 @@ export function isExcludedPiece(r: LouvreRecord, terms: string[]): boolean {
  * ramesside", "XIXe dynastie"). Undated or wider ("Nouvel Empire ; Troisième Période intermédiaire") is not New Kingdom.
  */
 export function louvreIsNewKingdom(r: LouvreRecord, rule: Pick<LouvreNewKingdomRule, "from" | "to">, periodTerms: string[]): boolean {
-  const spans = arr(r.dateCreated).filter((d) => typeof d.startYear === "number" && typeof d.endYear === "number");
+  const dated = arr(r.dateCreated).filter((d) => typeof d.startYear === "number" && typeof d.endYear === "number");
+  // A cast or copy carries two dates: the model's ("Date du modèle", Nouvel Empire) and its own making ("époque contemporaine", 1792-2025).
+  // The model's date decides (owner 2026-12-15: the painted moulage of a Hatshepsut temple relief is wanted), else every span must fit.
+  const model = dated.filter((d) => d.type === "Date du modèle");
+  const spans = model.length > 0 ? model : dated;
   if (spans.length > 0) return spans.every((d) => d.startYear! >= rule.from && d.endYear! <= rule.to);
   return isNewKingdom({ dateDisplay: dateOf(r), culture: null }, periodTerms);
 }
@@ -174,6 +178,17 @@ export function louvreNewKingdomRefusal(r: LouvreRecord, objectClass: ObjectClas
   const text = [...denominations(r), r.title ?? ""].join(" ; ");
   const term = rule.excluded_terms.find((t) => hasWholeWord(text, [t]));
   return term ? `excluded kind "${term}"` : null;
+}
+
+const RELIEF = /\breliefs?\b/i;
+
+/**
+ * The row's `kind`: jewellery, sceptre or Islamic as for every museum, plus "relief" for an Egyptian Antiquities relief or a moulage of one
+ * (owner 2026-12-15: the painted moulage of a Hatshepsut temple relief is among the best Egyptian pieces; more of them). Louvre only, and
+ * only that department: its rows have already passed the New Kingdom rule, so no Late Period relief is lifted.
+ */
+export function louvreKind(a: Pick<Artwork, "objectType" | "title" | "department">, egyptCollections: string[]): IndexRow["kind"] {
+  return indexKind(a.objectType, a.title) ?? (egyptCollections.includes(a.department ?? "") && RELIEF.test(`${a.objectType ?? ""} ${a.title ?? ""}`) ? "relief" : undefined);
 }
 
 /** The object bears a name (owner 2026-12-15: favoured, as it says whose it was). */
@@ -360,7 +375,7 @@ export class LouvreAdapter implements MuseumAdapter {
       const row: IndexRow | null =
         !wanted || !a.imageUrl || a.rightsStatus === "blocked" || weight <= 0 || denyReason(a, this.deny) !== null
           ? null
-          : { key: a.key, source: "louvre", sourceObjectId: a.sourceObjectId, objectClass: a.objectClass, regionGroup: a.regionGroup, culture: a.culture, medium: indexMedium(a.medium), kind: indexKind(a.objectType, a.title), ...(named ? { named: true as const } : {}), score: scoreFor(weight, { fragment: isFlatFragment(a.objectType, a.title) }) };
+          : { key: a.key, source: "louvre", sourceObjectId: a.sourceObjectId, objectClass: a.objectClass, regionGroup: a.regionGroup, culture: a.culture, medium: indexMedium(a.medium), kind: louvreKind(a, this.cfg.egypt_collections), ...(named ? { named: true as const } : {}), score: scoreFor(weight, { fragment: isFlatFragment(a.objectType, a.title) }) };
       const dept = a.department ?? undefined;
       remember(id, wanted && !a.imageUrl && !r.isMuseesNationauxRecuperation ? { day: today, v: CACHE_VERSION, mv: MEDIUM_VERSION, row, dept, retry: true } : { day: today, v: CACHE_VERSION, mv: MEDIUM_VERSION, row, dept });
     };

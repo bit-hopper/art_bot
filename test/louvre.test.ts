@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
-import { CACHE_VERSION, LouvreAdapter, louvreNamed, normaliseLouvreRecord, pickImage, splitCopyright, type LouvreCacheEntry, type LouvreIdsEntry, type LouvreSourceConfig } from "../src/adapters/louvre.js";
+import { CACHE_VERSION, LouvreAdapter, louvreKind, louvreNamed, normaliseLouvreRecord, pickImage, splitCopyright, type LouvreCacheEntry, type LouvreIdsEntry, type LouvreSourceConfig } from "../src/adapters/louvre.js";
 import { loadDenylist, loadProfile, loadSourceConfig } from "../src/config.js";
 import { denyReason } from "../src/denylist.js";
 import { HttpClient } from "../src/http.js";
@@ -250,6 +250,23 @@ describe("Louvre New Kingdom rule (owner 2026-12-15)", () => {
     expect(status(rec("statue", [{ startYear: -1295, endYear: -1069, text: "ramesside" }, { startYear: -1069, endYear: -945, text: "Troisième Période intermédiaire" }]))).toBe("blocked");
     expect(status(rec("statue", []))).toBe("blocked");
     expect(status(rec("statue", ""))).toBe("blocked");
+  });
+
+  it("dates a cast by its model, not by when it was made (the painted moulage of a Hatshepsut temple relief, owner 2026-12-15)", () => {
+    const model = { startYear: -1550, endYear: -1069, text: "Nouvel Empire", type: "Date du modèle" };
+    const made = { startYear: 1792, endYear: 2025, text: "époque contemporaine", type: "Date de création/fabrication" };
+    expect(status(rec("Moulage d'un relief du temple d'Hatchepsout", [model, made]))).toBe("attributed");
+    expect(status(rec("Moulage d'une statue", [{ ...model, startYear: -664, endYear: -332, text: "Basse Époque" }, made]))).toBe("blocked");
+    expect(status(rec("statue", [made]))).toBe("blocked");   // no model date: every span must fit, as before
+  });
+
+  it("tags an Egyptian Antiquities relief or a moulage of one as kind relief, and nothing else", () => {
+    const egypt = cfg.egypt_collections;
+    expect(louvreKind({ objectType: "moulage ; relief mural", title: "Moulage d'un relief du temple d'Hatchepsout", department: egypt[0]! }, egypt)).toBe("relief");
+    expect(louvreKind({ objectType: "relief mural ; bloc de paroi", title: "relief mural", department: egypt[0]! }, egypt)).toBe("relief");
+    expect(louvreKind({ objectType: "statue", title: "statue", department: egypt[0]! }, egypt)).toBeUndefined();
+    expect(louvreKind({ objectType: "relief", title: "relief", department: "Département des Arts de l'Islam" }, egypt)).toBeUndefined();
+    expect(louvreKind({ objectType: "collier", title: "collier", department: egypt[0]! }, egypt)).toBe("jewelry");
   });
 
   it("falls back to the period wording when the record has no years", () => {

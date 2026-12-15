@@ -41,7 +41,7 @@ export function indexMedium(medium: string | null | undefined): string | undefin
 // Owner 2026-12-15: more jewellery (any culture, as long as it is Africana, which every indexed row is) and more sceptres. Beads, amulets
 // and seals are left out on purpose: the Egyptian ones are thinned by the taste rules, and a bare "ring" is too ambiguous ("altar ring").
 // German compounds end in the word ("Goldarmring"), so those are matched as suffixes.
-const JEWELRY = /\b(?:jewel(?:ry|lery)|necklace|bracelet|bangle|earring|pendant|anklet|armlet|fibula|brooch|diadem|torque|choker|collier|bague|bijou|bijoux|pendentif|parure|boucles? d['’]oreilles?|(?:finger|signet|nose|arm|neck|ear) ring)s?\b|\w*(?:armring|halsring|ohrring|fingerring|siegelring|halskette|armband|armreif|ohrschmuck|schmuck|anhänger|fibel)s?\b/i;
+const JEWELRY = /\b(?:jewel(?:ry|lery)|necklace|bracelet|bangle|earring|pendant|anklet|armlet|fibula|brooch|diadem|torque|choker|collier|bague|bijou|bijoux|pendentif|parure|boucles? d['’]oreilles?|(?:finger|signet|nose|arm|neck|ear|toe|hair) ring|hair ?pin|hair ornament|head ?band|tiara|ear ?(?:plug|spool|stud)|lip plug|labret|pingle à cheveux|haarnadel|haarschmuck)s?\b|\w*(?:armring|halsring|ohrring|fingerring|siegelring|halskette|armband|armreif|ohrschmuck|schmuck|anhänger|fibel)s?\b/i;
 const SCEPTER = /\b(?:scepter|sceptre|szepter|zepter)s?\b/i;
 // Owner 2026-12-15: any Islamic art, whatever the museum's culture field says (it is often empty: the Met's North African rows have none).
 const ISLAMIC = /\b(?:islamic|islamique|islamisch|quran|qur['’]an|koran|koranic|mosque|moschee|mosquée|mihrab|minbar|kufic|tasbih|prayer (?:beads|mat|rug|board)|mamluk|fatimid|abbasid|ayyubid)s?\b/i;

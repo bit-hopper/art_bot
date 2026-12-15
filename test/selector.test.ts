@@ -137,7 +137,7 @@ describe("selector pieces", () => {
   it("draws jewellery and sceptre rows 3 times as often, and Baule rows at the heritage factor (owner 2026-12-15)", () => {
     const t = profile.taste!;
     const plain = row(1, "met", "other-carved-cast", "sub-saharan", "Yoruba");
-    expect(t.kind_boost).toEqual({ jewelry: 3, scepter: 3 });
+    expect(t.kind_boost).toEqual({ jewelry: 3, scepter: 3, relief: 3 });
     expect(rowWeight({ ...plain, kind: "jewelry" }, [], {}, t)).toBe(rowWeight(plain, [], {}, t) * 3);
     expect(rowWeight({ ...plain, kind: "scepter" }, [], {}, t)).toBe(rowWeight(plain, [], {}, t) * 3);
     expect(rowWeight({ ...plain, kind: "jewelry" }, [], {}, undefined)).toBe(rowWeight(plain, [], {}, undefined));   // no taste, no boost
@@ -386,6 +386,48 @@ describe("taste (owner 2026-11-05: whole, refined objects over small Egyptian pi
     expect(keepProbability(m("Plaster cast of a mask"), taste)).toBe(0.1);
     expect(keepProbability(m("Maske", { culture: "Edo" }), taste)).toBe(1);
     expect(keepProbability(m("Bronze cast of a leopard", { objectClass: "other-carved-cast" }), taste)).toBe(1);
+  });
+
+  it("spares an Egyptian moulage of a temple relief from the cast rule, but not a cast of a mask (owner 2026-12-15)", () => {
+    const e = (title: string, over: Partial<Artwork> = {}) => art(row(1, "louvre", "sculpture", "egypt"), { title, objectType: title, dateDisplay: "Nouvel Empire", ...over });
+    expect(keepProbability(e("Moulage d'un relief du temple d'Hatchepsout à Deir el-Bahari"), taste)).toBe(1);
+    expect(keepProbability(e("moulage ; relief mural"), taste)).toBe(1);
+    expect(keepProbability(e("Moulage d'un masque"), taste)).toBe(0.1);
+    expect(keepProbability(art(row(2, "smb", "sculpture", "sub-saharan"), { title: "Gipsabguss eines Reliefs", objectType: "Gipsabguss" }), taste)).toBe(0.1);   // not Egypt: still a copy
+  });
+
+  it("does not thin Egyptian jewellery of any period, but still thins beads and amulets (owner 2026-12-15)", () => {
+    const e = (title: string, dateDisplay: string) => art(row(1, "met", "other-carved-cast", "egypt"), { title, objectType: title, dateDisplay });
+    expect(keepProbability(e("Crescent-shaped earrings with balls and granulation", "2nd century CE"), taste)).toBe(1);   // met:547943, a benchmark post
+    expect(keepProbability(e("Pectoral and necklace", "Late Period, 664-332 BCE"), taste)).toBe(1);
+    expect(keepProbability(e("Hairpin", "Ptolemaic Period"), taste)).toBe(1);
+    expect(keepProbability(e("Necklace of beads", "Late Period"), taste)).toBe(0.25);
+    expect(keepProbability(e("Amulet", "New Kingdom"), taste)).toBe(0.25);
+    expect(keepProbability(e("Jar", "Late Period"), taste)).toBe(0.3);   // other objects of another period: still 3 in 5 times 1 in 2
+  });
+
+  it("draws jewellery with gold or another precious material twice as often again, and only jewellery (owner 2026-12-15)", () => {
+    const t = profile.taste!;
+    const off = { ...t, precious_jewelry_boost: undefined };
+    const j = { ...row(1, "mia", "other-carved-cast", "sub-saharan", "Baule"), kind: "jewelry" as const };
+    expect(t.precious_jewelry_boost!.factor).toBe(2);
+    for (const medium of ["Gold", "Silver, coral, glass", "Gilt bronze", "Carnelian, lapis lazuli"]) expect(rowWeight({ ...j, medium }, [], {}, t), medium).toBe(rowWeight({ ...j, medium }, [], {}, off) * 2);
+    expect(rowWeight({ ...j, medium: "Wood, cowrie shells" }, [], {}, t)).toBe(rowWeight({ ...j, medium: "Wood, cowrie shells" }, [], {}, off));
+    const knife = { ...j, kind: undefined, medium: "Gold" };
+    expect(rowWeight(knife, [], {}, t)).toBe(rowWeight(knife, [], {}, off));
+  });
+
+  it("draws Saharan and Maghreb metalwork 3 times as often, only for that medium and region (owner 2026-12-15)", () => {
+    const t = profile.taste!;
+    const f = t.sahara_metal_boost!.factor;
+    const base = row(1, "mia", "other-carved-cast", "sub-saharan", "Tuareg");
+    expect(f).toBe(3);
+    expect(rowWeight({ ...base, medium: "Iron, brass, copper, silver" }, [], {}, t)).toBe(rowWeight({ ...base, medium: "Iron, brass, copper, silver" }, [], {}, { ...t, sahara_metal_boost: undefined }) * f);
+    expect(rowWeight({ ...base, medium: "Wood" }, [], {}, t)).toBe(rowWeight({ ...base, medium: "Wood" }, [], {}, { ...t, sahara_metal_boost: undefined }));
+    const yoruba = { ...base, culture: "Yoruba", medium: "Brass" };
+    expect(rowWeight(yoruba, [], {}, t)).toBe(rowWeight(yoruba, [], {}, { ...t, sahara_metal_boost: undefined }));
+    const maghreb = { ...base, culture: null, regionGroup: "north-africa" as const, medium: "Silver, coral" };
+    expect(rowWeight(maghreb, [], {}, t)).toBe(rowWeight(maghreb, [], {}, { ...t, sahara_metal_boost: undefined }) * f);
   });
 
   it("keeps small Egyptian pieces and fragments 1 time in 4, and whole heads, statues and coffins always", () => {

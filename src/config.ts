@@ -24,7 +24,11 @@ export interface TasteConfig {
   /** Multiplies the pick weight of every row of a class. */
   class_boost?: Partial<Record<ObjectClass, number>>;
   /** Owner 2026-12-15: rows whose `kind` (set at index time from the type or title) is jewelry or scepter are drawn this many times as often. */
-  kind_boost?: Partial<Record<"jewelry" | "scepter" | "islamic", number>>;
+  kind_boost?: Partial<Record<"jewelry" | "scepter" | "islamic" | "relief", number>>;
+  /** Owner 2026-12-15: more Saharan and Maghreb metalwork (Tuareg, Amazigh, Moroccan, Algerian...). A row of that region or culture whose medium names a metal is drawn `factor` times as often, on top of `heritage_boost` and `material`. */
+  /** Owner 2026-12-15: more refined jewellery. A row of kind `jewelry` whose medium names a precious material is drawn `factor` times as often, on top of `kind_boost` and `material`. */
+  precious_jewelry_boost?: { factor: number; terms: string[] };
+  sahara_metal_boost?: { factor: number; cultures: string[]; medium_terms: string[] };
   /** Owner 2026-12-15: a New Kingdom piece that bears a name (whose it was) is drawn this many times as often. Read from the index row's `named`, so rows carry it only after the next index build. */
   named_boost?: number;
   /** Rows whose culture names one of these (Edo, Benin) are drawn `factor` times as often. */
@@ -46,7 +50,7 @@ export interface TasteConfig {
    * After the record is fetched: a title or type naming one of `terms` (any region) or, for Egypt, `egypt_terms`, is kept with
    * probability `accept` and otherwise re-picked, at most `max_rejects` times per run so a post never fails on it.
    */
-  low_interest?: { accept: number; max_rejects: number; terms: string[]; egypt_terms: string[]; egypt_strict?: { accept: number; terms: string[] }; egypt_osiris?: { accept: number; terms: string[] }; casts?: { accept: number; terms: string[] } };
+  low_interest?: { accept: number; max_rejects: number; terms: string[]; egypt_terms: string[]; egypt_strict?: { accept: number; terms: string[] }; egypt_osiris?: { accept: number; terms: string[] }; casts?: { accept: number; terms: string[]; egypt_spare_terms?: string[] } };
   /**
    * Egypt only: a title or type naming one of `terms` as a whole word (heads, statues, coffins, stelae, wall reliefs) is always kept;
    * any other Egyptian record that is not pottery or a mask is kept with probability `other_accept`. Shares `low_interest.max_rejects`.
