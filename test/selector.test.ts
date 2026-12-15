@@ -125,6 +125,11 @@ describe("selector pieces", () => {
     expect(other("egypt", "Late period (egyptian)")).toBe(plain);                          // pharaonic Egypt is not
     expect(other("north-africa", "Morocco, Fes")).toBe(plain * f);                       // heritage wins, no stacking
     expect(other("sub-saharan", "Yoruba")).toBe(plain);
+    for (const c of ["Swahili", "Zanzibar", "Mauritania", "Somalia, Mogadishu", "Somali"]) expect(other("sub-saharan", c)).toBe(plain * ib.factor);
+    const kind = (region: "sub-saharan" | "unspecified-africa", culture: string | null) => rowWeight({ ...row(4, "met", "sculpture", region, culture), kind: "islamic" }, [], {}, t);
+    expect(kind("sub-saharan", null)).toBe(plain * ib.factor);              // a Qur'an board with no culture on the record
+    expect(kind("unspecified-africa", null)).toBe(plain * ib.factor);
+    expect(kind("sub-saharan", "Mali")).toBe(plain * f);                    // still no stacking
   });
 
   it("draws jewellery and sceptre rows 3 times as often, and Baule rows at the heritage factor (owner 2026-12-15)", () => {
@@ -143,7 +148,7 @@ describe("selector pieces", () => {
     expect(rowWeight(row(2, "met", "sculpture", "sub-saharan", "Kushite, Napatan"), [], {}, t)).toBe(rowWeight(plain, [], {}, t) * t.heritage_boost!.factor);
     expect(rowWeight(row(3, "smb", "sculpture", "sub-saharan", "Nubien"), [], {}, t)).toBe(rowWeight(plain, [], {}, t) * t.heritage_boost!.factor);
     expect(rowWeight(row(4, "mia", "sculpture", "sub-saharan", "Mali"), [], {}, t)).toBe(rowWeight(plain, [], {}, t) * t.heritage_boost!.factor);
-    expect(rowWeight(row(5, "mia", "sculpture", "sub-saharan", "Somali"), [], {}, t)).toBe(rowWeight(plain, [], {}, t));   // whole words only
+    expect(rowWeight(row(5, "mia", "sculpture", "sub-saharan", "Malinke"), [], {}, t)).toBe(rowWeight(plain, [], {}, t));   // whole words only ("Somali" is boosted since 2026-12-15, as Islamic)
     expect(rowWeight(row(6, "met", "sculpture", "egypt", "Late period (egyptian)"), [], {}, t)).toBe(rowWeight(plain, [], {}, t));
   });
 

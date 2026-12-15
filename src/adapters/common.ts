@@ -43,10 +43,13 @@ export function indexMedium(medium: string | null | undefined): string | undefin
 // German compounds end in the word ("Goldarmring"), so those are matched as suffixes.
 const JEWELRY = /\b(?:jewel(?:ry|lery)|necklace|bracelet|bangle|earring|pendant|anklet|armlet|fibula|brooch|diadem|torque|choker|collier|bague|bijou|bijoux|pendentif|parure|boucles? d['’]oreilles?|(?:finger|signet|nose|arm|neck|ear) ring)s?\b|\w*(?:armring|halsring|ohrring|fingerring|siegelring|halskette|armband|armreif|ohrschmuck|schmuck|anhänger|fibel)s?\b/i;
 const SCEPTER = /\b(?:scepter|sceptre|szepter|zepter)s?\b/i;
+// Owner 2026-12-15: any Islamic art, whatever the museum's culture field says (it is often empty: the Met's North African rows have none).
+const ISLAMIC = /\b(?:islamic|islamique|islamisch|quran|qur['’]an|koran|koranic|mosque|moschee|mosquée|mihrab|minbar|kufic|tasbih|prayer (?:beads|mat|rug|board)|mamluk|fatimid|abbasid|ayyubid)s?\b/i;
 
-/** "jewelry" or "scepter" when the record's own type or title names one, else undefined (jewellery first when both do). */
-export function indexKind(...texts: Array<string | null | undefined>): "jewelry" | "scepter" | undefined {
+/** "islamic", "jewelry" or "scepter" when the record's own type or title names one, else undefined (Islamic first, then jewellery, when several do). */
+export function indexKind(...texts: Array<string | null | undefined>): "jewelry" | "scepter" | "islamic" | undefined {
   const t = texts.filter(Boolean).join(" ");
+  if (ISLAMIC.test(t)) return "islamic";
   if (JEWELRY.test(t)) return "jewelry";
   if (SCEPTER.test(t)) return "scepter";
   return undefined;

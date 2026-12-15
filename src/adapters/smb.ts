@@ -262,7 +262,7 @@ export class SmbAdapter implements MuseumAdapter {
     const byId = new Map<string, { cls: ReturnType<typeof classifyRecord>; terms: Set<string>; egypt: boolean }>();
     const flat = new Set<string>();
     const sherds = new Set<string>();
-    const kinds = new Map<string, "jewelry" | "scepter">();
+    const kinds = new Map<string, "jewelry" | "scepter" | "islamic">();
     const clsOf = (row: SearchRow) => {
       const kind = indexKind(row.objekttyp, row.titel);
       if (kind) kinds.set(row.id, kind);

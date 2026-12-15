@@ -120,6 +120,15 @@ describe("index row kind (owner 2026-12-15: more jewellery and sceptres)", () =>
     expect(indexKind("sceptre", null)).toBe("scepter");
   });
 
+  it("names Islamic art by its type or title, ahead of jewellery (owner 2026-12-15)", () => {
+    expect(indexKind("Qur'an board", null)).toBe("islamic");
+    expect(indexKind("Manuscript", "Koran leaf")).toBe("islamic");
+    expect(indexKind("Mihrab", null)).toBe("islamic");
+    expect(indexKind("Lamp", "Mosque lamp, Mamluk")).toBe("islamic");
+    expect(indexKind("Bracelet", "Islamic bracelet")).toBe("islamic");
+    expect(indexKind("Mask", "Mask: Islamic Republic")).toBe("islamic");   // a word match, by design: the title says so
+  });
+
   it("leaves other objects alone: beads, amulets, seals, a bare ring, wood and clay", () => {
     expect(indexKind("amulette", "amulette oudjat")).toBeUndefined();
     expect(indexKind("Bead", "tubular bead")).toBeUndefined();
