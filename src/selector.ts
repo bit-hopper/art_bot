@@ -118,6 +118,7 @@ const DENIAL_KINDS: Array<[RegExp, string]> = [
   [/^manual override/, "manual-key"], [/^dated/, "date"], [/^modern material/, "modern-material"], [/^explicit/, "explicit"],
   [/^condition/, "condition-text"], [/^image looks/, "image-check"], [/^image not checked/, "image-check-error"], [/^photograph/, "photograph"], [/^(object type|record mentions)/, "sensitive"],
 ];
+export const denialKind = (detail: string | undefined) => DENIAL_KINDS.find(([re]) => re.test(detail ?? ""))?.[1] ?? "other";
 
 /**
  * One line of counts for a run's attempts, so how often a stale index row is picked and then refused (the Louvre index keeps rows
@@ -137,7 +138,7 @@ export function summariseAttempts(attempts: Attempt[]) {
     }
     if (a.outcome !== "denied") continue;
     const source = a.key.slice(0, a.key.indexOf(":"));
-    const kind = DENIAL_KINDS.find(([re]) => re.test(a.detail ?? ""))?.[1] ?? "other";
+    const kind = denialKind(a.detail);
     deniedBySource[source] = (deniedBySource[source] ?? 0) + 1;
     deniedByKind[kind] = (deniedByKind[kind] ?? 0) + 1;
   }

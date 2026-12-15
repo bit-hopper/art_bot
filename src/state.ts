@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { IndexRow } from "./types.js";
 
@@ -45,6 +45,58 @@ export class JsonCache<V> {
     writeFileSync(tmp, JSON.stringify(this.data));
     renameSync(tmp, this.file);
   }
+}
+
+export const rejectionsFile = () => path.join(stateDir(), "rejections.jsonl");
+
+/** One line of `rejections.jsonl`: an object the bot picked and then refused (denylist, date, explicit, image checks). */
+export interface RejectionRow {
+  key: string;
+  source: string;
+  objectClass?: string;
+  /** Short category (`explicit`, `photograph`, `image-check`, ...), the same ones the run summary counts. */
+  kind: string;
+  reason: string;
+  at: string;
+}
+
+/**
+ * Appends denied picks to `rejections.jsonl` on the state branch so what the bot refuses can be read later without the
+ * Actions logs. One row per key: a stale index row that is refused again on a later run is not written twice (the run
+ * logs still count every attempt). Returns the rows added.
+ */
+export function appendRejections(
+  attempts: Array<{ key: string; objectClass?: string; outcome: string; detail?: string }>,
+  kindOf: (detail: string) => string,
+  now = new Date(),
+  file = rejectionsFile(),
+): RejectionRow[] {
+  const seen = new Set<string>();
+  if (existsSync(file)) {
+    for (const l of readFileSync(file, "utf8").split("\n")) {
+      if (!l.trim()) continue;
+      try {
+        seen.add((JSON.parse(l) as RejectionRow).key);
+      } catch {
+        /* a damaged line only means that key may be written again */
+      }
+    }
+  }
+  const added: RejectionRow[] = [];
+  for (const a of attempts) {
+    if (a.outcome !== "denied" || seen.has(a.key)) continue;
+    seen.add(a.key);
+    const reason = a.detail ?? "";
+    added.push({
+      key: a.key, source: a.key.slice(0, a.key.indexOf(":")), ...(a.objectClass ? { objectClass: a.objectClass } : {}),
+      kind: kindOf(reason), reason, at: now.toISOString(),
+    });
+  }
+  if (added.length > 0) {
+    mkdirSync(path.dirname(file), { recursive: true });
+    appendFileSync(file, added.map((r) => JSON.stringify(r)).join("\n") + "\n");
+  }
+  return added;
 }
 
 export const louvreCacheFile = () => path.join(stateDir(), "index", "louvre.cache.json");

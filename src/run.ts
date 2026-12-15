@@ -14,9 +14,9 @@ import { claimRow, Ledger } from "./ledger.js";
 import { login, publish } from "./publishers/bluesky.js";
 import { fetchRecentPosts, reconcile } from "./reconcile.js";
 import { LIMITS, measure, renderPost } from "./render.js";
-import { selectArtwork, summariseAttempts } from "./selector.js";
+import { denialKind, selectArtwork, summariseAttempts } from "./selector.js";
 import { translateArtwork } from "./translate.js";
-import { ledgerFile, readIndex } from "./state.js";
+import { appendRejections, ledgerFile, readIndex } from "./state.js";
 import { pushState } from "./state-sync.js";
 import type { Artwork, IndexRow, MuseumAdapter } from "./types.js";
 
@@ -67,6 +67,8 @@ async function pickOne(): Promise<{ artwork: Artwork; image: PreparedImage } | n
   for (const t of sel.exhaustedTiers) log({ event: "TIER_EXHAUSTED", tier: t });
   for (const a of sel.attempts) log({ event: "attempt", ...a });
   log({ event: "selection-summary", ...summariseAttempts(sel.attempts) });
+  // Live runs keep a durable list of refused picks on the state branch (pushed with the next claim or the final state push).
+  if (!dryRun) log({ event: "rejections-recorded", added: appendRejections(sel.attempts, denialKind).length });
   if (!sel.ok) {
     log({ event: sel.reason, candidates: rows.length });
     return null;
