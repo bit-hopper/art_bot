@@ -26,6 +26,12 @@ export interface TasteConfig {
   /** Owner 2026-12-15: rows whose `kind` (set at index time from the type or title) is jewelry or scepter are drawn this many times as often. */
   kind_boost?: Partial<Record<"jewelry" | "scepter" | "islamic" | "relief", number>>;
   /** Owner 2026-12-15: more Saharan and Maghreb metalwork (Tuareg, Amazigh, Moroccan, Algerian...). A row of that region or culture whose medium names a metal is drawn `factor` times as often, on top of `heritage_boost` and `material`. */
+  /**
+   * Owner 2026-12-15: Egyptian pieces worked in ivory, gold, silver, garnet, lapis or inlay (the Met's ivory whip handle in the shape of a horse and ivory
+   * gazelle) are wanted. A row of the Egyptian region whose medium names one of `terms` is drawn `boost` times as often, and after the fetch such a
+   * piece is kept always, unless its title or type names one of `thinned_terms` (shabtis, amulets, scarabs, beads, seals, fragments...).
+   */
+  precious_egypt?: { boost: number; terms: string[]; thinned_terms: string[] };
   /** Owner 2026-12-15: more refined jewellery. A row of kind `jewelry` whose medium names a precious material is drawn `factor` times as often, on top of `kind_boost` and `material`. */
   precious_jewelry_boost?: { factor: number; terms: string[] };
   sahara_metal_boost?: { factor: number; cultures: string[]; medium_terms: string[] };

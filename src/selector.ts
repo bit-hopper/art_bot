@@ -25,6 +25,8 @@ export function rowWeight(row: IndexRow, recent6: LedgerRow[], sourceWeights: Re
   else if (taste?.islamic_boost && (row.kind === "islamic" || taste.islamic_boost.regions.includes(row.regionGroup) || (row.culture && hasWholeWord(row.culture, taste.islamic_boost.terms)))) w *= taste.islamic_boost.factor;
   if (row.kind && taste?.kind_boost?.[row.kind]) w *= taste.kind_boost[row.kind]!;
   if (row.named && taste?.named_boost) w *= taste.named_boost;
+  const pe = taste?.precious_egypt;
+  if (pe && row.regionGroup === "egypt" && row.medium && hasWholeWord(row.medium, pe.terms)) w *= pe.boost;
   const pj = taste?.precious_jewelry_boost;
   if (pj && row.kind === "jewelry" && row.medium && hasWholeWord(row.medium, pj.terms)) w *= pj.factor;
   const sm = taste?.sahara_metal_boost;
@@ -42,8 +44,14 @@ export function keepProbability(a: Artwork, taste?: TasteConfig): number {
   const base = baseKeepProbability(a, taste);
   const nk = taste?.new_kingdom;
   // Owner 2026-11-22: New Kingdom Egypt is favoured, so a dated Egyptian record from another period is kept less often.
-  if (nk && a.regionGroup === "egypt" && a.objectClass !== "mask" && !isHeritage(a, taste) && !isJewelry(a) && hasDateInfo(a) && !isNewKingdom(a, nk.terms)) return base * nk.other_accept;
+  if (nk && a.regionGroup === "egypt" && a.objectClass !== "mask" && !isHeritage(a, taste) && !isJewelry(a) && !isPreciousEgypt(a, taste) && hasDateInfo(a) && !isNewKingdom(a, nk.terms)) return base * nk.other_accept;
   return base;
+}
+
+/** An Egyptian piece whose medium names a precious material and whose type is not a trinket kind: spared the period thinning too. */
+function isPreciousEgypt(a: Artwork, taste?: TasteConfig): boolean {
+  const pe = taste?.precious_egypt;
+  return !!pe && a.regionGroup === "egypt" && !!a.medium && hasWholeWord(a.medium, pe.terms) && !matchesTerms([a.title, a.objectType].filter(Boolean).join(" \n "), [...pe.thinned_terms, ...(taste?.low_interest?.terms ?? [])]);
 }
 
 /** Jewellery by the record's own type or title (a pin, pendant, earring, necklace, headband...); the same reading as the index row's `kind`. */
@@ -68,6 +76,9 @@ function baseKeepProbability(a: Artwork, taste?: TasteConfig): number {
   // Featured cultures (Edo/Benin, the same terms as the pick boost) are never down-weighted: the Met's "Fragment of a leopard head" stays.
   if (taste?.culture_boost && a.culture && matchesTerms(a.culture, taste.culture_boost.terms)) return 1;
   if (li?.egypt_osiris && a.regionGroup === "egypt" && matchesTerms(text, li.egypt_osiris.terms)) return li.egypt_osiris.accept;
+  // Owner 2026-12-15: an Egyptian piece in ivory, gold, garnet or inlay (a horse whip handle, a gazelle "figurine") is not a shabti-like trinket.
+  const pe = taste?.precious_egypt;
+  if (pe && a.regionGroup === "egypt" && a.medium && hasWholeWord(a.medium, pe.terms) && !matchesTerms(text, [...pe.thinned_terms, ...(li?.terms ?? [])])) return 1;
   if (li?.egypt_strict && a.regionGroup === "egypt" && matchesTerms(text, li.egypt_strict.terms)) return li.egypt_strict.accept;
   if (li && (matchesTerms(text, li.terms) || (a.regionGroup === "egypt" && matchesTerms(text, li.egypt_terms)))) return li.accept;
   // Owner 2026-12-15: small refined jewellery is wanted (gold earrings, pendants, hairpins); only amulets, beads and fragments are not, and

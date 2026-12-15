@@ -406,6 +406,30 @@ describe("taste (owner 2026-11-05: whole, refined objects over small Egyptian pi
     expect(keepProbability(e("Jar", "Late Period"), taste)).toBe(0.3);   // other objects of another period: still 3 in 5 times 1 in 2
   });
 
+  it("keeps Egyptian pieces in ivory, gold or inlay (the Met's whip handle and gazelle), but not their trinket kinds (owner 2026-12-15)", () => {
+    const e = (title: string, objectType: string, medium: string, dateDisplay = "ca. 1386–1347 BCE") => art(row(1, "met", "other", "egypt"), { title, objectType, medium, dateDisplay });
+    expect(keepProbability(e("Whip Handle in the Shape of a Horse", "Whip handle, horse", "Ivory, garnet, paint"), taste)).toBe(1);   // met:544853
+    expect(keepProbability(e("Gazelle", "Figurine, Gazelle", "Ivory (elephant), wood, blue-pigment inlay"), taste)).toBe(1);   // met:544068
+    expect(keepProbability(e("Gazelle", "Figurine, Gazelle", "Ivory (elephant), wood, blue-pigment inlay", "Late Period"), taste)).toBe(1);   // not thinned for its period either
+    expect(keepProbability(e("Gazelle", "Figurine, Gazelle", "Faience"), taste)).toBe(0.1);   // a common material: the figurine rule stands
+    expect(keepProbability(e("Shabti of Seti I", "Shabti", "Gold"), taste)).toBe(0.1);
+    expect(keepProbability(e("Amulet of the goddess Isis", "Amulet", "Gold"), taste)).toBe(0.25);
+    expect(keepProbability(e("Fragment of an ivory inlay", "Inlay", "Ivory"), taste)).toBe(0.25);
+    expect(keepProbability(e("Seal impression", "Sealing", "Silver"), taste)).toBe(0.25);
+  });
+
+  it("draws Egyptian rows in ivory, gold, garnet or inlay 3 times as often, and only Egyptian ones (owner 2026-12-15)", () => {
+    const t = profile.taste!;
+    const off = { ...t, precious_egypt: undefined };
+    expect(t.precious_egypt!.boost).toBe(3);
+    const eg = { ...row(1, "met", "other", "egypt"), medium: "Ivory, garnet, paint" };
+    expect(rowWeight(eg, [], {}, t)).toBe(rowWeight(eg, [], {}, off) * 3);
+    const wood = { ...eg, medium: "Wood, paint" };
+    expect(rowWeight(wood, [], {}, t)).toBe(rowWeight(wood, [], {}, off));
+    const other = { ...eg, regionGroup: "sub-saharan" as const };
+    expect(rowWeight(other, [], {}, t)).toBe(rowWeight(other, [], {}, off));
+  });
+
   it("draws jewellery with gold or another precious material twice as often again, and only jewellery (owner 2026-12-15)", () => {
     const t = profile.taste!;
     const off = { ...t, precious_jewelry_boost: undefined };
