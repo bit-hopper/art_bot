@@ -125,7 +125,9 @@ describe("selector pieces", () => {
     expect(other("egypt", "Late period (egyptian)")).toBe(plain);                          // pharaonic Egypt is not
     expect(other("north-africa", "Morocco, Fes")).toBe(plain * f);                       // heritage wins, no stacking
     expect(other("sub-saharan", "Yoruba")).toBe(plain);
-    for (const c of ["Swahili", "Zanzibar", "Mauritania", "Somalia, Mogadishu", "Somali"]) expect(other("sub-saharan", c)).toBe(plain * ib.factor);
+    for (const c of ["Mauritania", "Somalia, Mogadishu", "Somali"]) expect(other("sub-saharan", c)).toBe(plain * ib.factor);
+    for (const c of ["Swahili", "Tanzania, Zanzibar", "Kenya, Mombasa", "Lamu", "Comoros", "Comorian", "Mozambique, Makonde peoples", "Zimbabwe or Mozambique, Shona-style maker"]) expect(other("sub-saharan", c)).toBe(plain * f);   // owner 2026-12-15: the Swahili Coast
+    expect(other("sub-saharan", "Kenya, Masaai style")).toBe(plain);
     const kind = (region: "sub-saharan" | "unspecified-africa", culture: string | null) => rowWeight({ ...row(4, "met", "sculpture", region, culture), kind: "islamic" }, [], {}, t);
     expect(kind("sub-saharan", null)).toBe(plain * ib.factor);              // a Qur'an board with no culture on the record
     expect(kind("unspecified-africa", null)).toBe(plain * ib.factor);
