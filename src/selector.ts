@@ -122,7 +122,7 @@ export function weightedPick<T>(items: T[], weight: (t: T) => number, rng: () =>
 
 const DENIAL_KINDS: Array<[RegExp, string]> = [
   [/^manual override/, "manual-key"], [/^dated/, "date"], [/^modern material/, "modern-material"], [/^explicit/, "explicit"],
-  [/^condition/, "condition-text"], [/^image looks/, "image-check"], [/^image not checked/, "image-check-error"], [/^photograph/, "photograph"], [/^(object type|record mentions)/, "sensitive"],
+  [/^condition/, "condition-text"], [/^image looks/, "image-check"], [/^image is (blank|a placeholder)/, "placeholder-image"], [/^image not checked/, "image-check-error"], [/^photograph/, "photograph"], [/^(object type|record mentions)/, "sensitive"],
 ];
 export const denialKind = (detail: string | undefined) => DENIAL_KINDS.find(([re]) => re.test(detail ?? ""))?.[1] ?? "other";
 

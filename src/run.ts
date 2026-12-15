@@ -8,6 +8,7 @@ import { loadDenylist, loadProfile, loadSourceWeights } from "./config.js";
 import { denyReason, sensitiveLabel } from "./denylist.js";
 import { conditionReason, metalCheckApplies, metalCorrosionReason, uncannyReason } from "./condition.js";
 import { isPhotograph, photographPeopleReason } from "./people.js";
+import { placeholderReason } from "./placeholder.js";
 import { HttpClient } from "./http.js";
 import { downloadImage, prepareImage, type PreparedImage } from "./image.js";
 import { claimRow, Ledger } from "./ledger.js";
@@ -57,7 +58,8 @@ async function pickOne(): Promise<{ artwork: Artwork; image: PreparedImage } | n
     fetch: (r) => adapters.get(r.source)!.fetchArtwork(r.sourceObjectId),
     deny: (a) => denyReason(a, deny),
     prepare: async (a) => prepareImage(await downloadImage(a.imageUrl!, images)),
-    checkImage: async (a, img) => (isPhotograph(a, deny) ? await photographPeopleReason(img) : null) ?? (await conditionReason(img, deny.condition_image_threshold, undefined, {
+    // The pixel check for a blank or stand-in picture goes first: it needs no model and applies to every source.
+    checkImage: async (a, img) => (await placeholderReason(img, { onError: (e) => log({ event: "placeholder-check-failed", key: a.key, error: String(e instanceof Error ? e.message : e) }) })) ?? (isPhotograph(a, deny) ? await photographPeopleReason(img) : null) ?? (await conditionReason(img, deny.condition_image_threshold, undefined, {
       failClosed: (deny.condition_fail_closed_sources ?? []).includes(a.source),
       onError: (e) => log({ event: "condition-check-failed", key: a.key, error: String(e instanceof Error ? e.message : e) }),
     })) ?? (metalCheckApplies(a, deny)
