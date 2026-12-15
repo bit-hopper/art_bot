@@ -142,6 +142,16 @@ describe("selector pieces", () => {
     expect(rowWeight(row(2, "mia", "sculpture", "sub-saharan", "Baule peoples"), [], {}, t)).toBe(rowWeight(row(3, "mia", "sculpture", "sub-saharan", "Yoruba"), [], {}, t) * t.heritage_boost!.factor);
   });
 
+  it("draws a named New Kingdom row 5 times as often (owner 2026-12-15)", () => {
+    const t = profile.taste!;
+    const plain = row(1, "louvre", "sculpture", "egypt", null);
+    expect(t.named_boost).toBe(5);
+    expect(rowWeight({ ...plain, named: true }, [], {}, t)).toBe(rowWeight(plain, [], {}, t) * 5);
+    expect(rowWeight({ ...plain, named: true }, [], {}, undefined)).toBe(rowWeight(plain, [], {}, undefined));   // no taste, no boost
+    const jewel = { ...plain, kind: "jewelry" as const };
+    expect(rowWeight({ ...jewel, named: true }, [], {}, t)).toBe(rowWeight(jewel, [], {}, t) * 5);   // stacks with the kind boost
+  });
+
   it("draws a heritage-boost row far more often, and a Benin row at its own factor (owner 2026-11-29)", () => {
     const t = profile.taste!;
     const plain = row(1, "met", "sculpture", "sub-saharan", "Yoruba");

@@ -1,4 +1,4 @@
-import { matchesTerms } from "./classify.js";
+import { hasWholeWord, matchesTerms } from "./classify.js";
 import type { FilterProfile, TasteConfig } from "./config.js";
 import type { Ledger, LedgerRow } from "./ledger.js";
 import { hasDateInfo, isNewKingdom } from "./period.js";
@@ -23,20 +23,13 @@ export function rowWeight(row: IndexRow, recent6: LedgerRow[], sourceWeights: Re
   if (taste?.heritage_boost && row.culture && hasWholeWord(row.culture, taste.heritage_boost.terms)) w *= taste.heritage_boost.factor;
   else if (taste?.islamic_boost && (row.kind === "islamic" || taste.islamic_boost.regions.includes(row.regionGroup) || (row.culture && hasWholeWord(row.culture, taste.islamic_boost.terms)))) w *= taste.islamic_boost.factor;
   if (row.kind && taste?.kind_boost?.[row.kind]) w *= taste.kind_boost[row.kind]!;
+  if (row.named && taste?.named_boost) w *= taste.named_boost;
   const m = taste?.material;
   if (m && row.medium) {
     if (hasWholeWord(row.medium, m.boost_terms)) w *= m.boost;
     else if (row.objectClass === "other" && hasWholeWord(row.medium, m.organic_terms)) w *= m.organic;
   }
   return w;
-}
-
-const WORD = /[^\p{L}\p{N}_]+/u;
-
-/** Whole-word match (plural folded), so "statue" is a statue and "statuette" is not. */
-function hasWholeWord(text: string, words: string[]): boolean {
-  const toks = text.toLowerCase().split(WORD).filter(Boolean).flatMap((t) => [t, t.replace(/(es|s|n)$/, "")]);
-  return words.some((w) => toks.includes(w.toLowerCase()));
 }
 
 /** Chance (0 to 1) that a fetched record is kept at all; below 1 it is re-picked. The taste ladder (owner 2026-11-05). */

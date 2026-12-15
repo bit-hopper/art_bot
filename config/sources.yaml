@@ -142,6 +142,72 @@ sources:
     # (11 of 1,563, 2026-10-10); the probes still index any African-made object they land on. Set true to crawl them.
     crawl_origin_stretches: false
     exclude_terms: [fragment]      # owner 2026-10-08: no fragments (checked on every denomination, not only the title)
+    # Owner 2026-12-15: "a lot of the awe-lacking ugly artifacts are from the Louvre". The Egyptian Antiquities department keeps only New
+    # Kingdom pieces (Dynasties 18 to 20, about 1539 to 1069 BCE by the Louvre's own dates; every dated span must lie inside from..to, so an
+    # undated piece or a wide "Nouvel Empire ; Troisième Période intermédiaire" is out) that are none of the kinds below. Every record the classifier
+    # files as pottery is out as well. Whole words in the title or any denomination, plural folded, French and English. The origin-rule
+    # departments (Islamic, Greek and Roman...) are not touched. Tightening this needs a MEDIUM_VERSION bump (cached rows are re-checked); loosening it needs a CACHE_VERSION bump (refused ids stay refused until then).
+    new_kingdom_only:
+      from: -1580
+      to: -1040
+      excluded_terms:
+        - lampe             # lamps, vases, jars, cups, bowls, dishes, flasks: "vessels"
+        - lamp
+        - vase
+        - jarre
+        - jar
+        - pot
+        - bol
+        - bowl
+        - coupe
+        - coupelle
+        - cup
+        - gobelet
+        - tasse
+        - plat
+        - assiette
+        - dish
+        - plate
+        - bouteille
+        - bottle
+        - flacon
+        - flask
+        - cruche
+        - jug
+        - aiguière
+        - ewer
+        - amphore
+        - amphora
+        - aryballe
+        - urne
+        - urn
+        - stèle             # every stela (the round-topped ones were already refused in denylist.yaml)
+        - stele
+        - stela
+        - stelae
+        - amulette          # amulets and scarabs
+        - amulet
+        - scarabée
+        - scarab
+        - oudjat
+        - statuette         # statuettes, figurines and shabtis ("statue" stays: royal and private statues are wanted)
+        - figurine
+        - shabti
+        - ushabti
+        - oushebti
+        - ouchebti
+        - chaouabti
+        - serviteur
+        - monnaie           # money
+        - coin
+        - jeton
+        - ostracon          # small remains
+        - ostraca
+        - bouchon
+        - empreinte
+        - tesson
+        - sherd
+        - cône
   nmafa:
     enabled: true                  # audit passed 2026-10-09 (111 rows read, see spec 0)
     kind: api

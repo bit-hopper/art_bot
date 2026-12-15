@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
-import { LouvreAdapter, normaliseLouvreRecord, pickImage, splitCopyright, type LouvreCacheEntry, type LouvreIdsEntry, type LouvreSourceConfig } from "../src/adapters/louvre.js";
+import { CACHE_VERSION, LouvreAdapter, louvreNamed, normaliseLouvreRecord, pickImage, splitCopyright, type LouvreCacheEntry, type LouvreIdsEntry, type LouvreSourceConfig } from "../src/adapters/louvre.js";
 import { loadDenylist, loadProfile, loadSourceConfig } from "../src/config.js";
 import { denyReason } from "../src/denylist.js";
 import { HttpClient } from "../src/http.js";
@@ -19,7 +19,8 @@ const cfg = loadSourceConfig<LouvreSourceConfig>("louvre");
 const denyWithoutNoAwe = { ...loadDenylist(), low_awe_title_terms: [] as string[] };
 class TestAdapter extends LouvreAdapter {
   constructor(c: LouvreSourceConfig, p: typeof profile, h: HttpClient, o: ConstructorParameters<typeof LouvreAdapter>[3] = {}) {
-    super(c, p, h, { deny: denyWithoutNoAwe, ...o });
+    // The fixtures are mostly not New Kingdom, so these tests run without that rule too; it is tested in "Louvre New Kingdom rule" below.
+    super({ ...c, new_kingdom_only: undefined }, p, h, { deny: denyWithoutNoAwe, ...o });
   }
 }
 
@@ -219,5 +220,113 @@ describe("Louvre index build", () => {
     const { http } = fake(route);
     const a = await new TestAdapter(cfg, profile, http).fetchArtwork("cl010026595");
     expect(a.key).toBe("louvre:cl010026595");
+  });
+});
+
+describe("Louvre New Kingdom rule (owner 2026-12-15)", () => {
+  const rule = cfg.new_kingdom_only!;
+  const nkSpan = [{ startYear: -1388, endYear: -1349, text: "Amenhotep III" }];
+  // The kohl tube fixture is a postable Egyptian object; each case changes its title and date.
+  const rec = (title: string, dateCreated: unknown = nkSpan, extra: object = {}) =>
+    ({ ...json("kohl-tube.json"), title, denominationTitle: [{ type: "Dénomination", value: title }], dateCreated, ...extra });
+  const status = (r: object) => normaliseLouvreRecord(r as never, profile, cfg.exclude_terms, cfg.egypt_collections, rule).rightsStatus;
+
+  it("is configured", () => {
+    expect(rule.from).toBe(-1580);
+    expect(rule.to).toBe(-1040);
+    expect(rule.excluded_terms.length).toBeGreaterThan(20);
+  });
+
+  it("keeps a dated New Kingdom piece of an allowed kind", () => {
+    expect(status(rec("statue de Sénousret"))).toBe("attributed");
+    expect(status(rec("étui à kohol quintuple"))).toBe("attributed");
+    expect(status(rec("herminette ; simulacre", [{ startYear: -1479, endYear: -1458, text: "Hatchepsout" }]))).toBe("attributed");
+    expect(status(rec("collier", [{ startYear: -1539, endYear: -1069, text: "Nouvel Empire" }]))).toBe("attributed");
+  });
+
+  it("refuses everything that is not wholly New Kingdom: other periods, wide spans, undated", () => {
+    expect(status(rec("statue", [{ startYear: -664, endYear: -332, text: "Basse Époque" }]))).toBe("blocked");
+    expect(status(rec("statue", [{ startYear: -1680, endYear: -1069, text: "Nouvel Empire ; Deuxième Période intermédiaire" }]))).toBe("blocked");
+    expect(status(rec("statue", [{ startYear: -1295, endYear: -1069, text: "ramesside" }, { startYear: -1069, endYear: -945, text: "Troisième Période intermédiaire" }]))).toBe("blocked");
+    expect(status(rec("statue", []))).toBe("blocked");
+    expect(status(rec("statue", ""))).toBe("blocked");
+  });
+
+  it("falls back to the period wording when the record has no years", () => {
+    expect(status(rec("statue", [], { displayDateCreated: "Date de création/fabrication : époque ramesside" }))).toBe("attributed");
+    expect(status(rec("statue", [], { displayDateCreated: "Date de création/fabrication : XVIIIe dynastie" }))).toBe("attributed");
+    expect(status(rec("statue", [], { displayDateCreated: "Date de création/fabrication : XXVIe dynastie" }))).toBe("blocked");
+    expect(status(rec("statue", [], { displayDateCreated: "Date de création/fabrication : époque indéterminée" }))).toBe("blocked");
+  });
+
+  it.each([
+    "lampe", "vase canope", "jarre à provisions", "coupe à libation", "bol", "gobelet", "plat", "aryballe ; vase plastique", "flacon à parfum",
+    "stèle", "stèle cintrée ; stèle à trois registres", "stèle-fausse-porte", "amulette", "scarabée", "amulette oudjat", "statuette de Ptah", "figurine",
+    "serviteur funéraire", "oushebti", "chaouabti", "monnaie", "ostracon", "empreinte de sceau", "cône funéraire", "bouchon de vase",
+  ])("refuses the New Kingdom kind %s", (title) => {
+    expect(status(rec(title))).toBe("blocked");
+  });
+
+  it("leaves wanted kinds alone, including words that merely contain an excluded one", () => {
+    for (const t of ["statue de Thoutmosis III", "tête de statue royale", "buste", "cercueil", "relief", "sphinx", "masque funéraire", "sceptre", "bague", "collier de perles", "pendentif", "poignard", "couteau", "miroir", "cuiller", "appui-tête", "symbole de vie", "écritoire"]) {
+      expect(status(rec(t)), t).toBe("attributed");
+    }
+  });
+
+  it("refuses any vessel the classifier files as pottery, even when the title names none of the excluded words", () => {
+    const r = rec("céramique peinte");
+    expect(normaliseLouvreRecord(r as never, profile).objectClass).toBe("pottery");
+    expect(status(r)).toBe("blocked");
+  });
+
+  it("only touches the Egyptian department", () => {
+    const islamic = rec("lampe", [{ startYear: 1250, endYear: 1350, text: "XIVe siècle" }], { collection: "Département des Arts de l'Islam", placeOfCreation: "Egypte" });
+    expect(status(islamic)).toBe("attributed");
+  });
+
+  it("without the rule nothing changes (existing callers)", () => {
+    expect(normaliseLouvreRecord(rec("stèle", []) as never, profile, cfg.exclude_terms).rightsStatus).toBe("attributed");
+  });
+
+  it("louvreNamed: a record bearing a name, from namesAndTitles or onomastics", () => {
+    expect(louvreNamed(json("shabti.json"))).toBe(true);
+    expect(louvreNamed(json("kohl-tube.json"))).toBe(false);
+    expect(louvreNamed({ ...json("kohl-tube.json"), namesAndTitles: "  " })).toBe(false);
+    expect(louvreNamed({ ...json("kohl-tube.json"), onomastics: "Amenhotep" })).toBe(true);
+  });
+
+  describe("index build", () => {
+    const sitemapXml = sitemap("cl010000001", "cl010000002", "cl010000003", "cl010000004");
+    const records: Record<string, object> = {
+      cl010000001: rec("statue de Sénebtifi", nkSpan, { arkId: "cl010000001", namesAndTitles: "Sénebtifi (chancelier)" }),   // named, New Kingdom: kept with `named`
+      cl010000002: rec("buste", nkSpan, { arkId: "cl010000002" }),                                                             // New Kingdom, unnamed: kept, no `named`
+      cl010000003: rec("stèle", nkSpan, { arkId: "cl010000003", namesAndTitles: "Piiay" }),                                     // a stela: out
+      cl010000004: rec("statue", [{ startYear: -664, endYear: -332, text: "Basse Époque" }], { arkId: "cl010000004", namesAndTitles: "Padiamon" }),   // wrong period: out
+    };
+    const route = (u: string): string | Response =>
+      u.endsWith("/sitemap.xml") ? `<sitemapindex><sitemap><loc>https://collections.louvre.fr/media/sitemap/sitemap0.xml</loc></sitemap></sitemapindex>`
+        : u.endsWith("sitemap0.xml") ? sitemapXml
+        : records[u.split("/").pop()!.replace(".json", "")] ? JSON.stringify(records[u.split("/").pop()!.replace(".json", "")]) : new Response("{}", { status: 404 });
+
+    it("keeps named and unnamed New Kingdom pieces, flags the named ones, drops the rest", async () => {
+      const rows = await collect(new LouvreAdapter(cfg, profile, fake(route).http, { deny: denyWithoutNoAwe }).buildIndex());
+      expect(rows.map((r) => r.key)).toEqual(["louvre:cl010000001", "louvre:cl010000002"]);
+      expect(rows[0]!.named).toBe(true);
+      expect("named" in rows[1]!).toBe(false);
+    });
+
+    it("re-fetches a row cached before this rule (older MEDIUM_VERSION), which drops the ones the rule refuses", async () => {
+      const cache = new JsonCache<LouvreCacheEntry>(null);
+      const old: IndexRow = { key: "louvre:cl010000003", source: "louvre", sourceObjectId: "cl010000003", objectClass: "sculpture", regionGroup: "egypt", culture: null, score: 90 };
+      // Fresh in every respect (today, current CACHE_VERSION) but its row version
+      cache.set("cl010000003", { day: Math.floor(Date.now() / 86_400_000), v: CACHE_VERSION, mv: 2, row: old });
+      const rows = await collect(new LouvreAdapter(cfg, profile, fake(route).http, { cache, deny: denyWithoutNoAwe }).buildIndex());
+      expect(rows.map((r) => r.key)).not.toContain("louvre:cl010000003");
+    });
+
+    it("refuses a stale row's record at pick time (fetchArtwork)", async () => {
+      const a = await new LouvreAdapter(cfg, profile, fake(route).http, { deny: denyWithoutNoAwe }).fetchArtwork("cl010000003");
+      expect(a.rightsStatus).toBe("blocked");
+    });
   });
 });

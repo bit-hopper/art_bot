@@ -25,6 +25,8 @@ export interface TasteConfig {
   class_boost?: Partial<Record<ObjectClass, number>>;
   /** Owner 2026-12-15: rows whose `kind` (set at index time from the type or title) is jewelry or scepter are drawn this many times as often. */
   kind_boost?: Partial<Record<"jewelry" | "scepter" | "islamic", number>>;
+  /** Owner 2026-12-15: a New Kingdom piece that bears a name (whose it was) is drawn this many times as often. Read from the index row's `named`, so rows carry it only after the next index build. */
+  named_boost?: number;
   /** Rows whose culture names one of these (Edo, Benin) are drawn `factor` times as often. */
   culture_boost?: { terms: string[]; factor: number };
   /**

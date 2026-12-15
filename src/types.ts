@@ -65,6 +65,8 @@ export interface IndexRow {
   medium?: string;
   /** "jewelry", "scepter" or "islamic" when the record's type or title says so (owner 2026-12-15: draw more of them); absent otherwise. See `indexKind`. */
   kind?: "jewelry" | "scepter" | "islamic";
+  /** Set when the object bears a name (the Louvre's `namesAndTitles`: the person it was made for or dedicated by). Only on New Kingdom rows today; see `TasteConfig.named_boost`. */
+  named?: true;
   /** class weight x quality factor (spec 4.2). */
   score: number;
 }

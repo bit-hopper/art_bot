@@ -15,6 +15,7 @@ profiles:
         factor: 10
         regions: [north-africa]   # about 640 index rows; most are class `other`, so the 0.5 class boost and the post-fetch material rules still apply
         terms: [islamic, islamique, islamisch, muslim, mamluk, mameluk, mamluke, fatimid, fatimide, abbasid, ayyubid, tulunid, ikhshidid, umayyad, ottoman, caliphate, sultanate, zanzibar, swahili, somali, somalia, mauritania, mauritanian, moorish, harari, omani, lamu]   # AIC's "Islamic (culture or style)", Cleveland's "Egypt, Mamluk sultanate" and "Fatimid period" rows; the dynasties name Egyptian pieces (an Egyptian row with no culture, SMB's mostly, is not caught)
+      named_boost: 5            # owner 2026-12-15: a New Kingdom piece that bears a name (the Louvre's namesAndTitles: whose it was, who dedicated it) is drawn 5 times as often; rows carry it after the next Louvre index build
       kind_boost: { jewelry: 3, scepter: 3 }   # owner 2026-12-15: more jewellery from any culture, and more sceptres; read from each index row's `kind` (type or title), so rows indexed before it carry none until the next build
       culture_boost: { terms: [edo, ẹdo, benin, ife], factor: 12 }   # 776 tagged rows (SMB's Benin works included): about 14% of draws at 8, about 19% at 12
       heritage_boost:           # owner 2026-11-29: the wider Africana record. Matched on the index row's culture (whole words only: "Somali" is not "Mali"); also spares these records the Egypt-only period and subject rules

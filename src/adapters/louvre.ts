@@ -1,9 +1,10 @@
-import { classWeight, matchesTerms } from "../classify.js";
+import { classWeight, hasWholeWord, matchesTerms } from "../classify.js";
 import { loadDenylist, loadProfile, loadSourceConfig, type Denylist, type FilterProfile, type SourceConfig } from "../config.js";
 import { denyReason } from "../denylist.js";
 import { HttpClient, HttpError, StopCrawlError } from "../http.js";
 import type { JsonCache } from "../state.js";
-import type { Artwork, IndexRow, MuseumAdapter, RegionGroup } from "../types.js";
+import { isNewKingdom } from "../period.js";
+import type { Artwork, IndexRow, MuseumAdapter, ObjectClass, RegionGroup } from "../types.js";
 import { classifyRecord, indexMedium, isFlatFragment, mapLimit, nonEmpty, regionGroupFromPlace, scoreFor, indexKind } from "./common.js";
 
 const SITE = "https://collections.louvre.fr";
@@ -12,6 +13,19 @@ const SITEMAP_INDEX = `${SITE}/sitemap.xml`;
 const NO_IMAGE_RECHECK_DAYS = 30;
 const IDS_MAX_AGE_DAYS = 7;
 const CHUNK = 200;
+
+/**
+ * Owner 2026-12-15: the Egyptian Antiquities department is full of pieces with no awe (broken lamps, vases, cups, bowls, stelae, corroded
+ * amulets, statuettes, coins...). Only New Kingdom pieces outside the excluded kinds are kept; everything else in that department is
+ * refused, at index time and again at pick time. The origin-rule departments (Islamic, Greek and Roman...) are not touched.
+ */
+export interface LouvreNewKingdomRule {
+  /** First and last year of the New Kingdom, negative for BCE, with slack for rounding (-1580 to -1040). A record counts when every dated span lies wholly inside. */
+  from: number;
+  to: number;
+  /** Whole words (plural folded) in the title or any denomination: a record naming one is refused. Every record the classifier files as pottery is refused too. */
+  excluded_terms: string[];
+}
 
 export interface LouvreSourceConfig extends SourceConfig {
   /** The Egyptian Antiquities department's `collection` value. */
@@ -26,6 +40,8 @@ export interface LouvreSourceConfig extends SourceConfig {
   /** A denomination containing one of these is a broken piece and is not posted (owner, 2026-10-08). */
   exclude_terms: string[];
   max_new_per_run: number;
+  /** Owner 2026-12-15: Egyptian Antiquities only keeps New Kingdom pieces outside the excluded kinds. Unset turns the rule off. */
+  new_kingdom_only?: LouvreNewKingdomRule;
   /**
    * The ids carry no department, but a department holds long runs of consecutive ids. Every Nth id is fetched first (a
    * probe); then only the stretches between probes that touch a wanted department are crawled, Egyptian ones before the
@@ -42,7 +58,7 @@ export interface LouvreSourceConfig extends SourceConfig {
 /** Bumped when the selection rule changes, so ids rejected under an older rule are fetched again. */
 export const CACHE_VERSION = 2;
 /** Rows indexed before index rows carried `medium` are re-fetched (rows only, not the whole crawl) until they carry it. */
-const MEDIUM_VERSION = 2;   // 2: index rows carry `kind` (jewelry, scepter), owner 2026-12-15; cached rows are re-fetched a run at a time
+const MEDIUM_VERSION = 3;   // 2: index rows carry `kind` (jewelry, scepter), owner 2026-12-15; 3: the New Kingdom rule and `named`, the same day. Cached rows are re-fetched a run at a time (the rule drops the ones it refuses)
 
 export interface LouvreCacheEntry {
   day: number;
@@ -75,13 +91,16 @@ export interface LouvreRecord {
   title?: string;
   denominationTitle?: Array<{ type?: string; value?: string }>;
   displayDateCreated?: string;
-  dateCreated?: Array<{ text?: string }>;
+  dateCreated?: Array<{ text?: string; startYear?: number; endYear?: number }>;
   currentLocation?: string;
   room?: string;
   isMuseesNationauxRecuperation?: boolean;
   objectNumber?: Array<{ value?: string; type?: string }>;
   collection?: string;
   description?: string;
+  /** Names borne by the object, with their titles: "Imenemipet (scribe royal) ; Piiay (père)". */
+  namesAndTitles?: string;
+  onomastics?: string;
   dimension?: Array<{ type?: string; displayDimension?: string }>;
   materialsAndTechniques?: string;
   placeOfCreation?: string;
@@ -137,6 +156,31 @@ export function isExcludedPiece(r: LouvreRecord, terms: string[]): boolean {
   return matchesTerms(text, terms);
 }
 
+/**
+ * True when the record's dated spans all lie within the New Kingdom. The Louvre gives a ruler or a period as text and the years as
+ * numbers ("Amenhotep III", -1388 to -1349), so the years decide; a record with no years falls back to the period wording ("époque
+ * ramesside", "XIXe dynastie"). Undated or wider ("Nouvel Empire ; Troisième Période intermédiaire") is not New Kingdom.
+ */
+export function louvreIsNewKingdom(r: LouvreRecord, rule: Pick<LouvreNewKingdomRule, "from" | "to">, periodTerms: string[]): boolean {
+  const spans = arr(r.dateCreated).filter((d) => typeof d.startYear === "number" && typeof d.endYear === "number");
+  if (spans.length > 0) return spans.every((d) => d.startYear! >= rule.from && d.endYear! <= rule.to);
+  return isNewKingdom({ dateDisplay: dateOf(r), culture: null }, periodTerms);
+}
+
+/** Why the Egyptian Antiquities record is refused under the New Kingdom rule, or null when it may be posted. */
+export function louvreNewKingdomRefusal(r: LouvreRecord, objectClass: ObjectClass, rule: LouvreNewKingdomRule, periodTerms: string[]): string | null {
+  if (!louvreIsNewKingdom(r, rule, periodTerms)) return "not New Kingdom";
+  if (objectClass === "pottery") return "vessel";
+  const text = [...denominations(r), r.title ?? ""].join(" ; ");
+  const term = rule.excluded_terms.find((t) => hasWholeWord(text, [t]));
+  return term ? `excluded kind "${term}"` : null;
+}
+
+/** The object bears a name (owner 2026-12-15: favoured, as it says whose it was). */
+export function louvreNamed(r: LouvreRecord): boolean {
+  return [r.namesAndTitles, r.onomastics].some((v) => typeof v === "string" && v.trim() !== "");
+}
+
 /** "© 2017 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps" -> credit and photographer. */
 export function splitCopyright(c: string | undefined): { credit: string | null; photographer: string | null } {
   const text = nonEmpty(c);
@@ -190,7 +234,7 @@ function galleryOf(r: LouvreRecord): string | null {
   return m ? `Room ${m[1]}` : null;
 }
 
-export function normaliseLouvreRecord(r: LouvreRecord, profile: FilterProfile, excludeTerms: string[] = [], egyptCollections: string[] = [EGYPTIAN_ANTIQUITIES]): Artwork {
+export function normaliseLouvreRecord(r: LouvreRecord, profile: FilterProfile, excludeTerms: string[] = [], egyptCollections: string[] = [EGYPTIAN_ANTIQUITIES], newKingdom?: LouvreNewKingdomRule): Artwork {
   const names = denominations(r);
   const type = names.join(" ; ") || nonEmpty(r.title);
   const img = pickImage(r.image);
@@ -198,6 +242,9 @@ export function normaliseLouvreRecord(r: LouvreRecord, profile: FilterProfile, e
   const gallery = galleryOf(r);
   const broken = isExcludedPiece(r, excludeTerms);
   const egyptian = egyptCollections.includes(r.collection ?? "");
+  const objectClass = classifyRecord(type, r.title, profile);
+  // Owner 2026-12-15: blocked the way a fragment is, so the index drops it and a stale row is refused when picked.
+  const notNewKingdom = egyptian && !!newKingdom && louvreNewKingdomRefusal(r, objectClass, newKingdom, profile.taste?.new_kingdom?.terms ?? []) !== null;
   const place = louvreAfricanPlace(r.placeOfCreation);
   const number = arr(r.objectNumber).find((n) => n.type === "Numéro principal") ?? arr(r.objectNumber)[0];
   return {
@@ -207,7 +254,7 @@ export function normaliseLouvreRecord(r: LouvreRecord, profile: FilterProfile, e
     accessionNumber: nonEmpty(number?.value),
     title: nonEmpty(r.title) ?? names[0] ?? null,
     objectType: type,
-    objectClass: classifyRecord(type, r.title, profile),
+    objectClass,
     culture: nonEmpty(r.placeOfCreation),
     country: egyptian ? "Egypt" : nonEmpty(r.placeOfCreation?.split(";")[0]?.replace(/\(\?\)/g, "").split("=")[0]),
     region: null,
@@ -227,7 +274,7 @@ export function normaliseLouvreRecord(r: LouvreRecord, profile: FilterProfile, e
     // Owner decision 2026-10-08: a non-profit educational feed falls under the terms' teaching use, so the image is
     // posted with the Louvre's credit and permalink (the terms' only condition). No open licence is claimed.
     // Recovered (MNR) works and broken pieces are not posted.
-    rightsStatus: !img || r.isMuseesNationauxRecuperation || broken ? "blocked" : "attributed",
+    rightsStatus: !img || r.isMuseesNationauxRecuperation || broken || notNewKingdom ? "blocked" : "attributed",
     objectUrl: r.url || `${SITE}/ark:/53355/${r.arkId}`,
   };
 }
@@ -305,13 +352,15 @@ export class LouvreAdapter implements MuseumAdapter {
         if (!(e instanceof HttpError && e.status === 404)) throw e;
         return remember(id, { day: today, row: null });
       }
-      const a = normaliseLouvreRecord(r, this.profile, this.cfg.exclude_terms, this.cfg.egypt_collections);
+      const a = normaliseLouvreRecord(r, this.profile, this.cfg.exclude_terms, this.cfg.egypt_collections, this.cfg.new_kingdom_only);
       const weight = classWeight(a.objectClass, this.profile);
       const wanted = this.wanted(a, r);
+      // A row that survives the New Kingdom rule in the Egyptian department is New Kingdom, so a name on it is a named New Kingdom piece.
+      const named = !!this.cfg.new_kingdom_only && this.cfg.egypt_collections.includes(a.department ?? "") && louvreNamed(r);
       const row: IndexRow | null =
         !wanted || !a.imageUrl || a.rightsStatus === "blocked" || weight <= 0 || denyReason(a, this.deny) !== null
           ? null
-          : { key: a.key, source: "louvre", sourceObjectId: a.sourceObjectId, objectClass: a.objectClass, regionGroup: a.regionGroup, culture: a.culture, medium: indexMedium(a.medium), kind: indexKind(a.objectType, a.title), score: scoreFor(weight, { fragment: isFlatFragment(a.objectType, a.title) }) };
+          : { key: a.key, source: "louvre", sourceObjectId: a.sourceObjectId, objectClass: a.objectClass, regionGroup: a.regionGroup, culture: a.culture, medium: indexMedium(a.medium), kind: indexKind(a.objectType, a.title), ...(named ? { named: true as const } : {}), score: scoreFor(weight, { fragment: isFlatFragment(a.objectType, a.title) }) };
       const dept = a.department ?? undefined;
       remember(id, wanted && !a.imageUrl && !r.isMuseesNationauxRecuperation ? { day: today, v: CACHE_VERSION, mv: MEDIUM_VERSION, row, dept, retry: true } : { day: today, v: CACHE_VERSION, mv: MEDIUM_VERSION, row, dept });
     };
@@ -382,7 +431,7 @@ export class LouvreAdapter implements MuseumAdapter {
 
   async fetchArtwork(sourceObjectId: string): Promise<Artwork> {
     const r = await this.record(sourceObjectId);
-    const a = normaliseLouvreRecord(r, this.profile, this.cfg.exclude_terms, this.cfg.egypt_collections);
+    const a = normaliseLouvreRecord(r, this.profile, this.cfg.exclude_terms, this.cfg.egypt_collections, this.cfg.new_kingdom_only);
     return this.wanted(a, r) ? a : { ...a, rightsStatus: "blocked" };
   }
 }

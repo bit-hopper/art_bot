@@ -27,6 +27,14 @@ export function matchesTerms(text: string, words: string[]): boolean {
   return hasAny(lower, tokens(lower), words);
 }
 
+const WORD = /[^\p{L}\p{N}_]+/u;
+
+/** Whole-word match (plural folded), so "statue" is a statue and "statuette" is not. */
+export function hasWholeWord(text: string, words: string[]): boolean {
+  const toks = text.toLowerCase().split(WORD).filter(Boolean).flatMap((t) => [t, t.replace(/(es|s|n)$/, "")]);
+  return words.some((w) => toks.includes(w.toLowerCase()));
+}
+
 /** Whole-word match with an English plural folded ("jars", "dishes"): short words like "pot" and "cup" must not match inside other words. */
 function isWholeWord(words: string[], token: string): boolean {
   return words.includes(token) || (token.endsWith("s") && words.includes(token.slice(0, -1))) || (token.endsWith("es") && words.includes(token.slice(0, -2)));
