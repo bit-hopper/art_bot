@@ -101,7 +101,8 @@ describe("Louvre denylist and classifier", () => {
     expect(denyReason(base, deny)).toBeNull();
     expect(denyReason({ ...base, objectType: "momie" }, deny)).toMatch(/object type/);
     expect(denyReason({ ...base, objectType: "cercueil", description: "cercueil et momie d'un prêtre" }, deny)).toMatch(/et momie/);
-    expect(denyReason({ ...base, description: "animal momifié" }, deny)).toMatch(/momifi/);
+    expect(denyReason({ ...base, description: "animal momifié" }, deny)).toBeNull(); // human remains only (owner 2026-12-15)
+    expect(denyReason({ ...base, description: "corps momifié d'un prêtre" }, deny)).toMatch(/corps momifié/);
     expect(denyReason({ ...base, description: "restes humains" }, deny)).toMatch(/restes humains/);
   });
 

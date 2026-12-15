@@ -306,6 +306,15 @@ describe("denylist", () => {
     expect(denyReason(normaliseMiaRecord(json("mia/sande-mask-1937.json"), profile), deny)).toBeNull();
   });
 
+  it("blocks mummified human remains by the museum's wording, but not an object that only mentions a mummified animal (AIC 135132)", () => {
+    const base = normaliseMiaRecord(json("mia/sande-mask-1937.json"), profile);
+    expect(denyReason({ ...base, title: "Box for a Mummified Animal with Cobra Figure" }, deny)).toBeNull();
+    expect(denyReason({ ...base, description: "Holds a mummified ibis." }, deny)).toBeNull();
+    for (const text of ["Cartonnage and mummified human remains", "a mummified body wrapped in linen", "mummified child", "Corps momifié d'un homme", "Momie humaine dans son cercueil"]) {
+      expect(denyReason({ ...base, description: text }, deny), text).toMatch(/record mentions/);
+    }
+  });
+
   it("matches the object type by whole token, so a mummy mask is not caught but a mummy is", () => {
     const base = normaliseMiaRecord(json("mia/sande-mask-1937.json"), profile);
     expect(denyReason({ ...base, objectType: "Mumienmaske" }, deny)).toBeNull();

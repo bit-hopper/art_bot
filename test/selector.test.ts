@@ -324,6 +324,15 @@ describe("taste (owner 2026-11-05: whole, refined objects over small Egyptian pi
     expect(keepProbability(o("Brass; leather", { culture: "Edo" }), taste)).toBe(1);
   });
 
+  it("keeps a plaster cast 1 time in 10, even of a Benin mask, and leaves a bronze cast alone (owner 2026-12-15)", () => {
+    const m = (title: string, over: Partial<Artwork> = {}) => art(row(1, "smb", "mask", "sub-saharan"), { title, objectType: title, ...over });
+    expect(keepProbability(m("Gipsabguss einer Maske", { culture: "thematischer Ortsbezug: Benin" }), taste)).toBe(0.1);
+    expect(keepProbability(m("Abguss eines Kopfes"), taste)).toBe(0.1);
+    expect(keepProbability(m("Plaster cast of a mask"), taste)).toBe(0.1);
+    expect(keepProbability(m("Maske", { culture: "Edo" }), taste)).toBe(1);
+    expect(keepProbability(m("Bronze cast of a leopard", { objectClass: "other-carved-cast" }), taste)).toBe(1);
+  });
+
   it("keeps small Egyptian pieces and fragments 1 time in 4, and whole heads, statues and coffins always", () => {
     expect(keepProbability(eg("amulette oudjat"), taste)).toBe(0.25);
     expect(keepProbability(eg("serviteur funéraire momiforme"), taste)).toBe(0.1);   // shabtis and figurines: 1 in 10 (owner 2026-11-06)

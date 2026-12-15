@@ -5,7 +5,9 @@
 provenance_flags: [punitive expedition, looted, loot, seized, confiscated, restitution, claim, raubgut, beute, strafexpedition]
 
 # Matched in title, object type, description and provenance. The museum's own wording, not our inference.
-blocked_terms: [and mummy, mummy of, mummified, human remains, skeletal remains, human bone, menschliche überreste, menschliche knochen, momie de, et momie, momifi, restes humains, ossements humains, gender-restricted, secret/sacred, sacred/secret, restricted viewing, not for public display, culturally sensitive]
+# "mummified" alone is not a term (owner 2026-12-15: AIC 135132, a box for a mummified animal with a cobra figure, was refused): only wording that
+# says the remains are human ("human remains", "mummified body", ...). "mummy of" and "momie de" are unchanged and still block.
+blocked_terms: [and mummy, mummy of, "mummified human", "mummified bod", "mummified person", "mummified child", "mummified individual", "mummified corpse", "mummified head", "mummified hand", human remains, skeletal remains, human bone, menschliche überreste, menschliche knochen, momie de, et momie, "momie humaine", "corps momifié", "corps momifie", restes humains, ossements humains, gender-restricted, secret/sacred, sacred/secret, restricted viewing, not for public display, culturally sensitive]
 
 # Matched as whole tokens of the object type only, so "Mumienmaske" (a mask) is not caught.
 blocked_type_tokens: [mummy, mumie, momie, skull, schädel, crâne, skeleton, skelett, squelette, bone, knochen]

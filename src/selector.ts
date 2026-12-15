@@ -55,6 +55,9 @@ function baseKeepProbability(a: Artwork, taste?: TasteConfig): number {
   const li = taste?.low_interest;
   const hi = taste?.high_interest;
   const text = [a.title, a.objectType].filter(Boolean).join(" \n ");
+  // Owner 2026-12-15: a plaster cast is a copy and has no awe (SMB "Gipsabguss einer Maske", Benin, was posted). Checked before the
+  // culture boost on purpose: a cast of a Benin mask is not a Benin work.
+  if (li?.casts && matchesTerms(text, li.casts.terms)) return li.casts.accept;
   // Featured cultures (Edo/Benin, the same terms as the pick boost) are never down-weighted: the Met's "Fragment of a leopard head" stays.
   if (taste?.culture_boost && a.culture && matchesTerms(a.culture, taste.culture_boost.terms)) return 1;
   if (li?.egypt_osiris && a.regionGroup === "egypt" && matchesTerms(text, li.egypt_osiris.terms)) return li.egypt_osiris.accept;
