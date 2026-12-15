@@ -21,6 +21,7 @@ export function rowWeight(row: IndexRow, recent6: LedgerRow[], sourceWeights: Re
   w *= taste?.class_boost?.[row.objectClass] ?? 1;
   if (taste?.culture_boost && row.culture && matchesTerms(row.culture, taste.culture_boost.terms)) w *= taste.culture_boost.factor;
   if (taste?.heritage_boost && row.culture && hasWholeWord(row.culture, taste.heritage_boost.terms)) w *= taste.heritage_boost.factor;
+  else if (taste?.islamic_boost && row.regionGroup !== "egypt" && (taste.islamic_boost.regions.includes(row.regionGroup) || (row.culture && hasWholeWord(row.culture, taste.islamic_boost.terms)))) w *= taste.islamic_boost.factor;
   if (row.kind && taste?.kind_boost?.[row.kind]) w *= taste.kind_boost[row.kind]!;
   const m = taste?.material;
   if (m && row.medium) {

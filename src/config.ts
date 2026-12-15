@@ -34,6 +34,12 @@ export interface TasteConfig {
    */
   heritage_boost?: { terms: string[]; factor: number };
   /**
+   * Owner 2026-12-15: Islamic art from North and West Africa (Morocco, Algeria, Mali...). A row outside Egypt is drawn `factor` times as
+   * often when its region is one of `regions` (the Met's North African rows carry no culture at all, only the region) or its culture
+   * names one of `terms` ("Islamic (culture or style)" at AIC). Not stacked on the heritage boost: a row that has that one is left at it.
+   */
+  islamic_boost?: { terms: string[]; regions: string[]; factor: number };
+  /**
    * After the record is fetched: a title or type naming one of `terms` (any region) or, for Egypt, `egypt_terms`, is kept with
    * probability `accept` and otherwise re-picked, at most `max_rejects` times per run so a post never fails on it.
    */

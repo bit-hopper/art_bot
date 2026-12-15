@@ -108,6 +108,22 @@ describe("selector pieces", () => {
     expect(cappedClasses(pots, undefined).size).toBe(0);
   });
 
+  it("draws Akan, Asante and Hausa rows at the heritage factor, and Islamic North African rows at their own (owner 2026-12-15)", () => {
+    const t = profile.taste!;
+    const f = t.heritage_boost!.factor;
+    const plain = rowWeight(row(1, "met", "sculpture", "sub-saharan", "Yoruba"), [], {}, t);
+    for (const c of ["Akan peoples", "Asante", "Asante-Akan peoples", "Ghana, Asante goldsmith", "Hausa"]) {
+      expect(rowWeight(row(2, "aic", "sculpture", "sub-saharan", c), [], {}, t)).toBe(plain * f);
+    }
+    const ib = t.islamic_boost!;
+    const other = (region: "north-africa" | "sub-saharan" | "egypt", culture: string | null) => rowWeight(row(3, "met", "sculpture", region, culture), [], {}, t);
+    expect(other("north-africa", null)).toBe(plain * ib.factor);                          // the Met's North African rows have no culture
+    expect(other("sub-saharan", "Islamic (culture or style)")).toBe(plain * ib.factor);   // AIC
+    expect(other("egypt", "Islamic (culture or style)")).toBe(plain);                     // Egypt's Mamluk and Fatimid pieces are not part of this
+    expect(other("north-africa", "Morocco, Fes")).toBe(plain * f);                       // heritage wins, no stacking
+    expect(other("sub-saharan", "Yoruba")).toBe(plain);
+  });
+
   it("draws jewellery and sceptre rows 3 times as often, and Baule rows at the heritage factor (owner 2026-12-15)", () => {
     const t = profile.taste!;
     const plain = row(1, "met", "other-carved-cast", "sub-saharan", "Yoruba");
