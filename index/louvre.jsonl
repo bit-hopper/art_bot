@@ -177,7 +177,7 @@
 {"key":"louvre:cl010005947","source":"louvre","sourceObjectId":"cl010005947","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"stéatite","named":true,"score":90}
 {"key":"louvre:cl010005948","source":"louvre","sourceObjectId":"cl010005948","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
 {"key":"louvre:cl010005992","source":"louvre","sourceObjectId":"cl010005992","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"silex","score":10}
-{"key":"louvre:cl010006022","source":"louvre","sourceObjectId":"cl010006022","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","score":90}
+{"key":"louvre:cl010006022","source":"louvre","sourceObjectId":"cl010006022","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","score":90}
 {"key":"louvre:cl010006096","source":"louvre","sourceObjectId":"cl010006096","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","score":40}
 {"key":"louvre:cl010006122","source":"louvre","sourceObjectId":"cl010006122","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"ivoire","score":10}
 {"key":"louvre:cl010006163","source":"louvre","sourceObjectId":"cl010006163","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
@@ -249,7 +249,7 @@
 {"key":"louvre:cl010006728","source":"louvre","sourceObjectId":"cl010006728","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"marbre","named":true,"score":90}
 {"key":"louvre:cl010006729","source":"louvre","sourceObjectId":"cl010006729","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"acacia","score":40}
 {"key":"louvre:cl010006730","source":"louvre","sourceObjectId":"cl010006730","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","named":true,"score":40}
-{"key":"louvre:cl010006771","source":"louvre","sourceObjectId":"cl010006771","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
+{"key":"louvre:cl010006771","source":"louvre","sourceObjectId":"cl010006771","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010006772","source":"louvre","sourceObjectId":"cl010006772","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"argent","named":true,"score":10}
 {"key":"louvre:cl010006793","source":"louvre","sourceObjectId":"cl010006793","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"caroubier","score":40}
 {"key":"louvre:cl010006803","source":"louvre","sourceObjectId":"cl010006803","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"grenadille d'Afrique","score":40}
@@ -461,8 +461,8 @@
 {"key":"louvre:cl010008715","source":"louvre","sourceObjectId":"cl010008715","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"or","named":true,"score":10}
 {"key":"louvre:cl010008723","source":"louvre","sourceObjectId":"cl010008723","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"or","kind":"jewelry","score":40}
 {"key":"louvre:cl010008741","source":"louvre","sourceObjectId":"cl010008741","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
-{"key":"louvre:cl010008743","source":"louvre","sourceObjectId":"cl010008743","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":90}
-{"key":"louvre:cl010008744","source":"louvre","sourceObjectId":"cl010008744","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":90}
+{"key":"louvre:cl010008743","source":"louvre","sourceObjectId":"cl010008743","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","kind":"relief","named":true,"score":90}
+{"key":"louvre:cl010008744","source":"louvre","sourceObjectId":"cl010008744","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010008760","source":"louvre","sourceObjectId":"cl010008760","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"alliage cuivreux","score":10}
 {"key":"louvre:cl010008764","source":"louvre","sourceObjectId":"cl010008764","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","named":true,"score":40}
 {"key":"louvre:cl010008765","source":"louvre","sourceObjectId":"cl010008765","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"caroubier","score":40}
@@ -563,7 +563,7 @@
 {"key":"louvre:cl010009682","source":"louvre","sourceObjectId":"cl010009682","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","named":true,"score":10}
 {"key":"louvre:cl010009683","source":"louvre","sourceObjectId":"cl010009683","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"buis, jujubier","named":true,"score":90}
 {"key":"louvre:cl010009692","source":"louvre","sourceObjectId":"cl010009692","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":90}
-{"key":"louvre:cl010009693","source":"louvre","sourceObjectId":"cl010009693","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
+{"key":"louvre:cl010009693","source":"louvre","sourceObjectId":"cl010009693","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010009748","source":"louvre","sourceObjectId":"cl010009748","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"alliage cuivreux","kind":"jewelry","named":true,"score":40}
 {"key":"louvre:cl010009749","source":"louvre","sourceObjectId":"cl010009749","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"alliage cuivreux","kind":"jewelry","score":40}
 {"key":"louvre:cl010009766","source":"louvre","sourceObjectId":"cl010009766","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","kind":"jewelry","score":40}
@@ -572,16 +572,16 @@
 {"key":"louvre:cl010009796","source":"louvre","sourceObjectId":"cl010009796","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"calcaire","score":10}
 {"key":"louvre:cl010009797","source":"louvre","sourceObjectId":"cl010009797","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
 {"key":"louvre:cl010009798","source":"louvre","sourceObjectId":"cl010009798","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"or","kind":"jewelry","score":40}
-{"key":"louvre:cl010009829","source":"louvre","sourceObjectId":"cl010009829","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":90}
-{"key":"louvre:cl010009830","source":"louvre","sourceObjectId":"cl010009830","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":90}
+{"key":"louvre:cl010009829","source":"louvre","sourceObjectId":"cl010009829","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","kind":"relief","named":true,"score":90}
+{"key":"louvre:cl010009830","source":"louvre","sourceObjectId":"cl010009830","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010009838","source":"louvre","sourceObjectId":"cl010009838","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
 {"key":"louvre:cl010009840","source":"louvre","sourceObjectId":"cl010009840","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":10}
 {"key":"louvre:cl010009965","source":"louvre","sourceObjectId":"cl010009965","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"tamaris","score":10}
 {"key":"louvre:cl010009969","source":"louvre","sourceObjectId":"cl010009969","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"diorite","named":true,"score":90}
 {"key":"louvre:cl010009976","source":"louvre","sourceObjectId":"cl010009976","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"or, turquoise","kind":"jewelry","score":40}
 {"key":"louvre:cl010010009","source":"louvre","sourceObjectId":"cl010010009","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","named":true,"score":10}
-{"key":"louvre:cl010010048","source":"louvre","sourceObjectId":"cl010010048","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
-{"key":"louvre:cl010010050","source":"louvre","sourceObjectId":"cl010010050","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
+{"key":"louvre:cl010010048","source":"louvre","sourceObjectId":"cl010010048","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","named":true,"score":90}
+{"key":"louvre:cl010010050","source":"louvre","sourceObjectId":"cl010010050","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010010065","source":"louvre","sourceObjectId":"cl010010065","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","score":90}
 {"key":"louvre:cl010010104","source":"louvre","sourceObjectId":"cl010010104","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"or","score":10}
 {"key":"louvre:cl010010114","source":"louvre","sourceObjectId":"cl010010114","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","score":10}
@@ -594,7 +594,7 @@
 {"key":"louvre:cl010010297","source":"louvre","sourceObjectId":"cl010010297","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
 {"key":"louvre:cl010010578","source":"louvre","sourceObjectId":"cl010010578","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
 {"key":"louvre:cl010010579","source":"louvre","sourceObjectId":"cl010010579","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"or, quartz","kind":"jewelry","named":true,"score":40}
-{"key":"louvre:cl010010603","source":"louvre","sourceObjectId":"cl010010603","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
+{"key":"louvre:cl010010603","source":"louvre","sourceObjectId":"cl010010603","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010010605","source":"louvre","sourceObjectId":"cl010010605","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès silicifié","named":true,"score":90}
 {"key":"louvre:cl010010628","source":"louvre","sourceObjectId":"cl010010628","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"or","kind":"jewelry","score":10}
 {"key":"louvre:cl010010642","source":"louvre","sourceObjectId":"cl010010642","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"acacia du Nil, analyses Xylodata 2026.)","score":10}
@@ -612,7 +612,7 @@
 {"key":"louvre:cl010010826","source":"louvre","sourceObjectId":"cl010010826","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"alfa, palmier","score":10}
 {"key":"louvre:cl010010844","source":"louvre","sourceObjectId":"cl010010844","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"granite rose","named":true,"score":10}
 {"key":"louvre:cl010010847","source":"louvre","sourceObjectId":"cl010010847","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"stéatite","score":40}
-{"key":"louvre:cl010010848","source":"louvre","sourceObjectId":"cl010010848","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","score":90}
+{"key":"louvre:cl010010848","source":"louvre","sourceObjectId":"cl010010848","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","kind":"relief","score":90}
 {"key":"louvre:cl010010852","source":"louvre","sourceObjectId":"cl010010852","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"or","kind":"jewelry","score":40}
 {"key":"louvre:cl010010878","source":"louvre","sourceObjectId":"cl010010878","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"verre bleu","score":10}
 {"key":"louvre:cl010010934","source":"louvre","sourceObjectId":"cl010010934","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"or","kind":"jewelry","score":10}
@@ -624,7 +624,7 @@
 {"key":"louvre:cl010011033","source":"louvre","sourceObjectId":"cl010011033","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"or","kind":"jewelry","named":true,"score":40}
 {"key":"louvre:cl010011034","source":"louvre","sourceObjectId":"cl010011034","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","named":true,"score":10}
 {"key":"louvre:cl010011036","source":"louvre","sourceObjectId":"cl010011036","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"or","named":true,"score":10}
-{"key":"louvre:cl010011042","source":"louvre","sourceObjectId":"cl010011042","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":90}
+{"key":"louvre:cl010011042","source":"louvre","sourceObjectId":"cl010011042","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010011061","source":"louvre","sourceObjectId":"cl010011061","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":10}
 {"key":"louvre:cl010011064","source":"louvre","sourceObjectId":"cl010011064","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"pierre","named":true,"score":90}
 {"key":"louvre:cl010011066","source":"louvre","sourceObjectId":"cl010011066","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","score":10}
@@ -637,16 +637,16 @@
 {"key":"louvre:cl010011193","source":"louvre","sourceObjectId":"cl010011193","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"albâtre égyptien","score":40}
 {"key":"louvre:cl010011199","source":"louvre","sourceObjectId":"cl010011199","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","kind":"jewelry","score":40}
 {"key":"louvre:cl010011201","source":"louvre","sourceObjectId":"cl010011201","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","named":true,"score":10}
-{"key":"louvre:cl010011250","source":"louvre","sourceObjectId":"cl010011250","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
+{"key":"louvre:cl010011250","source":"louvre","sourceObjectId":"cl010011250","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010011253","source":"louvre","sourceObjectId":"cl010011253","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"tamaris","score":40}
-{"key":"louvre:cl010011260","source":"louvre","sourceObjectId":"cl010011260","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
+{"key":"louvre:cl010011260","source":"louvre","sourceObjectId":"cl010011260","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010011263","source":"louvre","sourceObjectId":"cl010011263","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"caroubier","score":40}
 {"key":"louvre:cl010011279","source":"louvre","sourceObjectId":"cl010011279","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"lapis-lazuli, or, électrum","kind":"jewelry","score":40}
 {"key":"louvre:cl010011286","source":"louvre","sourceObjectId":"cl010011286","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":10}
 {"key":"louvre:cl010011312","source":"louvre","sourceObjectId":"cl010011312","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","score":40}
 {"key":"louvre:cl010011314","source":"louvre","sourceObjectId":"cl010011314","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois Examens CTFT, A. Mariaux, décembre 1969.)","score":40}
-{"key":"louvre:cl010011325","source":"louvre","sourceObjectId":"cl010011325","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":90}
-{"key":"louvre:cl010011362","source":"louvre","sourceObjectId":"cl010011362","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"os","score":10}
+{"key":"louvre:cl010011325","source":"louvre","sourceObjectId":"cl010011325","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","kind":"relief","named":true,"score":90}
+{"key":"louvre:cl010011362","source":"louvre","sourceObjectId":"cl010011362","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"os","kind":"jewelry","score":40}
 {"key":"louvre:cl010011371","source":"louvre","sourceObjectId":"cl010011371","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","kind":"jewelry","score":40}
 {"key":"louvre:cl010011374","source":"louvre","sourceObjectId":"cl010011374","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","score":10}
 {"key":"louvre:cl010011375","source":"louvre","sourceObjectId":"cl010011375","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","kind":"jewelry","named":true,"score":40}
@@ -655,7 +655,7 @@
 {"key":"louvre:cl010011416","source":"louvre","sourceObjectId":"cl010011416","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"or","score":10}
 {"key":"louvre:cl010011417","source":"louvre","sourceObjectId":"cl010011417","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"or","kind":"jewelry","score":10}
 {"key":"louvre:cl010011420","source":"louvre","sourceObjectId":"cl010011420","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès silicifié","score":90}
-{"key":"louvre:cl010011453","source":"louvre","sourceObjectId":"cl010011453","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
+{"key":"louvre:cl010011453","source":"louvre","sourceObjectId":"cl010011453","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
 {"key":"louvre:cl010011621","source":"louvre","sourceObjectId":"cl010011621","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"diorite","named":true,"score":90}
 {"key":"louvre:cl010011622","source":"louvre","sourceObjectId":"cl010011622","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":10}
 {"key":"louvre:cl010011644","source":"louvre","sourceObjectId":"cl010011644","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grauwacke","named":true,"score":90}
@@ -663,14 +663,14 @@
 {"key":"louvre:cl010011663","source":"louvre","sourceObjectId":"cl010011663","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"acacia","score":40}
 {"key":"louvre:cl010011670","source":"louvre","sourceObjectId":"cl010011670","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","score":40}
 {"key":"louvre:cl010011738","source":"louvre","sourceObjectId":"cl010011738","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","score":10}
-{"key":"louvre:cl010011765","source":"louvre","sourceObjectId":"cl010011765","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
+{"key":"louvre:cl010011765","source":"louvre","sourceObjectId":"cl010011765","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010011806","source":"louvre","sourceObjectId":"cl010011806","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","score":40}
 {"key":"louvre:cl010011819","source":"louvre","sourceObjectId":"cl010011819","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"terre cuite","score":10}
 {"key":"louvre:cl010011820","source":"louvre","sourceObjectId":"cl010011820","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"terre cuite","score":40}
 {"key":"louvre:cl010011834","source":"louvre","sourceObjectId":"cl010011834","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
 {"key":"louvre:cl010011944","source":"louvre","sourceObjectId":"cl010011944","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"cornaline","score":40}
 {"key":"louvre:cl010011962","source":"louvre","sourceObjectId":"cl010011962","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","kind":"jewelry","score":40}
-{"key":"louvre:cl010012037","source":"louvre","sourceObjectId":"cl010012037","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","score":90}
+{"key":"louvre:cl010012037","source":"louvre","sourceObjectId":"cl010012037","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","score":90}
 {"key":"louvre:cl010012056","source":"louvre","sourceObjectId":"cl010012056","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"diorite","named":true,"score":10}
 {"key":"louvre:cl010012064","source":"louvre","sourceObjectId":"cl010012064","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"diorite","named":true,"score":90}
 {"key":"louvre:cl010012065","source":"louvre","sourceObjectId":"cl010012065","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"diorite","named":true,"score":90}
@@ -699,15 +699,15 @@
 {"key":"louvre:cl010012801","source":"louvre","sourceObjectId":"cl010012801","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"albâtre égyptien","score":10}
 {"key":"louvre:cl010012872","source":"louvre","sourceObjectId":"cl010012872","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"stéatite","score":40}
 {"key":"louvre:cl010012873","source":"louvre","sourceObjectId":"cl010012873","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"jaspe","score":40}
-{"key":"louvre:cl010012903","source":"louvre","sourceObjectId":"cl010012903","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"bois","score":90}
-{"key":"louvre:cl010012904","source":"louvre","sourceObjectId":"cl010012904","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"bois","score":90}
-{"key":"louvre:cl010012905","source":"louvre","sourceObjectId":"cl010012905","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"bois","score":90}
-{"key":"louvre:cl010012906","source":"louvre","sourceObjectId":"cl010012906","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"bois","score":90}
+{"key":"louvre:cl010012903","source":"louvre","sourceObjectId":"cl010012903","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
+{"key":"louvre:cl010012904","source":"louvre","sourceObjectId":"cl010012904","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
+{"key":"louvre:cl010012905","source":"louvre","sourceObjectId":"cl010012905","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
+{"key":"louvre:cl010012906","source":"louvre","sourceObjectId":"cl010012906","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
 {"key":"louvre:cl010012907","source":"louvre","sourceObjectId":"cl010012907","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"hématite","score":40}
 {"key":"louvre:cl010012908","source":"louvre","sourceObjectId":"cl010012908","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"hématite","score":40}
 {"key":"louvre:cl010012909","source":"louvre","sourceObjectId":"cl010012909","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"hématite","score":40}
 {"key":"louvre:cl010012991","source":"louvre","sourceObjectId":"cl010012991","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"alliage cuivreux","score":10}
-{"key":"louvre:cl010012995","source":"louvre","sourceObjectId":"cl010012995","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
+{"key":"louvre:cl010012995","source":"louvre","sourceObjectId":"cl010012995","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010013036","source":"louvre","sourceObjectId":"cl010013036","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"scepter","score":40}
 {"key":"louvre:cl010013053","source":"louvre","sourceObjectId":"cl010013053","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"alliage cuivreux","score":40}
 {"key":"louvre:cl010013127","source":"louvre","sourceObjectId":"cl010013127","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"albâtre égyptien","score":90}
@@ -717,13 +717,13 @@
 {"key":"louvre:cl010013263","source":"louvre","sourceObjectId":"cl010013263","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
 {"key":"louvre:cl010013273","source":"louvre","sourceObjectId":"cl010013273","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"verre bleu","score":40}
 {"key":"louvre:cl010013297","source":"louvre","sourceObjectId":"cl010013297","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
-{"key":"louvre:cl010013399","source":"louvre","sourceObjectId":"cl010013399","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":90}
+{"key":"louvre:cl010013399","source":"louvre","sourceObjectId":"cl010013399","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010013413","source":"louvre","sourceObjectId":"cl010013413","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"pierre","named":true,"score":40}
 {"key":"louvre:cl010013415","source":"louvre","sourceObjectId":"cl010013415","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
 {"key":"louvre:cl010013433","source":"louvre","sourceObjectId":"cl010013433","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
 {"key":"louvre:cl010013434","source":"louvre","sourceObjectId":"cl010013434","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"granodiorite","named":true,"score":90}
 {"key":"louvre:cl010013435","source":"louvre","sourceObjectId":"cl010013435","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès silicifié","named":true,"score":90}
-{"key":"louvre:cl010013444","source":"louvre","sourceObjectId":"cl010013444","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
+{"key":"louvre:cl010013444","source":"louvre","sourceObjectId":"cl010013444","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010013445","source":"louvre","sourceObjectId":"cl010013445","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":10}
 {"key":"louvre:cl010013449","source":"louvre","sourceObjectId":"cl010013449","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"alfa, palmier","score":10}
 {"key":"louvre:cl010013452","source":"louvre","sourceObjectId":"cl010013452","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","score":90}
@@ -733,12 +733,12 @@
 {"key":"louvre:cl010013460","source":"louvre","sourceObjectId":"cl010013460","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès silicifié","named":true,"score":90}
 {"key":"louvre:cl010013462","source":"louvre","sourceObjectId":"cl010013462","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
 {"key":"louvre:cl010013469","source":"louvre","sourceObjectId":"cl010013469","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"serpentine","score":10}
-{"key":"louvre:cl010013470","source":"louvre","sourceObjectId":"cl010013470","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","score":90}
+{"key":"louvre:cl010013470","source":"louvre","sourceObjectId":"cl010013470","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","kind":"relief","score":90}
 {"key":"louvre:cl010013496","source":"louvre","sourceObjectId":"cl010013496","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"roseau","score":40}
 {"key":"louvre:cl010013497","source":"louvre","sourceObjectId":"cl010013497","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"roseau","score":40}
 {"key":"louvre:cl010013498","source":"louvre","sourceObjectId":"cl010013498","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"roseau","score":40}
 {"key":"louvre:cl010013499","source":"louvre","sourceObjectId":"cl010013499","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"roseau","score":40}
-{"key":"louvre:cl010013512","source":"louvre","sourceObjectId":"cl010013512","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","named":true,"score":90}
+{"key":"louvre:cl010013512","source":"louvre","sourceObjectId":"cl010013512","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"grès","kind":"relief","named":true,"score":90}
 {"key":"louvre:cl010013588","source":"louvre","sourceObjectId":"cl010013588","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"stéatite","score":40}
 {"key":"louvre:cl010013630","source":"louvre","sourceObjectId":"cl010013630","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","named":true,"score":10}
 {"key":"louvre:cl010013638","source":"louvre","sourceObjectId":"cl010013638","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"stéatite","score":40}
@@ -747,17 +747,17 @@
 {"key":"louvre:cl010013651","source":"louvre","sourceObjectId":"cl010013651","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"stéatite","named":true,"score":40}
 {"key":"louvre:cl010013652","source":"louvre","sourceObjectId":"cl010013652","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"diorite","score":40}
 {"key":"louvre:cl010013670","source":"louvre","sourceObjectId":"cl010013670","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"stéatite","named":true,"score":40}
-{"key":"louvre:cl010013693","source":"louvre","sourceObjectId":"cl010013693","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"ivoire","score":10}
-{"key":"louvre:cl010013719","source":"louvre","sourceObjectId":"cl010013719","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"bois","score":90}
+{"key":"louvre:cl010013693","source":"louvre","sourceObjectId":"cl010013693","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"ivoire","kind":"jewelry","score":40}
+{"key":"louvre:cl010013719","source":"louvre","sourceObjectId":"cl010013719","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
 {"key":"louvre:cl010013766","source":"louvre","sourceObjectId":"cl010013766","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
 {"key":"louvre:cl010013770","source":"louvre","sourceObjectId":"cl010013770","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
 {"key":"louvre:cl010013803","source":"louvre","sourceObjectId":"cl010013803","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"faïence siliceuse","score":10}
-{"key":"louvre:cl010013804","source":"louvre","sourceObjectId":"cl010013804","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"bois","score":90}
+{"key":"louvre:cl010013804","source":"louvre","sourceObjectId":"cl010013804","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
 {"key":"louvre:cl010013805","source":"louvre","sourceObjectId":"cl010013805","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"roseau","score":40}
 {"key":"louvre:cl010013807","source":"louvre","sourceObjectId":"cl010013807","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"roseau","score":40}
-{"key":"louvre:cl010013901","source":"louvre","sourceObjectId":"cl010013901","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"os","score":10}
-{"key":"louvre:cl010013902","source":"louvre","sourceObjectId":"cl010013902","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"os","score":10}
-{"key":"louvre:cl010013904","source":"louvre","sourceObjectId":"cl010013904","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"os","score":10}
+{"key":"louvre:cl010013901","source":"louvre","sourceObjectId":"cl010013901","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"os","kind":"jewelry","score":40}
+{"key":"louvre:cl010013902","source":"louvre","sourceObjectId":"cl010013902","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"os","kind":"jewelry","score":40}
+{"key":"louvre:cl010013904","source":"louvre","sourceObjectId":"cl010013904","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"os","kind":"jewelry","score":40}
 {"key":"louvre:cl010014030","source":"louvre","sourceObjectId":"cl010014030","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
 {"key":"louvre:cl010014046","source":"louvre","sourceObjectId":"cl010014046","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","named":true,"score":90}
 {"key":"louvre:cl010014047","source":"louvre","sourceObjectId":"cl010014047","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"calcaire","score":90}
@@ -779,16 +779,16 @@
 {"key":"louvre:cl010014308","source":"louvre","sourceObjectId":"cl010014308","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
 {"key":"louvre:cl010014309","source":"louvre","sourceObjectId":"cl010014309","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"hématite","score":40}
 {"key":"louvre:cl010014310","source":"louvre","sourceObjectId":"cl010014310","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
-{"key":"louvre:cl010014314","source":"louvre","sourceObjectId":"cl010014314","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
-{"key":"louvre:cl010014315","source":"louvre","sourceObjectId":"cl010014315","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
-{"key":"louvre:cl010014316","source":"louvre","sourceObjectId":"cl010014316","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"ivoire","score":10}
+{"key":"louvre:cl010014314","source":"louvre","sourceObjectId":"cl010014314","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
+{"key":"louvre:cl010014315","source":"louvre","sourceObjectId":"cl010014315","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
+{"key":"louvre:cl010014316","source":"louvre","sourceObjectId":"cl010014316","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"ivoire","kind":"jewelry","score":40}
 {"key":"louvre:cl010014361","source":"louvre","sourceObjectId":"cl010014361","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"diorite","score":90}
 {"key":"louvre:cl010014410","source":"louvre","sourceObjectId":"cl010014410","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"roseau","score":40}
 {"key":"louvre:cl010014438","source":"louvre","sourceObjectId":"cl010014438","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
-{"key":"louvre:cl010014447","source":"louvre","sourceObjectId":"cl010014447","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"bois","score":90}
-{"key":"louvre:cl010014450","source":"louvre","sourceObjectId":"cl010014450","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
-{"key":"louvre:cl010014451","source":"louvre","sourceObjectId":"cl010014451","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
-{"key":"louvre:cl010014458","source":"louvre","sourceObjectId":"cl010014458","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"bois","score":10}
+{"key":"louvre:cl010014447","source":"louvre","sourceObjectId":"cl010014447","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
+{"key":"louvre:cl010014450","source":"louvre","sourceObjectId":"cl010014450","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
+{"key":"louvre:cl010014451","source":"louvre","sourceObjectId":"cl010014451","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
+{"key":"louvre:cl010014458","source":"louvre","sourceObjectId":"cl010014458","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","kind":"jewelry","score":40}
 {"key":"louvre:cl010014461","source":"louvre","sourceObjectId":"cl010014461","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
 {"key":"louvre:cl010014462","source":"louvre","sourceObjectId":"cl010014462","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"bois","score":40}
 {"key":"louvre:cl010014510","source":"louvre","sourceObjectId":"cl010014510","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"hématite","score":40}
