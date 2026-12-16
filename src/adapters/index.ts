@@ -6,6 +6,7 @@ import { LouvreAdapter, type LouvreCacheEntry, type LouvreIdsEntry } from "./lou
 import { MabAdapter } from "./mab.js";
 import { MetAdapter, type MetCacheEntry } from "./met.js";
 import { MiaAdapter } from "./mia.js";
+import { NmaahcAdapter } from "./nmaahc.js";
 import { NmafaAdapter } from "./nmafa.js";
 import { RmcaAdapter } from "./rmca.js";
 import { SaamAdapter } from "./saam.js";
@@ -19,6 +20,7 @@ const FACTORIES: Record<string, () => MuseumAdapter> = {
   aic: () => new AicAdapter(),
   mia: () => new MiaAdapter(),
   nmafa: () => new NmafaAdapter(),
+  nmaahc: () => new NmaahcAdapter(),
   rmca: () => new RmcaAdapter(),
   mab: () => new MabAdapter(),
   saam: () => new SaamAdapter(),

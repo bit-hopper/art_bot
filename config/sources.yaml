@@ -165,6 +165,22 @@ sources:
     exclude_terms: [lynching, massacre, assassination, "civil war", "slave", "slavery", "middle passage", "chain gang", cadaver, corpse, "dead body"]
     excluded_artists: [Kara Walker]
     excluded_classifications: ["Media Arts"]   # Arthur Jafa's video: a still frame is not the work
+  nmaahc:
+    enabled: true                  # owner 2026-12-16: "can we add ... nmaahc.si.edu/explore/collection" (the museum's own site is bot-walled, so the Open Access bulk copy is read)
+    kind: api
+    rights_mode: open              # the bulk copy holds only CC0 images
+    source_weight: 3               # about 2,500 rows, mostly class `other` (weight 10; ~20 sculpture/pottery rows score 60-90). A guess for ~0.5% of draws, like saam (47 rows at 140 = 65,800 score; this is ~27,000 x 3 = 80,000): tune after live
+    min_interval_ms: 100           # S3, not the museum's website
+    bulk_url: "https://smithsonian-open-access.s3.amazonaws.com/metadata/edan/nmaahc"
+    shards: 256                    # NN.txt for NN = 00..ff; 40,102 records on 2026-12-16, almost all photographs and ephemera
+    # Owner 2026-12-16: clothing, tools, pins and buttons, instruments and the rest are in; documents are out. A record carries several classifications.
+    excluded_classifications: ["Documents and Manuscripts", "Photographs and Still Images", "Books and Published Materials", "Archival Collections", "Library Collections", "Written Music", "Time-based Media - Moving Images", "Time-based Media - Audio", "Racist and Stereotypical Objects"]
+    # A document or photograph filed under another class (a resolution among the political ephemera, a printed programme, a photographic print).
+    excluded_types: [document, manuscript, letter, resolution, certificate, diploma, receipt, ledger, pamphlet, booklet, brochure, book, magazine, newspaper, clipping, newsletter, program, postcard, "lobby card", "greeting card", "trade card", "advertising card", ticket, invitation, broadside, handbill, flier, flyer, memorandum, "transit pass", "financial record", photograph, negative, tintype, daguerreotype, "silver print", "albumen print", "color print", "digital image", "slides (photograph"]
+    # Owner 2026-12-16: nothing that depicts or concerns enslavement, torture or violence to bodies (shared `inhumane_terms` apply too); these are this source's own.
+    exclude_terms: [lynching, massacre, assassination, "civil war", "slaver", "slave trade", "middle passage", "chain gang", battle, cadaver, corpse, "dead body", "uncle tom", "title page", "portfolio case", "list of prints", colophon, colonoware,
+                   manilla, "trade bead", "16th street", "ground zero", bombing]   # colophon..colonoware: Ringgold's print portfolio text pages and case (its eight prints have no picture in the bulk) and three shattered colonoware pots (owner: no damaged objects). manilla: slave-trade copper bracelets; the last three: glass shards from a church bombing and from 9/11 (my reading of the violence rule)
+    excluded_artists: []
   louvre:
     enabled: true                 # owner 2026-10-10; the index fills over several runs (probe_stride below), posts use what is indexed
     kind: scrape

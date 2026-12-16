@@ -142,6 +142,11 @@ export async function uncannyReason(img: PreparedImage, threshold: number | unde
   }
 }
 
+/** The uncanny threshold for one record: unset (the check is skipped) for a key the owner exempted, else the configured threshold. */
+export function uncannyThresholdFor(key: string, deny: { uncanny_image_threshold?: number; uncanny_exempt_keys?: string[] }): number | undefined {
+  return (deny.uncanny_exempt_keys ?? []).includes(key) ? undefined : deny.uncanny_image_threshold;
+}
+
 export interface ConditionOptions {
   /** Refuse the image when the model cannot run, instead of letting it through (owner 2026-11-06). */
   failClosed?: boolean;

@@ -15,6 +15,7 @@ export const MUSEUMS: Record<string, string> = {
   smb: "Staatliche Museen zu Berlin",
   louvre: "Musée du Louvre",
   nmafa: "Smithsonian National Museum of African Art",
+  nmaahc: "Smithsonian National Museum of African American History and Culture",
   rmca: "Royal Museum for Central Africa",
   mab: "Museu Afro Brasil",
   saam: "Smithsonian American Art Museum",
@@ -78,11 +79,15 @@ function placeLine(a: Artwork): string | null {
 
 // Owner 2026-10-09: the same two tags on every African post; no #AncientEgypt (Egypt is Africana by origin, not a separate theme).
 const HASHTAGS = "#AfricanaArt #Africana";
-// Owner 2026-12-16: work made in the Americas carries #AfricanaDiaspora #AfroBrazil. #AfroBrazil is for Brazil (or a record that names no country: the Museu Afro Brasil's);
-// a piece from Haiti or Cuba keeps #AfricanaArt as its second tag rather than a wrong country.
-export function hashtagsFor(a: Pick<Artwork, "regionGroup" | "country">): string {
+// Owner 2026-12-16: work made in the Americas carries #AfricanaDiaspora plus a second tag by place. #AfroBrasil is for Brazil, or the Museu Afro Brasil's records that name no
+// country; #BlackAmericana (owner 2026-12-16) is for the United States, which is also where the two Smithsonian sources' records that name no place come from; a piece from
+// Haiti or Cuba keeps #AfricanaArt as its second tag rather than a wrong country.
+const US_SOURCES = ["saam", "nmaahc"];
+export function hashtagsFor(a: Pick<Artwork, "regionGroup" | "country" | "source">): string {
   if (a.regionGroup !== "diaspora") return HASHTAGS;
-  return !a.country || /^brazil$/i.test(a.country) ? "#AfricanaDiaspora #AfroBrazil" : "#AfricanaDiaspora #AfricanaArt";
+  if (/^brazil$/i.test(a.country ?? "") || (a.source === "mab" && !a.country)) return "#AfricanaDiaspora #AfroBrasil";
+  if (/^united states$/i.test(a.country ?? "") || US_SOURCES.includes(a.source)) return "#AfricanaDiaspora #BlackAmericana";
+  return "#AfricanaDiaspora #AfricanaArt";
 }
 
 function composeRoot(title: string, place: string | null, museum: string, gallery: string | null, tags: string): string {

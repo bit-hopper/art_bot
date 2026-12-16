@@ -37,7 +37,7 @@ describe("saam artwork pages", () => {
       creditLine: "Artist: Richmond Barthé · Museum purchase through the Luisita L. and Franz H. Denghausen Endowment",
     });
     expect(rightsLine(a, false)).toBe("Rights: copyright status not stated by the museum, Smithsonian American Art Museum");
-    expect(hashtagsFor(a)).toBe("#AfricanaDiaspora #AfricanaArt");
+    expect(hashtagsFor(a)).toBe("#AfricanaDiaspora #BlackAmericana");
   });
 
   it("refuses a refused artist, a violent subject and the video work, and keeps photographs and video out of the index", () => {

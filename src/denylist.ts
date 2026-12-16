@@ -39,7 +39,7 @@ export function denyReason(a: Artwork, deny: Denylist): string | null {
   const exempt = deny.latest_year_exempt;
   const traditionalCraft =
     !!exempt && !!a.culture && matchesTerms(a.culture, exempt.culture_terms) && !!a.medium && matchesTerms(a.medium, exempt.medium_terms);
-  if (deny.latest_year != null && !traditionalCraft && !(deny.latest_year_exempt_regions ?? []).includes(a.regionGroup)) {
+  if (deny.latest_year != null && !traditionalCraft && !(deny.latest_year_exempt_regions ?? []).includes(a.regionGroup) && !(deny.latest_year_exempt_sources ?? []).includes(a.source)) {
     const year = madeAfter(a.dateDisplay, deny.latest_year);
     if (year !== null) return `dated ${year}, after ${deny.latest_year}`;
   }

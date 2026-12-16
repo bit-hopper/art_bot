@@ -86,7 +86,7 @@ describe("mab records", () => {
 
   it("renders the post: place, century, museum, tags, rights and the museum link", () => {
     const { root, reply } = renderPost(norm("santo-antonio-brazil"), "bluesky", { resized: false, provenanceFlags: deny.provenance_flags }) as { root: string; reply: string };
-    expect(root).toBe("Santo Antônio\nBrazil · 19th century\nMuseu Afro Brasil\n\n#AfricanaDiaspora #AfroBrazil");
+    expect(root).toBe("Santo Antônio\nBrazil · 19th century\nMuseu Afro Brasil\n\n#AfricanaDiaspora #AfroBrasil");
     expect(reply).toContain("Rights: protected by copyright, Museu Afro Brasil");
     expect(reply).toContain("https://museuafrobrasil.org.br/acervo/santo-antonio-2/");
   });
@@ -165,10 +165,11 @@ describe("diaspora subject, artist boost and tags (owner 2026-12-16)", () => {
     expect(w(row) / w(plain)).toBeCloseTo(profile.taste!.afro_artist_boost!, 5);
   });
 
-  it("tags work made in the Americas #AfricanaDiaspora #AfroBrazil, and keeps the African tags for Africa", () => {
-    expect(hashtagsFor(norm("santo-antonio-brazil"))).toBe("#AfricanaDiaspora #AfroBrazil");
-    expect(hashtagsFor(norm("painting-1969"))).toBe("#AfricanaDiaspora #AfroBrazil"); // no country named
+  it("tags work made in the Americas #AfricanaDiaspora #AfroBrasil, and keeps the African tags for Africa", () => {
+    expect(hashtagsFor(norm("santo-antonio-brazil"))).toBe("#AfricanaDiaspora #AfroBrasil");
+    expect(hashtagsFor(norm("painting-1969"))).toBe("#AfricanaDiaspora #AfroBrasil"); // no country named
     expect(hashtagsFor(norm("haiti-bottle"))).toBe("#AfricanaDiaspora #AfricanaArt"); // not Brazil
+    expect(hashtagsFor({ regionGroup: "diaspora", country: "United States", source: "mab" })).toBe("#AfricanaDiaspora #BlackAmericana");
     expect(hashtagsFor(norm("bijago-ornament"))).toBe("#AfricanaArt #Africana");
     expect(renderPost(norm("bijago-ornament"), "bluesky", { resized: false, provenanceFlags: [] }).root).toMatch(/#AfricanaArt #Africana$/);
   });

@@ -53,7 +53,9 @@ inhumane_terms: [escrav, negreiro, senzala, grilhão, grilhões, grilhao, grilho
 # the African museums are left out and nude sculpture stays with the museum-wording label below. Fails closed. 0 turns it off.
 # Calibrated on the Museu Afro Brasil: three nudes 0.83 to 0.99, everything else 0.70 or less, so 0.6 (it also refuses two clothed portraits at 0.66 and 0.70).
 nudity_image_threshold: 0.6
-nudity_image_sources: [mab, saam]
+nudity_image_sources: [mab, saam, nmaahc]
+# Person detector (the photograph rule, src/people.ts) on every pick from these sources, not only on records typed as photographs: an NMAAHC button, poster or flyer can carry a photo of a real person.
+person_check_sources: [nmaahc]
 nudity_image_classes: [other]   # paintings, drawings, prints. Not sculpture: on 80 random Museu Afro Brasil sculptures the check scored 25 (31%) over 0.6, so it would refuse a third of the pool for no gain
 
 # Sensitive media (owner, 2026-11-09: a Benin plaque of "three unclothed young men" went out unlabelled). Not a block: the post goes
@@ -97,6 +99,9 @@ low_awe_title_terms: ["serviteur funéraire", "serviteurs funéraires", "servite
 # Image check for a corpse-like or horror-prop look (owner 2026-11-12: "looks like a corpse"; it must pass the boar mask smb Yoruba "Maske", 3mzqwg7yed424, which scores 0.005). Local CLIP, fails open. 0.08 sits between the target
 # (0.10 full photo, 0.099 crop, 0.086 thumbnail) and the highest of 49 other posts (a scarab, 0.074). Tune on more examples; 0 turns it off.
 uncanny_image_threshold: 0.08
+# Owner 2026-12-16 ("lift the black power poster check"): Rostgaard's OSPAAAL poster, a roaring fanged mouth, scores 0.44 on the check above. Exempt from this check only; the person,
+# nudity and condition checks and every text rule still apply.
+uncanny_exempt_keys: ["nmaahc:5c/nmaahc_2012.46.17.1"]
 
 # Never post an object whose date text points entirely after this year (owner, 2026-10-14: 1956). Only 4-digit years are read:
 # the earliest one must be later than this. BCE dates, and dates that also name a century, are not judged.
@@ -105,6 +110,9 @@ latest_year: 1956
 # nearly all contemporary Afro-Brazilian art. Africa keeps the cutoff (the tourist-art reason for it is unchanged). To use a later year for the diaspora instead, remove
 # this line and raise latest_year, or ask for a per-region year.
 latest_year_exempt_regions: [diaspora]
+# Owner 2026-12-16 ("lets relax the cutoff date so african baskets get through"): the National Museum of African American History and Culture is exempt whatever the region; its
+# African-made pieces are baskets from 2010 and 2015. Other museums keep the 1956 cutoff for Africa. To exempt every source instead, raise latest_year.
+latest_year_exempt_sources: [nmaahc]
 # Same exemption for `modern_material_terms` (owner request 2026-12-16, American Art Museum highlights): that rule was written against plastic and synthetic cloth on traditional
 # African objects. On a 20th-century painting "acrylic on canvas" or "polyester resin" is the medium, and it would have refused most of the museum's highlighted works.
 modern_material_exempt_regions: [diaspora]

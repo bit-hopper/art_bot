@@ -6,7 +6,7 @@
 import { enabledAdapters } from "./adapters/index.js";
 import { loadDenylist, loadProfile, loadSourceWeights } from "./config.js";
 import { denyReason, sensitiveLabel } from "./denylist.js";
-import { conditionReason, metalCheckApplies, metalCorrosionReason, uncannyReason } from "./condition.js";
+import { conditionReason, metalCheckApplies, metalCorrosionReason, uncannyReason, uncannyThresholdFor } from "./condition.js";
 import { isPhotograph, photographPeopleReason } from "./people.js";
 import { nudityCheckApplies, nudityImageReason } from "./nudity.js";
 import { placeholderReason } from "./placeholder.js";
@@ -60,7 +60,7 @@ async function pickOne(): Promise<{ artwork: Artwork; image: PreparedImage } | n
     deny: (a) => denyReason(a, deny),
     prepare: async (a) => prepareImage(await downloadImage(a.imageUrl!, images)),
     // The pixel check for a blank or stand-in picture goes first: it needs no model and applies to every source.
-    checkImage: async (a, img) => (await placeholderReason(img, { onError: (e) => log({ event: "placeholder-check-failed", key: a.key, error: String(e instanceof Error ? e.message : e) }) })) ?? (isPhotograph(a, deny) ? await photographPeopleReason(img) : null) ?? (nudityCheckApplies(a, deny)
+    checkImage: async (a, img) => (await placeholderReason(img, { onError: (e) => log({ event: "placeholder-check-failed", key: a.key, error: String(e instanceof Error ? e.message : e) }) })) ?? (isPhotograph(a, deny) || (deny.person_check_sources ?? []).includes(a.source) ? await photographPeopleReason(img) : null) ?? (nudityCheckApplies(a, deny)
       ? await nudityImageReason(img, deny.nudity_image_threshold, undefined, { onError: (e) => log({ event: "nudity-check-failed", key: a.key, error: String(e instanceof Error ? e.message : e) }) })
       : null) ?? (await conditionReason(img, deny.condition_image_threshold, undefined, {
       failClosed: (deny.condition_fail_closed_sources ?? []).includes(a.source),
@@ -70,7 +70,7 @@ async function pickOne(): Promise<{ artwork: Artwork; image: PreparedImage } | n
           failClosed: (deny.condition_fail_closed_sources ?? []).includes(a.source),
           onError: (e) => log({ event: "condition-check-failed", key: a.key, error: String(e instanceof Error ? e.message : e) }),
         })
-      : null) ?? (await uncannyReason(img, deny.uncanny_image_threshold, undefined, {
+      : null) ?? (await uncannyReason(img, uncannyThresholdFor(a.key, deny), undefined, {
       onError: (e) => log({ event: "uncanny-check-failed", key: a.key, error: String(e instanceof Error ? e.message : e) }),
     })),
   });

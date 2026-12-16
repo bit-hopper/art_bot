@@ -205,6 +205,8 @@ export interface Denylist {
   metal_medium_terms?: string[];
   /** CLIP score (0 to 1) from which an image counts as uncanny (corpse-like, horror prop); unset or 0 turns the image check off. Fails open. */
   uncanny_image_threshold?: number;
+  /** Owner 2026-12-16: keys the uncanny image check does not apply to (a poster the owner wants posted though its fanged-mouth picture scores 0.44). The other image checks still run. */
+  uncanny_exempt_keys?: string[];
   /** Owner 2026-12-16: score (0 to 1) of the local NSFW image model from which a picture is refused; unset or 0 turns the check off. Fails closed. See src/nudity.ts. */
   nudity_image_threshold?: number;
   /** Sources the nudity image check runs on: the model does not see nude sculpture, so the African sources are left out. */
@@ -220,6 +222,10 @@ export interface Denylist {
   latest_year?: number;
   /** Owner 2026-12-16: region groups the `latest_year` cutoff does not apply to (the diaspora: contemporary Afro-Brazilian art is the point). */
   latest_year_exempt_regions?: string[];
+  /** Owner 2026-12-16: sources the `latest_year` cutoff does not apply to whatever the region (NMAAHC: its African-made baskets are 2010 and 2015). */
+  latest_year_exempt_sources?: string[];
+  /** Owner rule 2026-10-14 (no photograph with a real person) for sources whose records are not typed as photographs but can carry one (NMAAHC buttons and posters): the person detector runs on every pick. */
+  person_check_sources?: string[];
   /** Owner 2026-12-16: region groups the `modern_material_terms` rule does not apply to. It was written against plastic and synthetic cloth on traditional African objects; acrylic or polyester on a 20th-century American painting is just the medium. */
   modern_material_exempt_regions?: string[];
   /** Owner 2026-11-05: a work in a traditional medium by a living craft tradition (Edo brass from Benin City) is exempt from `latest_year`. */
