@@ -220,6 +220,8 @@ export interface Denylist {
   latest_year?: number;
   /** Owner 2026-12-16: region groups the `latest_year` cutoff does not apply to (the diaspora: contemporary Afro-Brazilian art is the point). */
   latest_year_exempt_regions?: string[];
+  /** Owner 2026-12-16: region groups the `modern_material_terms` rule does not apply to. It was written against plastic and synthetic cloth on traditional African objects; acrylic or polyester on a 20th-century American painting is just the medium. */
+  modern_material_exempt_regions?: string[];
   /** Owner 2026-11-05: a work in a traditional medium by a living craft tradition (Edo brass from Benin City) is exempt from `latest_year`. */
   latest_year_exempt?: { culture_terms: string[]; medium_terms: string[] };
 }

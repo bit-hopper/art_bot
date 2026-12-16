@@ -146,6 +146,25 @@ sources:
     colonial_2d_before: 1889
     # Owner 2026-12-16: "Ofício de negros" is fine (five unattributed watercolours, c. 1829: Black tradespeople at work). Exempt from the date rule by title; the artists and words above still apply.
     colonial_2d_exempt_terms: ["ofício de negros", "oficio de negros"]
+  saam:
+    enabled: true                  # owner 2026-12-16: "can we add african american artworks" (americanart.si.edu/art/highlights/african-american)
+    kind: api
+    rights_mode: attributed        # public-domain works are CC0 (posted as `open`); the rest carry no statement and are posted as `reserved` with that wording (licensing never blocks, owner 2026-10-08)
+    source_weight: 140             # about 47 rows of class `other` (weight 10, class boost 0.5, kept 1 time in 2 after the fetch): at 1 they would be 0.01% of draws. 140 is about 0.5% of posts; tune to taste
+    min_interval_ms: 1000          # <= 1 request per second (spec 7.3) to americanart.si.edu (robots.txt bars only /search/ and /collections/search/artwork/results/); about 20 page requests
+    highlight_url: "https://americanart.si.edu/art/highlights/african-american"
+    # The museum's search is barred to crawlers, so the highlights page is the list of works and artists. Its works are fetched one by one; for its artists the Smithsonian Open Access
+    # bulk copy (CC0, public, no key) adds every public-domain work, found by the first artist named. In-copyright works by those artists (Bearden, Lawrence, Ringgold...) are not
+    # in the bulk copy and are not reachable without the museum's search, so only the ones the page shows are in.
+    bulk_url: "https://smithsonian-open-access.s3.amazonaws.com/metadata/edan/saam"
+    shards: 256
+    bulk_interval_ms: 100
+    max_per_artist: 4              # owner 2026-12-16: less landscape-heavy (at 8, Bannister and Duncanson were half the pool). Bannister alone has 122 public-domain landscapes; works the page itself shows are exempt
+    # Owner 2026-12-16 (nothing that depicts or concerns enslavement, torture or violence to bodies): enslavement words are refused for every source (`inhumane_terms`); these are this source's own.
+    # Kara Walker's silhouettes are about slavery and the Civil War (the page's "Alabama Loyalists Greeting Federal Gun Boats"). Words are matched on title, description and the museum's subjects.
+    exclude_terms: [lynching, massacre, assassination, "civil war", "slave", "slavery", "middle passage", "chain gang", cadaver, corpse, "dead body"]
+    excluded_artists: [Kara Walker]
+    excluded_classifications: ["Media Arts"]   # Arthur Jafa's video: a still frame is not the work
   louvre:
     enabled: true                 # owner 2026-10-10; the index fills over several runs (probe_stride below), posts use what is indexed
     kind: scrape

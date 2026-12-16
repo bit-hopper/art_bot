@@ -43,7 +43,7 @@ export function denyReason(a: Artwork, deny: Denylist): string | null {
     const year = madeAfter(a.dateDisplay, deny.latest_year);
     if (year !== null) return `dated ${year}, after ${deny.latest_year}`;
   }
-  if (deny.modern_material_terms?.length) {
+  if (deny.modern_material_terms?.length && !(deny.modern_material_exempt_regions ?? []).includes(a.regionGroup)) {
     const term = deny.modern_material_terms.find((t) => matchesTerms([a.medium, a.title].filter(Boolean).join(" \n "), [t]));
     if (term) return `modern material "${term}"`;
   }

@@ -53,7 +53,7 @@ inhumane_terms: [escrav, negreiro, senzala, grilhão, grilhões, grilhao, grilho
 # the African museums are left out and nude sculpture stays with the museum-wording label below. Fails closed. 0 turns it off.
 # Calibrated on the Museu Afro Brasil: three nudes 0.83 to 0.99, everything else 0.70 or less, so 0.6 (it also refuses two clothed portraits at 0.66 and 0.70).
 nudity_image_threshold: 0.6
-nudity_image_sources: [mab]
+nudity_image_sources: [mab, saam]
 nudity_image_classes: [other]   # paintings, drawings, prints. Not sculpture: on 80 random Museu Afro Brasil sculptures the check scored 25 (31%) over 0.6, so it would refuse a third of the pool for no gain
 
 # Sensitive media (owner, 2026-11-09: a Benin plaque of "three unclothed young men" went out unlabelled). Not a block: the post goes
@@ -105,6 +105,9 @@ latest_year: 1956
 # nearly all contemporary Afro-Brazilian art. Africa keeps the cutoff (the tourist-art reason for it is unchanged). To use a later year for the diaspora instead, remove
 # this line and raise latest_year, or ask for a per-region year.
 latest_year_exempt_regions: [diaspora]
+# Same exemption for `modern_material_terms` (owner request 2026-12-16, American Art Museum highlights): that rule was written against plastic and synthetic cloth on traditional
+# African objects. On a 20th-century painting "acrylic on canvas" or "polyester resin" is the medium, and it would have refused most of the museum's highlighted works.
+modern_material_exempt_regions: [diaspora]
 # Owner 2026-11-05: the Edo brass casters of Benin City still work in the lost-wax tradition, and their new work (AIC 197666, a
 # leopard-head container made 2000-2008, a gift from the Oba of Benin) is exactly what the feed wants. Edo/Benin culture and a
 # brass or bronze medium skip the date rule above. The modern-material rule still applies to them.
@@ -113,4 +116,6 @@ latest_year_exempt: { culture_terms: [edo, ẹdo, benin], medium_terms: [brass, 
 # Manual overrides, e.g. "met:12345".
 #   met:564545 Min figurine (ithyphallic god, owner 2026-11-05); louvre:cl010374365 encrusted Osiris bronze (no wording or image rule catches it).
 #   mab:143445 "Iemanjá - Rainha do Mar" (Octávio Araújo), a reclining nude drawing the CLIP nudity check scores under 0.21 (owner 2026-12-16).
-blocked_keys: ["met:564545", "louvre:cl010374365", "mab:143445"]
+#   saam:113632 Nari Ward, "Swing" (a noose: the work is about lynching; the title does not say so, 2026-12-16).
+#   (Edmonia Lewis, "The Death of Cleopatra", saam:cc0/33878, was blocked as corpse-like and allowed again the same day: the owner says it is not a corpse.)
+blocked_keys: ["met:564545", "louvre:cl010374365", "mab:143445", "saam:113632"]

@@ -17,6 +17,7 @@ export const MUSEUMS: Record<string, string> = {
   nmafa: "Smithsonian National Museum of African Art",
   rmca: "Royal Museum for Central Africa",
   mab: "Museu Afro Brasil",
+  saam: "Smithsonian American Art Museum",
 };
 
 const segmenter = new Intl.Segmenter(undefined, { granularity: "grapheme" });
