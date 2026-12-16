@@ -2,8 +2,8 @@ import { classWeight, matchesTerms } from "../classify.js";
 import { loadDenylist, loadProfile, loadSourceConfig, type FilterProfile, type SourceConfig } from "../config.js";
 import { HttpClient, HttpError } from "../http.js";
 import { decodeEntities, htmlToText } from "../text.js";
-import type { Artwork, IndexRow, MuseumAdapter, ObjectClass } from "../types.js";
-import { classifyRecord, indexMedium, nonEmpty, scoreFor } from "./common.js";
+import type { Artwork, IndexRow, MuseumAdapter, ObjectClass, RegionGroup } from "../types.js";
+import { classifyRecord, indexMedium, nonEmpty, regionGroupFromPlace, scoreFor } from "./common.js";
 import { artistInList, subjectMatches } from "./mab.js";
 import { spread } from "./saam.js";
 
@@ -14,7 +14,8 @@ import { spread } from "./saam.js";
  *  1. the partner's own pages (its collection page, its partner page): the first ~20-26 assets, with title and creator;
  *  2. the stories linked from them (`/story/ID`): each lists its assets with title, date, creators and the partner that holds them.
  * Only assets of the configured partner are kept. The asset's own page (title, creator, type, medium, dimensions, place, picture) is read at post time.
- * Every row is `diaspora`: the configured partners are in the Americas.
+ * Every row is `diaspora` (the partners are in the Americas), except a partner marked `africa`, whose work is made in Africa (owner 2026-12-16: the Timbuktu
+ * manuscripts of SAVAMA-DCI) and posts as African, with the African tags.
  */
 export const SITE = "https://artsandculture.google.com";
 
@@ -35,6 +36,18 @@ export interface GacPartner {
   afro_artists?: string[];
   /** Creators whose work is never posted (the partner's own archive and logos). */
   excluded_artists?: string[];
+  /** The partner's work is made in Africa (its `country`): it is posted as African, not as diaspora. */
+  africa?: boolean;
+  /** Records with no named maker are works (manuscripts are anonymous or unrecorded); for the others a record with no maker is a building, a park or a view. */
+  anonymous_ok?: boolean;
+  /** Only titles matching this pattern (case ignored) are works; the partner's page also holds photographs of the building, of conservation work, maps and animation stills. */
+  title_pattern?: string;
+  /** Title words that keep a record out even when `title_pattern` matches (classifier token rules). */
+  exclude_title_terms?: string[];
+  /** The type given to a record that states neither type nor medium (the partner holds only this kind of object). */
+  default_type?: string;
+  /** A shelfmark title ("MS 03844 P002 MH") is posted as "<label> MS 3844, page 2". */
+  shelfmark_label?: string;
 }
 
 export interface GacSourceConfig extends SourceConfig {
@@ -70,8 +83,8 @@ export interface GacEntry {
 const STR = String.raw`"((?:[^"\\]|\\.)*)"`;
 /** A partner or collection page: `["gac.oi","Title","Creator","//lh3...","/asset/slug/ID"`. */
 const LISTED = new RegExp(String.raw`\["gac\.oi",${STR},${STR},"//lh3[^"]*","/asset/[^"/]+/([^"]+)"`, "g");
-/** A story: `["Title","1983",[["Creator"],["Creator"]],["Partner name","/partner/slug"],"/asset/slug/ID"`. */
-const STORIED = new RegExp(String.raw`\[${STR},(?:${STR}|null),\[((?:\[(?:${STR}(?:,|(?=\])))*\](?:,|(?=\])))*)\],\[${STR},"/partner/([^"]+)"\],"/asset/[^"/]+/([^"]+)"`, "g");
+/** A story: `["Title","1983",[["Creator"],["Creator"]],["Partner name","/partner/slug"],"/asset/slug/ID"`; date and creators are `null` for a manuscript page. */
+const STORIED = new RegExp(String.raw`\[${STR},(?:${STR}|null),(?:\[((?:\[(?:${STR}(?:,|(?=\])))*\](?:,|(?=\])))*)\]|null),\[${STR},"/partner/([^"]+)"\],"/asset/[^"/]+/([^"]+)"`, "g");
 
 const unescape = (s: string | undefined): string | null => {
   if (s == null) return null;
@@ -201,35 +214,62 @@ export function partnerOf(cfg: Pick<GacSourceConfig, "partners">, slug: string |
   return cfg.partners.find((p) => p.slug === slug);
 }
 
+const SHELFMARK = /^MS\s*0*(\d+)\s+P0*(\d+)(?:-0*(\d+))?\s+MH$/i;
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/**
+ * "MS 03844 P002 MH" is a library shelfmark, not a title: "Timbuktu manuscript MS 3844, page 2" (pages 12-13 for a double page). Other titles lose the partner's
+ * picture number ("IMAGE 22-2 Manuscrit astrologique") and its own name as a suffix ("Manuscrit d'astronomie, SAVAMA-DCI").
+ */
+export function readableTitle(title: string | null, partner: GacPartner): string | null {
+  if (!title || !partner.shelfmark_label) return title;
+  const m = SHELFMARK.exec(title.trim());
+  if (m) return `${partner.shelfmark_label} MS ${m[1]}, ${m[3] ? "pages" : "page"} ${m[2]}${m[3] ? `-${m[3]}` : ""}`;
+  return title.replace(/^IMAGE\s+\d+-\d+\s+/i, "").replace(new RegExp(`,\\s*${escapeRe(partner.name)}$`, "i"), "").trim() || title;
+}
+
+/** Whether a title is one of the partner's works (see `title_pattern` and `exclude_title_terms`); every title is when the partner sets neither. */
+export function titleIsWork(title: string | null, partner: GacPartner): boolean {
+  if (partner.title_pattern && !(title && new RegExp(partner.title_pattern, "i").test(title))) return false;
+  return !(title && partner.exclude_title_terms && matchesTerms(title, partner.exclude_title_terms));
+}
+
+const regionOf = (partner: GacPartner): RegionGroup => (partner.africa ? regionGroupFromPlace(partner.country) : "diaspora");
+
+/** Smaller than this the picture is a thumbnail (a 149 x 200 scan of a manuscript page): it would post as a blur. */
+const MIN_LONG_EDGE = 500;
+
 // --- records ------------------------------------------------------------------------------------------------------------------
 
 export function normaliseGac(f: GacFields, partner: GacPartner, profile: FilterProfile, rules: GacRules): Artwork {
-  const cls = classOf(f.type, f.medium, f.title, profile);
-  const text = [f.title, f.description, f.type].filter(Boolean).join(" \n ");
+  const type = f.type ?? (f.medium ? null : (partner.default_type ?? null));
+  const cls = classOf(type, f.medium, f.title, profile);
+  const text = [f.title, f.description, type].filter(Boolean).join(" \n ");
   const place = f.places[0] ?? null;
   const blocked =
     !f.imageUrl ||
     f.partnerSlug !== partner.slug || // an asset the partner's page showed that another partner holds
     cls === "archive" ||
-    f.creators.length === 0 || // no maker: a building, a park, a view of the museum, not an artwork
-    (!f.type && !f.medium) || // nothing says it is a painting and not a photograph (Museum of Modern Art of Bahia: untyped photographs of people)
+    (f.longEdge != null && f.longEdge < MIN_LONG_EDGE) ||
+    (f.creators.length === 0 && !partner.anonymous_ok) || // no maker: a building, a park, a view of the museum, not an artwork
+    (!f.type && !f.medium && !partner.default_type) || // nothing says it is a painting and not a photograph (Museum of Modern Art of Bahia: untyped photographs of people)
+    !titleIsWork(f.title, partner) ||
     matchesTerms(text, rules.excludeTerms) ||
-    NOT_A_WORK.test([f.type, f.title].filter(Boolean).join(" ")) ||
+    NOT_A_WORK.test([type, f.title].filter(Boolean).join(" ")) ||
     f.places.some((p) => matchesTerms(p, rules.foreignPlaces)) ||
     isExcludedCreator(f.creators, partner) ||
-    !passesAfroGate([f.title, f.description, f.type, ...f.creators], f.creators, partner, rules);
+    !passesAfroGate([f.title, f.description, type, ...f.creators], f.creators, partner, rules);
   return {
     key: `gac:${f.id}`,
     source: "gac",
     sourceObjectId: f.id,
     accessionNumber: null,
-    title: f.title,
-    objectType: f.type,
+    title: readableTitle(f.title, partner),
+    objectType: type,
     objectClass: cls,
     culture: null,
     country: place && !/,/.test(place) && place.length < 40 ? place : partner.country,
     region: null,
-    regionGroup: "diaspora",
+    regionGroup: regionOf(partner),
     dateDisplay: f.date,
     medium: f.medium,
     dimensions: f.dimensions,
@@ -250,14 +290,14 @@ export function normaliseGac(f: GacFields, partner: GacPartner, profile: FilterP
 
 /** The index row for a listed asset, judged on what the listing gives (title, creators); the asset's page is judged again at post time. */
 export function indexRowOf(e: GacEntry, partner: GacPartner, profile: FilterProfile, rules: GacRules): IndexRow | null {
-  if (!e.title || e.creators.length === 0) return null;
+  if (!e.title || (e.creators.length === 0 && !partner.anonymous_ok) || !titleIsWork(e.title, partner)) return null;
   if (matchesTerms(e.title, rules.excludeTerms) || NOT_A_WORK.test(e.title) || isExcludedCreator(e.creators, partner)) return null;
   if (!passesAfroGate([e.title, ...e.creators], e.creators, partner, rules)) return null;
   const cls = classifyRecord(null, e.title, profile);
   const weight = classWeight(cls, profile);
   if (weight <= 0) return null;
   return {
-    key: `gac:${e.id}`, source: "gac", sourceObjectId: e.id, objectClass: cls, regionGroup: "diaspora", culture: null,
+    key: `gac:${e.id}`, source: "gac", sourceObjectId: e.id, objectClass: cls, regionGroup: regionOf(partner), culture: null,
     medium: indexMedium(null), score: scoreFor(weight),
   };
 }

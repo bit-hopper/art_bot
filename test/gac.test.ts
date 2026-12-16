@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
-import { classOf, GacAdapter, indexRowOf, normaliseGac, parseAssetPage, parseEntries, parseStoryLinks, seriesKey, type GacRules, type GacSourceConfig } from "../src/adapters/gac.js";
+import { classOf, GacAdapter, indexRowOf, normaliseGac, parseAssetPage, parseEntries, parseStoryLinks, readableTitle, seriesKey, titleIsWork, type GacRules, type GacSourceConfig } from "../src/adapters/gac.js";
 import { denyReason } from "../src/denylist.js";
 import { loadDenylist, loadProfile, loadSourceConfig } from "../src/config.js";
 import { HttpClient } from "../src/http.js";
@@ -159,5 +159,53 @@ describe("gac adapter", () => {
     const a = new GacAdapter(oneHaiti, profile, http({ "/asset/x/eAGyoYBHfW85wg": read("asset-obin.html"), "/asset/x/lgGaDJocPUAesQ": read("asset-valentim.html") }), []);
     expect((await a.fetchArtwork("eAGyoYBHfW85wg")).rightsStatus).toBe("reserved");
     expect((await a.fetchArtwork("lgGaDJocPUAesQ")).rightsStatus).toBe("blocked"); // MAM Bahia is not in this config
+  });
+});
+
+describe("gac Timbuktu manuscripts (SAVAMA-DCI)", () => {
+  const savama = cfg.partners.find((p) => p.slug === "savama-dci")!;
+  const ms = (name: string) => parseAssetPage(read(`asset-${name}.html`), cfg.image_size)!;
+
+  it("reads a story's assets whose date and creators are null", () => {
+    const entries = parseEntries(read("story-savama.html"));
+    expect(entries).toHaveLength(7); // the repeated page counts once
+    expect(entries[0]).toMatchObject({ id: "gQHGIuuHmz9OtA", title: "MS 05839 P012-013 MH", creators: [], date: null, partner: "savama-dci" });
+    expect(entries.find((e) => e.id === "qAEK-mE70kHolQ")?.creators).toHaveLength(1);
+  });
+
+  it("indexes the manuscript pages and drops the photographs and animation stills of the same partner", () => {
+    const keys = parseEntries(read("story-savama.html")).filter((e) => e.partner === "savama-dci").map((e) => [e.title, indexRowOf(e, savama, profile, rules)] as const);
+    const kept = keys.filter(([, r]) => r).map(([t]) => t);
+    expect(kept).toEqual(["MS 05839 P012-013 MH", "MS 36186 P042 MH", "Quran manuscript close up"]); // the Kashf has no "manuscript" in its title: out by design
+    expect(indexRowOf(parseEntries(read("story-savama.html"))[0]!, savama, profile, rules)).toMatchObject({ regionGroup: "sub-saharan", objectClass: "other" });
+  });
+
+  it("posts a manuscript page as African, anonymous, with a readable title, no type needed", () => {
+    const a = normaliseGac(ms("ms-page"), savama, profile, rules);
+    expect(a).toMatchObject({ key: "gac:ggFU06g2LV0wxw", title: "Timbuktu manuscript MS 3844, page 2", objectType: "Manuscript page", regionGroup: "sub-saharan", country: "Mali", rightsStatus: "reserved", creditLine: null });
+    expect(hashtagsFor(a)).toBe("#AfricanaArt #Africana");
+    expect(renderRoot(a, "bluesky")).toContain("SAVAMA-DCI (Google Arts & Culture)");
+  });
+
+  it("turns shelfmarks and the partner's own labels into readable titles, and leaves other partners' titles alone", () => {
+    expect(readableTitle("MS 05839 P012-013 MH", savama)).toBe("Timbuktu manuscript MS 5839, pages 12-13");
+    expect(readableTitle("IMAGE 22-2 Manuscrit astrologique signes du zodiaque (2)", savama)).toBe("Manuscrit astrologique signes du zodiaque (2)");
+    expect(readableTitle("Manuscrit d'astronomie, SAVAMA-DCI", savama)).toBe("Manuscrit d'astronomie");
+    expect(readableTitle("MS 05839 P012-013 MH", haiti)).toBe("MS 05839 P012-013 MH");
+  });
+
+  it("keeps the Heinrich Barth portrait and the two catalogue-form pages out, by key and by title (owner 2026-12-16)", () => {
+    for (const key of ["gac:PwHtBdU6vmZ_9Q", "gac:EgH6AILp6pb0EQ", "gac:9AEf_93O9XWo5w"]) {
+      expect(deny.blocked_keys).toContain(key);
+      expect(denyReason({ ...normaliseGac(ms("ms-page"), savama, profile, rules), key }, deny)).toMatch(/manual override/);
+    }
+    expect(titleIsWork("IMAGE 31-4 Portrait ds Heinrich Barth", savama)).toBe(false);
+    expect(titleIsWork("Silk Garments in the Assemblies of Al-aḥmadiya Al Qudusiya", savama)).toBe(false);
+  });
+
+  it("refuses a thumbnail picture and a photograph of the evacuation, and keeps the no-maker rule for the other partners", () => {
+    expect(normaliseGac(ms("ms-thumb"), savama, profile, rules).rightsStatus).toBe("blocked"); // 149 x 200 px
+    expect(normaliseGac(ms("ms-photo"), savama, profile, rules).rightsStatus).toBe("blocked");
+    expect(normaliseGac({ ...ms("ms-page"), partnerSlug: "le-centre-d-art-haiti" }, haiti, profile, rules).rightsStatus).toBe("blocked"); // no maker, no type
   });
 });

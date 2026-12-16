@@ -125,6 +125,9 @@ latest_year_exempt: { culture_terms: [edo, ẹdo, benin], medium_terms: [brass, 
 #   met:564545 Min figurine (ithyphallic god, owner 2026-11-05); louvre:cl010374365 encrusted Osiris bronze (no wording or image rule catches it).
 #   mab:143445 "Iemanjá - Rainha do Mar" (Octávio Araújo), a reclining nude drawing the CLIP nudity check scores under 0.21 (owner 2026-12-16).
 #   gac:1QGdrYjyQpdrKQ Franck Louissaint, "Washerwomen": a photorealistic painting of two real women at a river; the owner says it shows real people (2026-12-17).
+#   gac:PwHtBdU6vmZ_9Q "IMAGE 31-4 Portrait ds Heinrich Barth" (SAVAMA-DCI): a portrait of a real person (owner 2026-12-16).
+#   gac:EgH6AILp6pb0EQ "Silk Garments in the Assemblies of Al-aḥmadiya Al Qudusiya" and gac:9AEf_93O9XWo5w "Part eight of Explanation by Al-Qisṭalān...": the picture is SAVAMA's photographed
+#   catalogue form ("Dossier du Manuscrits"), a blank form, not a manuscript page (owner 2026-12-16).
 #   saam:113632 Nari Ward, "Swing" (a noose: the work is about lynching; the title does not say so, 2026-12-16).
 #   (Edmonia Lewis, "The Death of Cleopatra", saam:cc0/33878, was blocked as corpse-like and allowed again the same day: the owner says it is not a corpse.)
-blocked_keys: ["met:564545", "louvre:cl010374365", "mab:143445", "saam:113632", "gac:1QGdrYjyQpdrKQ"]
+blocked_keys: ["met:564545", "louvre:cl010374365", "mab:143445", "saam:113632", "gac:1QGdrYjyQpdrKQ", "gac:PwHtBdU6vmZ_9Q", "gac:EgH6AILp6pb0EQ", "gac:9AEf_93O9XWo5w"]

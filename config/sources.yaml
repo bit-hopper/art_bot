@@ -211,6 +211,21 @@ sources:
         max_stories: 30
         afro_gate: false           # my reading: Haitian art by Haitian artists is the diaspora by origin (the museum is the heart of Haitian painting), so no word is needed; set true to apply the gate
         excluded_artists: ["Archives du Centre d'Art"]   # the Centre's own archive: logos and photographs of the building and of people
+      # Owner 2026-12-16: "the Timbuktu manuscripts" (artsandculture.google.com/project/timbuktu-manuscripts, whose project page is only site-wide discovery; the
+      # manuscripts are SAVAMA-DCI's). Made in Mali, so African, not diaspora. The partner page and its 5 stories reach ~20 manuscript pages (2026-12-16); the rest
+      # of its ~31 listed assets are photographs of conservation and evacuation, maps, engravings and "B-reel animation" stills, kept out by title.
+      - slug: savama-dci
+        name: SAVAMA-DCI
+        country: Mali
+        pages: ["/partner/savama-dci"]
+        max_stories: 10
+        afro_gate: false
+        africa: true               # posts as African (#AfricanaArt #Africana), not as diaspora
+        anonymous_ok: true         # manuscripts name no maker (one in 20 does)
+        default_type: Manuscript page    # the records state neither type nor medium
+        shelfmark_label: Timbuktu manuscript   # "MS 03844 P002 MH" is posted as "Timbuktu manuscript MS 3844, page 2"
+        title_pattern: "^MS \\d+ P\\d|manuscri|quran|qur'an|astronom|astrolog"
+        exclude_title_terms: [animation, evacuation, conservation, scanning, handling, retrieving, ashes, destruction, numérisation, numerisation, malles, déménagement, portrait, dossier]   # portrait: a real person (owner 2026-12-16)
   louvre:
     enabled: true                 # owner 2026-10-10; the index fills over several runs (probe_stride below), posts use what is indexed
     kind: scrape
