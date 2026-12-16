@@ -71,7 +71,7 @@
 {"key":"nmafa:a7/nmafa_2003-6-1","source":"nmafa","sourceObjectId":"a7/nmafa_2003-6-1","objectClass":"other","regionGroup":"sub-saharan","culture":"Ethiopian Orthodox","medium":"Distemper and gesso on wood","score":10}
 {"key":"nmafa:ab/nmafa_2004-7-12","source":"nmafa","sourceObjectId":"ab/nmafa_2004-7-12","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Ethiopian Orthodox","medium":"Iron","score":90}
 {"key":"nmafa:ac/nmafa_96-28-1","source":"nmafa","sourceObjectId":"ac/nmafa_96-28-1","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Kongo artist","medium":"Ivory","score":90}
-{"key":"nmafa:ac/nmafa_89-13-16","source":"nmafa","sourceObjectId":"ac/nmafa_89-13-16","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Undetermined artist","medium":"Ceramic","score":60}
+{"key":"nmafa:ac/nmafa_89-13-16","source":"nmafa","sourceObjectId":"ac/nmafa_89-13-16","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Undetermined artist","medium":"Ceramic","decorated":true,"score":60}
 {"key":"nmafa:ac/nmafa_2005-6-9","source":"nmafa","sourceObjectId":"ac/nmafa_2005-6-9","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Temne artist","medium":"Ivory, metal","score":90}
 {"key":"nmafa:af/nmafa_91-19-1","source":"nmafa","sourceObjectId":"af/nmafa_91-19-1","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Luba artist","medium":"Wood, copper, iron","score":90}
 {"key":"nmafa:af/nmafa_89-8-21","source":"nmafa","sourceObjectId":"af/nmafa_89-8-21","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Undetermined artist","medium":"Wood, white metal, iron","score":90}
@@ -101,7 +101,7 @@
 {"key":"nmafa:e9/nmafa_96-42-1.1","source":"nmafa","sourceObjectId":"e9/nmafa_96-42-1.1","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Akan artist","medium":"Copper alloy","score":90}
 {"key":"nmafa:e9/nmafa_98-3-2","source":"nmafa","sourceObjectId":"e9/nmafa_98-3-2","objectClass":"other","regionGroup":"sub-saharan","culture":"Ethiopian Orthodox","medium":"Distemper, gesso and cloth on wood","score":10}
 {"key":"nmafa:ed/nmafa_85-1-4","source":"nmafa","sourceObjectId":"ed/nmafa_85-1-4","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Akan artist","medium":"Ceramic","score":90}
-{"key":"nmafa:ed/nmafa_89-13-27","source":"nmafa","sourceObjectId":"ed/nmafa_89-13-27","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Inland Niger Delta Style","medium":"Ceramic, slip","score":60}
+{"key":"nmafa:ed/nmafa_89-13-27","source":"nmafa","sourceObjectId":"ed/nmafa_89-13-27","objectClass":"pottery","regionGroup":"sub-saharan","culture":"Inland Niger Delta Style","medium":"Ceramic, slip","decorated":true,"score":60}
 {"key":"nmafa:f1/nmafa_2002-10-35","source":"nmafa","sourceObjectId":"f1/nmafa_2002-10-35","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Undetermined artist","medium":"Copper alloy","score":90}
 {"key":"nmafa:f1/nmafa_85-1-3","source":"nmafa","sourceObjectId":"f1/nmafa_85-1-3","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Nomoli Style","medium":"Steatite","score":90}
 {"key":"nmafa:f2/nmafa_2002-10-3","source":"nmafa","sourceObjectId":"f2/nmafa_2002-10-3","objectClass":"sculpture","regionGroup":"sub-saharan","culture":"Luba artist","medium":"Copper alloy","score":90}
