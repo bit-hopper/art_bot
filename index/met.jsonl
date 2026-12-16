@@ -6007,13 +6007,13 @@
 {"key":"met:552051","source":"met","sourceObjectId":"552051","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:552052","source":"met","sourceObjectId":"552052","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:552053","source":"met","sourceObjectId":"552053","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
-{"key":"met:552054","source":"met","sourceObjectId":"552054","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
+{"key":"met:552054","source":"met","sourceObjectId":"552054","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","kind":"jewelry","score":40}
 {"key":"met:552055","source":"met","sourceObjectId":"552055","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:552056","source":"met","sourceObjectId":"552056","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:552057","source":"met","sourceObjectId":"552057","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:552058","source":"met","sourceObjectId":"552058","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
-{"key":"met:552059","source":"met","sourceObjectId":"552059","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glass","score":60}
-{"key":"met:552060","source":"met","sourceObjectId":"552060","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:552059","source":"met","sourceObjectId":"552059","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glass","decorated":true,"score":60}
+{"key":"met:552060","source":"met","sourceObjectId":"552060","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:552061","source":"met","sourceObjectId":"552061","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Ivory or bone","score":40}
 {"key":"met:552062","source":"met","sourceObjectId":"552062","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
 {"key":"met:552063","source":"met","sourceObjectId":"552063","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
@@ -6032,39 +6032,39 @@
 {"key":"met:552078","source":"met","sourceObjectId":"552078","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite","score":40}
 {"key":"met:552081","source":"met","sourceObjectId":"552081","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"basalt","score":40}
 {"key":"met:552082","source":"met","sourceObjectId":"552082","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"chalcedony","score":40}
-{"key":"met:552083","source":"met","sourceObjectId":"552083","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552084","source":"met","sourceObjectId":"552084","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552085","source":"met","sourceObjectId":"552085","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552086","source":"met","sourceObjectId":"552086","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552087","source":"met","sourceObjectId":"552087","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552088","source":"met","sourceObjectId":"552088","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552089","source":"met","sourceObjectId":"552089","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552090","source":"met","sourceObjectId":"552090","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552091","source":"met","sourceObjectId":"552091","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552094","source":"met","sourceObjectId":"552094","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
+{"key":"met:552083","source":"met","sourceObjectId":"552083","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552084","source":"met","sourceObjectId":"552084","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552085","source":"met","sourceObjectId":"552085","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552086","source":"met","sourceObjectId":"552086","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552087","source":"met","sourceObjectId":"552087","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552088","source":"met","sourceObjectId":"552088","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552089","source":"met","sourceObjectId":"552089","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552090","source":"met","sourceObjectId":"552090","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552091","source":"met","sourceObjectId":"552091","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552094","source":"met","sourceObjectId":"552094","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
 {"key":"met:552096","source":"met","sourceObjectId":"552096","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Dyed and unyed linen, animal remains, mummfication materials","score":10}
 {"key":"met:552097","source":"met","sourceObjectId":"552097","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Dyed and undyed linen, animal remains, mummification materials","score":10}
-{"key":"met:552098","source":"met","sourceObjectId":"552098","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
+{"key":"met:552098","source":"met","sourceObjectId":"552098","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
 {"key":"met:552099","source":"met","sourceObjectId":"552099","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Dyed linen, animal remains, mummification materials","score":10}
-{"key":"met:552100","source":"met","sourceObjectId":"552100","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552101","source":"met","sourceObjectId":"552101","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552102","source":"met","sourceObjectId":"552102","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
+{"key":"met:552100","source":"met","sourceObjectId":"552100","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552101","source":"met","sourceObjectId":"552101","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552102","source":"met","sourceObjectId":"552102","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
 {"key":"met:552103","source":"met","sourceObjectId":"552103","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552104","source":"met","sourceObjectId":"552104","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552105","source":"met","sourceObjectId":"552105","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552107","source":"met","sourceObjectId":"552107","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552108","source":"met","sourceObjectId":"552108","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
+{"key":"met:552108","source":"met","sourceObjectId":"552108","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
 {"key":"met:552110","source":"met","sourceObjectId":"552110","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552111","source":"met","sourceObjectId":"552111","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552113","source":"met","sourceObjectId":"552113","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552114","source":"met","sourceObjectId":"552114","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552115","source":"met","sourceObjectId":"552115","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552119","source":"met","sourceObjectId":"552119","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552120","source":"met","sourceObjectId":"552120","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552121","source":"met","sourceObjectId":"552121","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pearls","score":40}
+{"key":"met:552114","source":"met","sourceObjectId":"552114","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552115","source":"met","sourceObjectId":"552115","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552119","source":"met","sourceObjectId":"552119","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552120","source":"met","sourceObjectId":"552120","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:552121","source":"met","sourceObjectId":"552121","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pearls","kind":"jewelry","score":40}
 {"key":"met:552122","source":"met","sourceObjectId":"552122","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"glass, gold foil","score":40}
 {"key":"met:552123","source":"met","sourceObjectId":"552123","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gilt glass","score":40}
-{"key":"met:552124","source":"met","sourceObjectId":"552124","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
+{"key":"met:552124","source":"met","sourceObjectId":"552124","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
 {"key":"met:552125","source":"met","sourceObjectId":"552125","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass, gold foil","score":40}
 {"key":"met:552127","source":"met","sourceObjectId":"552127","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gilded glass","score":40}
 {"key":"met:552128","source":"met","sourceObjectId":"552128","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass, gold foil","score":40}
@@ -6073,15 +6073,15 @@
 {"key":"met:552131","source":"met","sourceObjectId":"552131","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552132","source":"met","sourceObjectId":"552132","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552133","source":"met","sourceObjectId":"552133","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552134","source":"met","sourceObjectId":"552134","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
+{"key":"met:552134","source":"met","sourceObjectId":"552134","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
 {"key":"met:552135","source":"met","sourceObjectId":"552135","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552136","source":"met","sourceObjectId":"552136","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552137","source":"met","sourceObjectId":"552137","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552138","source":"met","sourceObjectId":"552138","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:552138","source":"met","sourceObjectId":"552138","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
 {"key":"met:552139","source":"met","sourceObjectId":"552139","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552140","source":"met","sourceObjectId":"552140","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552141","source":"met","sourceObjectId":"552141","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:552142","source":"met","sourceObjectId":"552142","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
+{"key":"met:552142","source":"met","sourceObjectId":"552142","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
 {"key":"met:552143","source":"met","sourceObjectId":"552143","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Flint","score":10}
 {"key":"met:552144","source":"met","sourceObjectId":"552144","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Flint","score":10}
 {"key":"met:552145","source":"met","sourceObjectId":"552145","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Flint","score":10}
@@ -6100,16 +6100,16 @@
 {"key":"met:552165","source":"met","sourceObjectId":"552165","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Flint","score":10}
 {"key":"met:552167","source":"met","sourceObjectId":"552167","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Flint","score":40}
 {"key":"met:552170","source":"met","sourceObjectId":"552170","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Flint","score":40}
-{"key":"met:552172","source":"met","sourceObjectId":"552172","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:552173","source":"met","sourceObjectId":"552173","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:552174","source":"met","sourceObjectId":"552174","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:552172","source":"met","sourceObjectId":"552172","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:552173","source":"met","sourceObjectId":"552173","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:552174","source":"met","sourceObjectId":"552174","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:552175","source":"met","sourceObjectId":"552175","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552176","source":"met","sourceObjectId":"552176","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552178","source":"met","sourceObjectId":"552178","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery, chalk","score":10}
-{"key":"met:552179","source":"met","sourceObjectId":"552179","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:552179","source":"met","sourceObjectId":"552179","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:552180","source":"met","sourceObjectId":"552180","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552181","source":"met","sourceObjectId":"552181","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:552182","source":"met","sourceObjectId":"552182","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum","score":40}
+{"key":"met:552182","source":"met","sourceObjectId":"552182","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum","kind":"jewelry","score":40}
 {"key":"met:552183","source":"met","sourceObjectId":"552183","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery","score":10}
 {"key":"met:552184","source":"met","sourceObjectId":"552184","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum, plaster","score":40}
 {"key":"met:552185","source":"met","sourceObjectId":"552185","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
@@ -6118,12 +6118,12 @@
 {"key":"met:552188","source":"met","sourceObjectId":"552188","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli","score":40}
 {"key":"met:552189","source":"met","sourceObjectId":"552189","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552190","source":"met","sourceObjectId":"552190","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:552191","source":"met","sourceObjectId":"552191","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:552192","source":"met","sourceObjectId":"552192","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:552191","source":"met","sourceObjectId":"552191","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:552192","source":"met","sourceObjectId":"552192","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:552193","source":"met","sourceObjectId":"552193","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:552194","source":"met","sourceObjectId":"552194","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum","score":40}
-{"key":"met:552197","source":"met","sourceObjectId":"552197","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum, carnelian, lapis lazuli, turquoise","score":40}
-{"key":"met:552199","source":"met","sourceObjectId":"552199","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum, carnelian, lapis lazuli, faience","score":40}
+{"key":"met:552194","source":"met","sourceObjectId":"552194","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum","kind":"jewelry","score":40}
+{"key":"met:552197","source":"met","sourceObjectId":"552197","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum, carnelian, lapis lazuli, turquoise","kind":"jewelry","score":40}
+{"key":"met:552199","source":"met","sourceObjectId":"552199","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum, carnelian, lapis lazuli, faience","kind":"jewelry","score":40}
 {"key":"met:552202","source":"met","sourceObjectId":"552202","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Limestone (pink)","score":40}
 {"key":"met:552207","source":"met","sourceObjectId":"552207","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Brown jasper","score":40}
 {"key":"met:552209","source":"met","sourceObjectId":"552209","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Amethyst","score":40}
@@ -6135,7 +6135,7 @@
 {"key":"met:552223","source":"met","sourceObjectId":"552223","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:552226","source":"met","sourceObjectId":"552226","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
 {"key":"met:552227","source":"met","sourceObjectId":"552227","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue Glass","score":40}
-{"key":"met:552232","source":"met","sourceObjectId":"552232","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, leather thong, hair (?)","score":40}
+{"key":"met:552232","source":"met","sourceObjectId":"552232","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, leather thong, hair (?)","kind":"jewelry","score":40}
 {"key":"met:552233","source":"met","sourceObjectId":"552233","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"limestone, paint","score":90}
 {"key":"met:552234","source":"met","sourceObjectId":"552234","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
 {"key":"met:552235","source":"met","sourceObjectId":"552235","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Granite","score":90}
@@ -6152,25 +6152,25 @@
 {"key":"met:552247","source":"met","sourceObjectId":"552247","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Linen, stucco, paint","score":10}
 {"key":"met:552248","source":"met","sourceObjectId":"552248","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Linen, stucco, paint","score":10}
 {"key":"met:552265","source":"met","sourceObjectId":"552265","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stone","score":10}
-{"key":"met:552291","source":"met","sourceObjectId":"552291","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:552291","source":"met","sourceObjectId":"552291","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:552293","source":"met","sourceObjectId":"552293","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, linen, animal remains, mummification materials","score":60}
 {"key":"met:552294","source":"met","sourceObjectId":"552294","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:552295","source":"met","sourceObjectId":"552295","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:552296","source":"met","sourceObjectId":"552296","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:552295","source":"met","sourceObjectId":"552295","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:552296","source":"met","sourceObjectId":"552296","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:552297","source":"met","sourceObjectId":"552297","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:552298","source":"met","sourceObjectId":"552298","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:552299","source":"met","sourceObjectId":"552299","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:552298","source":"met","sourceObjectId":"552298","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:552299","source":"met","sourceObjectId":"552299","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:552300","source":"met","sourceObjectId":"552300","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:552301","source":"met","sourceObjectId":"552301","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:552302","source":"met","sourceObjectId":"552302","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:552301","source":"met","sourceObjectId":"552301","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:552302","source":"met","sourceObjectId":"552302","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:552303","source":"met","sourceObjectId":"552303","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552304","source":"met","sourceObjectId":"552304","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552305","source":"met","sourceObjectId":"552305","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:552306","source":"met","sourceObjectId":"552306","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:552306","source":"met","sourceObjectId":"552306","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:552307","source":"met","sourceObjectId":"552307","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552308","source":"met","sourceObjectId":"552308","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552309","source":"met","sourceObjectId":"552309","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:552310","source":"met","sourceObjectId":"552310","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:552310","source":"met","sourceObjectId":"552310","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:552311","source":"met","sourceObjectId":"552311","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552312","source":"met","sourceObjectId":"552312","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552313","source":"met","sourceObjectId":"552313","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
@@ -6178,7 +6178,7 @@
 {"key":"met:552315","source":"met","sourceObjectId":"552315","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":30}
 {"key":"met:552316","source":"met","sourceObjectId":"552316","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":60}
 {"key":"met:552317","source":"met","sourceObjectId":"552317","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver, travertine (Egyptian alabaster), gold","score":40}
-{"key":"met:552318","source":"met","sourceObjectId":"552318","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lead","score":40}
+{"key":"met:552318","source":"met","sourceObjectId":"552318","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lead","kind":"jewelry","score":40}
 {"key":"met:552319","source":"met","sourceObjectId":"552319","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Greywacke (?), slate (?)","score":40}
 {"key":"met:552320","source":"met","sourceObjectId":"552320","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":10}
 {"key":"met:552321","source":"met","sourceObjectId":"552321","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":10}
@@ -6195,7 +6195,7 @@
 {"key":"met:552332","source":"met","sourceObjectId":"552332","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":40}
 {"key":"met:552333","source":"met","sourceObjectId":"552333","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":10}
 {"key":"met:552334","source":"met","sourceObjectId":"552334","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Copper alloy, gold","score":10}
-{"key":"met:552335","source":"met","sourceObjectId":"552335","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":40}
+{"key":"met:552335","source":"met","sourceObjectId":"552335","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Copper alloy","kind":"jewelry","score":40}
 {"key":"met:552336","source":"met","sourceObjectId":"552336","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:552337","source":"met","sourceObjectId":"552337","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, pigment","score":90}
 {"key":"met:552339","source":"met","sourceObjectId":"552339","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, traces of pigment","score":90}
@@ -6205,7 +6205,7 @@
 {"key":"met:552344","source":"met","sourceObjectId":"552344","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
 {"key":"met:552345","source":"met","sourceObjectId":"552345","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Wood","score":40}
 {"key":"met:552350","source":"met","sourceObjectId":"552350","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, black ware","score":60}
-{"key":"met:552351","source":"met","sourceObjectId":"552351","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, red, black paint","score":60}
+{"key":"met:552351","source":"met","sourceObjectId":"552351","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, red, black paint","decorated":true,"score":60}
 {"key":"met:552352","source":"met","sourceObjectId":"552352","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, red ware","score":60}
 {"key":"met:552353","source":"met","sourceObjectId":"552353","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, coarse light ware","score":60}
 {"key":"met:552354","source":"met","sourceObjectId":"552354","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood, string","score":10}
@@ -6219,26 +6219,26 @@
 {"key":"met:552371","source":"met","sourceObjectId":"552371","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Dyed and undyed linen, animal remains, mummification materials","score":10}
 {"key":"met:552372","source":"met","sourceObjectId":"552372","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pottery","score":40}
 {"key":"met:552373","source":"met","sourceObjectId":"552373","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Ivory","score":10}
-{"key":"met:552374","source":"met","sourceObjectId":"552374","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:552375","source":"met","sourceObjectId":"552375","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:552376","source":"met","sourceObjectId":"552376","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:552377","source":"met","sourceObjectId":"552377","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:552378","source":"met","sourceObjectId":"552378","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Red Jasper","score":40}
-{"key":"met:552379","source":"met","sourceObjectId":"552379","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green feldspar, gold","score":40}
-{"key":"met:552380","source":"met","sourceObjectId":"552380","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, lapis-lazuli","score":40}
+{"key":"met:552374","source":"met","sourceObjectId":"552374","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
+{"key":"met:552375","source":"met","sourceObjectId":"552375","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
+{"key":"met:552376","source":"met","sourceObjectId":"552376","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
+{"key":"met:552377","source":"met","sourceObjectId":"552377","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
+{"key":"met:552378","source":"met","sourceObjectId":"552378","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Red Jasper","kind":"jewelry","score":40}
+{"key":"met:552379","source":"met","sourceObjectId":"552379","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green feldspar, gold","kind":"jewelry","score":40}
+{"key":"met:552380","source":"met","sourceObjectId":"552380","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, lapis-lazuli","kind":"jewelry","score":40}
 {"key":"met:552381","source":"met","sourceObjectId":"552381","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:552384","source":"met","sourceObjectId":"552384","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Yellow, green and blue faience, gold","score":40}
-{"key":"met:552385","source":"met","sourceObjectId":"552385","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue paste","score":40}
-{"key":"met:552386","source":"met","sourceObjectId":"552386","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
-{"key":"met:552387","source":"met","sourceObjectId":"552387","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver, greenish blue faience","score":40}
-{"key":"met:552388","source":"met","sourceObjectId":"552388","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Garnet, gold, silver, carnelian, blue faience, turquoise","score":40}
-{"key":"met:552389","source":"met","sourceObjectId":"552389","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Garnet, gold, carnelian, silver","score":40}
-{"key":"met:552390","source":"met","sourceObjectId":"552390","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Hematite","score":40}
-{"key":"met:552391","source":"met","sourceObjectId":"552391","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
-{"key":"met:552392","source":"met","sourceObjectId":"552392","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass, faience","score":40}
-{"key":"met:552393","source":"met","sourceObjectId":"552393","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:552394","source":"met","sourceObjectId":"552394","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bone","score":40}
-{"key":"met:552399","source":"met","sourceObjectId":"552399","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Garnet","score":40}
+{"key":"met:552384","source":"met","sourceObjectId":"552384","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Yellow, green and blue faience, gold","kind":"jewelry","score":40}
+{"key":"met:552385","source":"met","sourceObjectId":"552385","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue paste","kind":"jewelry","score":40}
+{"key":"met:552386","source":"met","sourceObjectId":"552386","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","kind":"jewelry","score":40}
+{"key":"met:552387","source":"met","sourceObjectId":"552387","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver, greenish blue faience","kind":"jewelry","score":40}
+{"key":"met:552388","source":"met","sourceObjectId":"552388","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Garnet, gold, silver, carnelian, blue faience, turquoise","kind":"jewelry","score":40}
+{"key":"met:552389","source":"met","sourceObjectId":"552389","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Garnet, gold, carnelian, silver","kind":"jewelry","score":40}
+{"key":"met:552390","source":"met","sourceObjectId":"552390","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Hematite","kind":"jewelry","score":40}
+{"key":"met:552391","source":"met","sourceObjectId":"552391","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","kind":"jewelry","score":40}
+{"key":"met:552392","source":"met","sourceObjectId":"552392","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass, faience","kind":"jewelry","score":40}
+{"key":"met:552393","source":"met","sourceObjectId":"552393","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:552394","source":"met","sourceObjectId":"552394","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bone","kind":"jewelry","score":40}
+{"key":"met:552399","source":"met","sourceObjectId":"552399","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Garnet","kind":"jewelry","score":40}
 {"key":"met:552400","source":"met","sourceObjectId":"552400","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green glazed steatite","score":40}
 {"key":"met:552401","source":"met","sourceObjectId":"552401","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Dark blue faience","score":40}
 {"key":"met:552402","source":"met","sourceObjectId":"552402","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glazed steatite","score":40}
@@ -6267,9 +6267,9 @@
 {"key":"met:552425","source":"met","sourceObjectId":"552425","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:552426","source":"met","sourceObjectId":"552426","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glazed steatite","score":40}
 {"key":"met:552427","source":"met","sourceObjectId":"552427","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glazed steatite","score":40}
-{"key":"met:552428","source":"met","sourceObjectId":"552428","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite, silver wire","score":40}
-{"key":"met:552429","source":"met","sourceObjectId":"552429","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, copper wire","score":40}
-{"key":"met:552430","source":"met","sourceObjectId":"552430","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite, silver wire Blue glazed steatite, silver wire","score":40}
+{"key":"met:552428","source":"met","sourceObjectId":"552428","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite, silver wire","kind":"jewelry","score":40}
+{"key":"met:552429","source":"met","sourceObjectId":"552429","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, copper wire","kind":"jewelry","score":40}
+{"key":"met:552430","source":"met","sourceObjectId":"552430","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite, silver wire Blue glazed steatite, silver wire","kind":"jewelry","score":40}
 {"key":"met:552431","source":"met","sourceObjectId":"552431","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:552432","source":"met","sourceObjectId":"552432","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:552433","source":"met","sourceObjectId":"552433","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
@@ -6300,7 +6300,7 @@
 {"key":"met:552464","source":"met","sourceObjectId":"552464","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
 {"key":"met:552466","source":"met","sourceObjectId":"552466","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Leather (goatskin); pigments","score":10}
 {"key":"met:552467","source":"met","sourceObjectId":"552467","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Linen cord","score":10}
-{"key":"met:552468","source":"met","sourceObjectId":"552468","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":40}
+{"key":"met:552468","source":"met","sourceObjectId":"552468","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","kind":"jewelry","score":40}
 {"key":"met:552469","source":"met","sourceObjectId":"552469","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
 {"key":"met:552470","source":"met","sourceObjectId":"552470","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
 {"key":"met:552472","source":"met","sourceObjectId":"552472","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Linen","score":10}
@@ -6329,7 +6329,7 @@
 {"key":"met:552504","source":"met","sourceObjectId":"552504","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Terracotta","score":90}
 {"key":"met:552505","source":"met","sourceObjectId":"552505","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Terracotta","score":90}
 {"key":"met:552507","source":"met","sourceObjectId":"552507","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:552509","source":"met","sourceObjectId":"552509","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
+{"key":"met:552509","source":"met","sourceObjectId":"552509","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
 {"key":"met:552510","source":"met","sourceObjectId":"552510","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood","score":90}
 {"key":"met:552511","source":"met","sourceObjectId":"552511","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue-green faience","score":40}
 {"key":"met:552512","source":"met","sourceObjectId":"552512","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli","score":40}
@@ -6362,7 +6362,7 @@
 {"key":"met:552554","source":"met","sourceObjectId":"552554","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Grass, palm leaf","score":10}
 {"key":"met:552555","source":"met","sourceObjectId":"552555","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Diorite","score":10}
 {"key":"met:552556","source":"met","sourceObjectId":"552556","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Lead","score":10}
-{"key":"met:552557","source":"met","sourceObjectId":"552557","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
+{"key":"met:552557","source":"met","sourceObjectId":"552557","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","kind":"jewelry","score":10}
 {"key":"met:552558","source":"met","sourceObjectId":"552558","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Iron","score":10}
 {"key":"met:552559","source":"met","sourceObjectId":"552559","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bronze","score":40}
 {"key":"met:552560","source":"met","sourceObjectId":"552560","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Linen, cord","score":10}
@@ -6399,7 +6399,7 @@
 {"key":"met:552592","source":"met","sourceObjectId":"552592","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Wood, gold leaf","score":40}
 {"key":"met:552594","source":"met","sourceObjectId":"552594","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
 {"key":"met:552595","source":"met","sourceObjectId":"552595","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
-{"key":"met:552596","source":"met","sourceObjectId":"552596","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
+{"key":"met:552596","source":"met","sourceObjectId":"552596","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
 {"key":"met:552597","source":"met","sourceObjectId":"552597","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Ivory","score":10}
 {"key":"met:552598","source":"met","sourceObjectId":"552598","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy; iron","score":40}
 {"key":"met:552599","source":"met","sourceObjectId":"552599","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
@@ -6410,7 +6410,7 @@
 {"key":"met:552604","source":"met","sourceObjectId":"552604","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Glass","score":10}
 {"key":"met:552605","source":"met","sourceObjectId":"552605","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite","score":40}
 {"key":"met:552606","source":"met","sourceObjectId":"552606","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
-{"key":"met:552607","source":"met","sourceObjectId":"552607","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:552607","source":"met","sourceObjectId":"552607","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
 {"key":"met:552608","source":"met","sourceObjectId":"552608","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:552609","source":"met","sourceObjectId":"552609","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
 {"key":"met:552610","source":"met","sourceObjectId":"552610","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue glazed steatite","score":40}
@@ -6419,7 +6419,7 @@
 {"key":"met:552613","source":"met","sourceObjectId":"552613","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:552614","source":"met","sourceObjectId":"552614","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
 {"key":"met:552617","source":"met","sourceObjectId":"552617","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Wax, gold leaf","score":40}
-{"key":"met:552618","source":"met","sourceObjectId":"552618","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Ivory","score":40}
+{"key":"met:552618","source":"met","sourceObjectId":"552618","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Ivory","kind":"jewelry","score":40}
 {"key":"met:552619","source":"met","sourceObjectId":"552619","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"met:552620","source":"met","sourceObjectId":"552620","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Linen","score":10}
 {"key":"met:552622","source":"met","sourceObjectId":"552622","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood, gesso, paint, varnish","score":90}
@@ -6440,7 +6440,7 @@
 {"key":"met:552669","source":"met","sourceObjectId":"552669","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:552676","source":"met","sourceObjectId":"552676","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:552679","source":"met","sourceObjectId":"552679","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:552685","source":"met","sourceObjectId":"552685","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","score":40}
+{"key":"met:552685","source":"met","sourceObjectId":"552685","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","kind":"jewelry","score":40}
 {"key":"met:552686","source":"met","sourceObjectId":"552686","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","score":90}
 {"key":"met:552687","source":"met","sourceObjectId":"552687","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","score":90}
 {"key":"met:552688","source":"met","sourceObjectId":"552688","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","score":90}
@@ -6450,7 +6450,7 @@
 {"key":"met:552696","source":"met","sourceObjectId":"552696","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Limestone","score":10}
 {"key":"met:552706","source":"met","sourceObjectId":"552706","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","score":10}
 {"key":"met:552707","source":"met","sourceObjectId":"552707","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Travertine (Egyptian alabaster)","score":60}
-{"key":"met:552710","source":"met","sourceObjectId":"552710","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glazed limestone","score":40}
+{"key":"met:552710","source":"met","sourceObjectId":"552710","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glazed limestone","kind":"jewelry","score":40}
 {"key":"met:552712","source":"met","sourceObjectId":"552712","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Basalt (?)","score":40}
 {"key":"met:552713","source":"met","sourceObjectId":"552713","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:552722","source":"met","sourceObjectId":"552722","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
@@ -6573,25 +6573,25 @@
 {"key":"met:553057","source":"met","sourceObjectId":"553057","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","score":90}
 {"key":"met:553059","source":"met","sourceObjectId":"553059","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
 {"key":"met:553060","source":"met","sourceObjectId":"553060","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze, arsenical copper, gold sheet","score":90}
-{"key":"met:553062","source":"met","sourceObjectId":"553062","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Limestone","score":40}
+{"key":"met:553062","source":"met","sourceObjectId":"553062","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Limestone","kind":"jewelry","score":40}
 {"key":"met:553063","source":"met","sourceObjectId":"553063","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553066","source":"met","sourceObjectId":"553066","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":90}
 {"key":"met:553067","source":"met","sourceObjectId":"553067","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":90}
 {"key":"met:553068","source":"met","sourceObjectId":"553068","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":90}
 {"key":"met:553069","source":"met","sourceObjectId":"553069","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":90}
 {"key":"met:553070","source":"met","sourceObjectId":"553070","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:553071","source":"met","sourceObjectId":"553071","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
+{"key":"met:553071","source":"met","sourceObjectId":"553071","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
 {"key":"met:553072","source":"met","sourceObjectId":"553072","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553073","source":"met","sourceObjectId":"553073","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553074","source":"met","sourceObjectId":"553074","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553075","source":"met","sourceObjectId":"553075","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553076","source":"met","sourceObjectId":"553076","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553077","source":"met","sourceObjectId":"553077","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Paste","score":40}
-{"key":"met:553078","source":"met","sourceObjectId":"553078","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
-{"key":"met:553079","source":"met","sourceObjectId":"553079","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, silver","score":40}
+{"key":"met:553078","source":"met","sourceObjectId":"553078","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"scepter","score":10}
+{"key":"met:553079","source":"met","sourceObjectId":"553079","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, silver","kind":"jewelry","score":40}
 {"key":"met:553080","source":"met","sourceObjectId":"553080","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
 {"key":"met:553081","source":"met","sourceObjectId":"553081","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
-{"key":"met:553084","source":"met","sourceObjectId":"553084","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, lapis, faience","score":40}
+{"key":"met:553084","source":"met","sourceObjectId":"553084","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, lapis, faience","kind":"jewelry","score":40}
 {"key":"met:553085","source":"met","sourceObjectId":"553085","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:553086","source":"met","sourceObjectId":"553086","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue stone","score":40}
 {"key":"met:553087","source":"met","sourceObjectId":"553087","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
@@ -6619,8 +6619,8 @@
 {"key":"met:553124","source":"met","sourceObjectId":"553124","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery","score":10}
 {"key":"met:553125","source":"met","sourceObjectId":"553125","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery","score":10}
 {"key":"met:553126","source":"met","sourceObjectId":"553126","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cartonnage","score":90}
-{"key":"met:553128","source":"met","sourceObjectId":"553128","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:553129","source":"met","sourceObjectId":"553129","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
+{"key":"met:553128","source":"met","sourceObjectId":"553128","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
+{"key":"met:553129","source":"met","sourceObjectId":"553129","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
 {"key":"met:553130","source":"met","sourceObjectId":"553130","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
 {"key":"met:553131","source":"met","sourceObjectId":"553131","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
 {"key":"met:553132","source":"met","sourceObjectId":"553132","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
@@ -6635,7 +6635,7 @@
 {"key":"met:553141","source":"met","sourceObjectId":"553141","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
 {"key":"met:553142","source":"met","sourceObjectId":"553142","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553143","source":"met","sourceObjectId":"553143","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:553144","source":"met","sourceObjectId":"553144","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
+{"key":"met:553144","source":"met","sourceObjectId":"553144","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":90}
 {"key":"met:553145","source":"met","sourceObjectId":"553145","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553146","source":"met","sourceObjectId":"553146","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553147","source":"met","sourceObjectId":"553147","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass, iridescent","score":40}
@@ -6648,10 +6648,10 @@
 {"key":"met:553156","source":"met","sourceObjectId":"553156","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Travertine (Egyptian alabaster)","score":90}
 {"key":"met:553162","source":"met","sourceObjectId":"553162","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Gold","score":90}
 {"key":"met:553163","source":"met","sourceObjectId":"553163","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:553164","source":"met","sourceObjectId":"553164","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
+{"key":"met:553164","source":"met","sourceObjectId":"553164","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
 {"key":"met:553165","source":"met","sourceObjectId":"553165","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:553166","source":"met","sourceObjectId":"553166","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:553173","source":"met","sourceObjectId":"553173","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold sheet","score":40}
+{"key":"met:553166","source":"met","sourceObjectId":"553166","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
+{"key":"met:553173","source":"met","sourceObjectId":"553173","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold sheet","kind":"jewelry","score":40}
 {"key":"met:553174","source":"met","sourceObjectId":"553174","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553175","source":"met","sourceObjectId":"553175","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wax","score":10}
 {"key":"met:553176","source":"met","sourceObjectId":"553176","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
@@ -6665,11 +6665,11 @@
 {"key":"met:553195","source":"met","sourceObjectId":"553195","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:553202","source":"met","sourceObjectId":"553202","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553203","source":"met","sourceObjectId":"553203","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
-{"key":"met:553205","source":"met","sourceObjectId":"553205","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:553206","source":"met","sourceObjectId":"553206","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:553207","source":"met","sourceObjectId":"553207","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:553208","source":"met","sourceObjectId":"553208","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:553209","source":"met","sourceObjectId":"553209","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green jasper plaque on silver ring","score":40}
+{"key":"met:553205","source":"met","sourceObjectId":"553205","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:553206","source":"met","sourceObjectId":"553206","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:553207","source":"met","sourceObjectId":"553207","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:553208","source":"met","sourceObjectId":"553208","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:553209","source":"met","sourceObjectId":"553209","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green jasper plaque on silver ring","kind":"jewelry","score":40}
 {"key":"met:553210","source":"met","sourceObjectId":"553210","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553211","source":"met","sourceObjectId":"553211","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553212","source":"met","sourceObjectId":"553212","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
@@ -6680,27 +6680,27 @@
 {"key":"met:553219","source":"met","sourceObjectId":"553219","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Unbaked earth","score":90}
 {"key":"met:553220","source":"met","sourceObjectId":"553220","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Persea leaves, lotus petals, palm leaves","score":10}
 {"key":"met:553221","source":"met","sourceObjectId":"553221","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glass","score":60}
-{"key":"met:553222","source":"met","sourceObjectId":"553222","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glass","score":60}
-{"key":"met:553223","source":"met","sourceObjectId":"553223","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glass","score":60}
-{"key":"met:553224","source":"met","sourceObjectId":"553224","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glass","score":60}
+{"key":"met:553222","source":"met","sourceObjectId":"553222","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glass","decorated":true,"score":60}
+{"key":"met:553223","source":"met","sourceObjectId":"553223","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glass","decorated":true,"score":60}
+{"key":"met:553224","source":"met","sourceObjectId":"553224","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glass","decorated":true,"score":60}
 {"key":"met:553225","source":"met","sourceObjectId":"553225","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
-{"key":"met:553226","source":"met","sourceObjectId":"553226","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","score":40}
+{"key":"met:553226","source":"met","sourceObjectId":"553226","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","kind":"jewelry","score":40}
 {"key":"met:553227","source":"met","sourceObjectId":"553227","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:553228","source":"met","sourceObjectId":"553228","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:553229","source":"met","sourceObjectId":"553229","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:553231","source":"met","sourceObjectId":"553231","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
+{"key":"met:553228","source":"met","sourceObjectId":"553228","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
+{"key":"met:553229","source":"met","sourceObjectId":"553229","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
+{"key":"met:553231","source":"met","sourceObjectId":"553231","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
 {"key":"met:553234","source":"met","sourceObjectId":"553234","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:553235","source":"met","sourceObjectId":"553235","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Serpentinite","score":90}
 {"key":"met:553236","source":"met","sourceObjectId":"553236","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Steatite, glazed","score":90}
 {"key":"met:553237","source":"met","sourceObjectId":"553237","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Travertine (Egyptian alabaster)","score":90}
-{"key":"met:553238","source":"met","sourceObjectId":"553238","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:553239","source":"met","sourceObjectId":"553239","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
+{"key":"met:553238","source":"met","sourceObjectId":"553238","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
+{"key":"met:553239","source":"met","sourceObjectId":"553239","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
 {"key":"met:553240","source":"met","sourceObjectId":"553240","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Gold","score":10}
 {"key":"met:553241","source":"met","sourceObjectId":"553241","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
 {"key":"met:553242","source":"met","sourceObjectId":"553242","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood, paste, paint","score":10}
 {"key":"met:553243","source":"met","sourceObjectId":"553243","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood, paint, cloth, paste","score":90}
 {"key":"met:553246","source":"met","sourceObjectId":"553246","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Gold","score":10}
-{"key":"met:553247","source":"met","sourceObjectId":"553247","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
+{"key":"met:553247","source":"met","sourceObjectId":"553247","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
 {"key":"met:553248","source":"met","sourceObjectId":"553248","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
 {"key":"met:553249","source":"met","sourceObjectId":"553249","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood, gesso, paint","score":90}
 {"key":"met:553252","source":"met","sourceObjectId":"553252","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
@@ -6716,14 +6716,14 @@
 {"key":"met:553266","source":"met","sourceObjectId":"553266","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Gold","score":10}
 {"key":"met:553267","source":"met","sourceObjectId":"553267","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Gold","score":10}
 {"key":"met:553268","source":"met","sourceObjectId":"553268","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Ivory, copper alloy, modern wood","score":10}
-{"key":"met:553269","source":"met","sourceObjectId":"553269","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, carnelian, opaque turquoise glass, decayed crizzled glass","score":40}
+{"key":"met:553269","source":"met","sourceObjectId":"553269","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, carnelian, opaque turquoise glass, decayed crizzled glass","kind":"jewelry","score":40}
 {"key":"met:553271","source":"met","sourceObjectId":"553271","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:553272","source":"met","sourceObjectId":"553272","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
-{"key":"met:553274","source":"met","sourceObjectId":"553274","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
+{"key":"met:553274","source":"met","sourceObjectId":"553274","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","decorated":true,"score":60}
 {"key":"met:553275","source":"met","sourceObjectId":"553275","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Greywacke","score":90}
 {"key":"met:553290","source":"met","sourceObjectId":"553290","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, crizzled glass, Egyptian blue","score":40}
 {"key":"met:553293","source":"met","sourceObjectId":"553293","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
-{"key":"met:553294","source":"met","sourceObjectId":"553294","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
+{"key":"met:553294","source":"met","sourceObjectId":"553294","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","kind":"jewelry","score":90}
 {"key":"met:553295","source":"met","sourceObjectId":"553295","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:553296","source":"met","sourceObjectId":"553296","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:553298","source":"met","sourceObjectId":"553298","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
@@ -6888,7 +6888,7 @@
 {"key":"met:553924","source":"met","sourceObjectId":"553924","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Pottery","score":90}
 {"key":"met:553926","source":"met","sourceObjectId":"553926","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Gabbro","score":90}
 {"key":"met:553927","source":"met","sourceObjectId":"553927","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
-{"key":"met:553934","source":"met","sourceObjectId":"553934","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, blue painted","score":60}
+{"key":"met:553934","source":"met","sourceObjectId":"553934","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, blue painted","decorated":true,"score":60}
 {"key":"met:553935","source":"met","sourceObjectId":"553935","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Stone","score":40}
 {"key":"met:553936","source":"met","sourceObjectId":"553936","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite, glazed","score":40}
 {"key":"met:553937","source":"met","sourceObjectId":"553937","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite, glazed","score":40}
@@ -6971,7 +6971,7 @@
 {"key":"met:554341","source":"met","sourceObjectId":"554341","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood, ink","score":10}
 {"key":"met:554342","source":"met","sourceObjectId":"554342","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Fiber","score":10}
 {"key":"met:554343","source":"met","sourceObjectId":"554343","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Fiber","score":10}
-{"key":"met:554344","source":"met","sourceObjectId":"554344","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:554344","source":"met","sourceObjectId":"554344","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:554345","source":"met","sourceObjectId":"554345","objectClass":"mask","regionGroup":"egypt","culture":null,"medium":"Plaster and linen, gold leaf, pigment","score":100}
 {"key":"met:554346","source":"met","sourceObjectId":"554346","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
 {"key":"met:554347","source":"met","sourceObjectId":"554347","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Wood","score":40}
@@ -7127,12 +7127,12 @@
 {"key":"met:554615","source":"met","sourceObjectId":"554615","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
 {"key":"met:554621","source":"met","sourceObjectId":"554621","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:554624","source":"met","sourceObjectId":"554624","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:554625","source":"met","sourceObjectId":"554625","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:554625","source":"met","sourceObjectId":"554625","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"scepter","score":40}
 {"key":"met:554633","source":"met","sourceObjectId":"554633","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:554637","source":"met","sourceObjectId":"554637","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue glass","score":40}
 {"key":"met:554641","source":"met","sourceObjectId":"554641","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Glass","score":10}
 {"key":"met:554645","source":"met","sourceObjectId":"554645","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Elephant ivory, blue pigment","score":10}
-{"key":"met:554646","source":"met","sourceObjectId":"554646","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
+{"key":"met:554646","source":"met","sourceObjectId":"554646","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","kind":"jewelry","score":40}
 {"key":"met:554647","source":"met","sourceObjectId":"554647","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Jasper","score":90}
 {"key":"met:554648","source":"met","sourceObjectId":"554648","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
 {"key":"met:554650","source":"met","sourceObjectId":"554650","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stone","score":90}
@@ -7144,7 +7144,7 @@
 {"key":"met:554665","source":"met","sourceObjectId":"554665","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery","score":10}
 {"key":"met:554666","source":"met","sourceObjectId":"554666","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pottery","score":40}
 {"key":"met:554668","source":"met","sourceObjectId":"554668","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
-{"key":"met:554669","source":"met","sourceObjectId":"554669","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:554669","source":"met","sourceObjectId":"554669","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:554671","source":"met","sourceObjectId":"554671","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite, glazed","score":40}
 {"key":"met:554672","source":"met","sourceObjectId":"554672","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite","score":40}
 {"key":"met:554673","source":"met","sourceObjectId":"554673","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
@@ -7159,7 +7159,7 @@
 {"key":"met:554684","source":"met","sourceObjectId":"554684","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Travertine (Egyptian alabaster)","score":10}
 {"key":"met:554687","source":"met","sourceObjectId":"554687","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience, gold; hematite","score":10}
 {"key":"met:554688","source":"met","sourceObjectId":"554688","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, redware","score":60}
-{"key":"met:554689","source":"met","sourceObjectId":"554689","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:554689","source":"met","sourceObjectId":"554689","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:554690","source":"met","sourceObjectId":"554690","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Clay, linen","score":10}
 {"key":"met:554696","source":"met","sourceObjectId":"554696","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":10}
 {"key":"met:554697","source":"met","sourceObjectId":"554697","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, lapis lazuli","score":40}
@@ -7567,7 +7567,7 @@
 {"key":"met:555556","source":"met","sourceObjectId":"555556","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Travertine (Egyptian alabaster)","score":60}
 {"key":"met:555557","source":"met","sourceObjectId":"555557","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, ink","score":90}
 {"key":"met:555558","source":"met","sourceObjectId":"555558","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze or cupreous alloy","score":90}
-{"key":"met:555559","source":"met","sourceObjectId":"555559","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
+{"key":"met:555559","source":"met","sourceObjectId":"555559","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","kind":"scepter","score":90}
 {"key":"met:555560","source":"met","sourceObjectId":"555560","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Bronze or cupreous alloy","score":90}
 {"key":"met:555565","source":"met","sourceObjectId":"555565","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bronze or cupreous alloy","score":40}
 {"key":"met:555566","source":"met","sourceObjectId":"555566","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
@@ -7647,11 +7647,11 @@
 {"key":"met:555730","source":"met","sourceObjectId":"555730","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Wood, paint","score":40}
 {"key":"met:555733","source":"met","sourceObjectId":"555733","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood, paint","score":10}
 {"key":"met:555734","source":"met","sourceObjectId":"555734","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
-{"key":"met:555752","source":"met","sourceObjectId":"555752","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
-{"key":"met:555754","source":"met","sourceObjectId":"555754","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian, feldspar, blue paste","score":40}
+{"key":"met:555752","source":"met","sourceObjectId":"555752","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
+{"key":"met:555754","source":"met","sourceObjectId":"555754","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian, feldspar, blue paste","kind":"jewelry","score":40}
 {"key":"met:555755","source":"met","sourceObjectId":"555755","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Limestone","score":40}
 {"key":"met:555757","source":"met","sourceObjectId":"555757","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Red faience","score":90}
-{"key":"met:555762","source":"met","sourceObjectId":"555762","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli","score":40}
+{"key":"met:555762","source":"met","sourceObjectId":"555762","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli","kind":"jewelry","score":40}
 {"key":"met:555772","source":"met","sourceObjectId":"555772","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green glazed steatite","score":40}
 {"key":"met:555777","source":"met","sourceObjectId":"555777","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wax","score":90}
 {"key":"met:555778","source":"met","sourceObjectId":"555778","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood","score":90}
@@ -7660,29 +7660,29 @@
 {"key":"met:555786","source":"met","sourceObjectId":"555786","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
 {"key":"met:555789","source":"met","sourceObjectId":"555789","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","score":40}
 {"key":"met:555790","source":"met","sourceObjectId":"555790","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Egyptian Blue, faience, carnelian, feldspar","score":40}
-{"key":"met:555791","source":"met","sourceObjectId":"555791","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Amethyst","score":40}
-{"key":"met:555792","source":"met","sourceObjectId":"555792","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Amethyst","score":40}
+{"key":"met:555791","source":"met","sourceObjectId":"555791","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Amethyst","kind":"jewelry","score":40}
+{"key":"met:555792","source":"met","sourceObjectId":"555792","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Amethyst","kind":"jewelry","score":40}
 {"key":"met:555793","source":"met","sourceObjectId":"555793","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","score":40}
-{"key":"met:555796","source":"met","sourceObjectId":"555796","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:555796","source":"met","sourceObjectId":"555796","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
 {"key":"met:555798","source":"met","sourceObjectId":"555798","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli","score":40}
 {"key":"met:555799","source":"met","sourceObjectId":"555799","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli, silver","score":40}
-{"key":"met:555800","source":"met","sourceObjectId":"555800","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian, feldspar, paste, silver","score":40}
+{"key":"met:555800","source":"met","sourceObjectId":"555800","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian, feldspar, paste, silver","kind":"jewelry","score":40}
 {"key":"met:555801","source":"met","sourceObjectId":"555801","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","score":40}
 {"key":"met:555802","source":"met","sourceObjectId":"555802","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum","score":40}
 {"key":"met:555803","source":"met","sourceObjectId":"555803","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum","score":40}
-{"key":"met:555804","source":"met","sourceObjectId":"555804","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","score":40}
+{"key":"met:555804","source":"met","sourceObjectId":"555804","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","kind":"jewelry","score":40}
 {"key":"met:555806","source":"met","sourceObjectId":"555806","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver or Electrum","score":40}
 {"key":"met:555807","source":"met","sourceObjectId":"555807","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver or Electrum","score":40}
 {"key":"met:555808","source":"met","sourceObjectId":"555808","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","score":40}
 {"key":"met:555809","source":"met","sourceObjectId":"555809","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Anhydrite","score":60}
 {"key":"met:555818","source":"met","sourceObjectId":"555818","objectClass":"carved-instrument","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli","score":70}
 {"key":"met:555819","source":"met","sourceObjectId":"555819","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli","score":40}
-{"key":"met:555820","source":"met","sourceObjectId":"555820","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","score":40}
+{"key":"met:555820","source":"met","sourceObjectId":"555820","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","kind":"jewelry","score":40}
 {"key":"met:555830","source":"met","sourceObjectId":"555830","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery","score":10}
 {"key":"met:555831","source":"met","sourceObjectId":"555831","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery","score":10}
 {"key":"met:555834","source":"met","sourceObjectId":"555834","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian, amethyst, garnet, hematite; modern string","score":40}
 {"key":"met:555851","source":"met","sourceObjectId":"555851","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Limestone, pottery","score":60}
-{"key":"met:555856","source":"met","sourceObjectId":"555856","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
+{"key":"met:555856","source":"met","sourceObjectId":"555856","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","kind":"scepter","score":10}
 {"key":"met:555861","source":"met","sourceObjectId":"555861","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:555862","source":"met","sourceObjectId":"555862","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
 {"key":"met:555864","source":"met","sourceObjectId":"555864","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
@@ -7690,7 +7690,7 @@
 {"key":"met:555867","source":"met","sourceObjectId":"555867","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Coiled Basketry","score":10}
 {"key":"met:555869","source":"met","sourceObjectId":"555869","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Sycomore wood, paint","score":90}
 {"key":"met:555870","source":"met","sourceObjectId":"555870","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Granite","score":90}
-{"key":"met:555871","source":"met","sourceObjectId":"555871","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Polished black ware with traces of white filling.","score":60}
+{"key":"met:555871","source":"met","sourceObjectId":"555871","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Polished black ware with traces of white filling.","decorated":true,"score":60}
 {"key":"met:555875","source":"met","sourceObjectId":"555875","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Ivory","score":10}
 {"key":"met:555881","source":"met","sourceObjectId":"555881","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","score":10}
 {"key":"met:555882","source":"met","sourceObjectId":"555882","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Sycomore wood","score":90}
@@ -7782,7 +7782,7 @@
 {"key":"met:556573","source":"met","sourceObjectId":"556573","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Travertine (Egyptian alabaster)","score":10}
 {"key":"met:556599","source":"met","sourceObjectId":"556599","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
 {"key":"met:556601","source":"met","sourceObjectId":"556601","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
-{"key":"met:556604","source":"met","sourceObjectId":"556604","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum, plaster","score":40}
+{"key":"met:556604","source":"met","sourceObjectId":"556604","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Electrum, plaster","kind":"jewelry","score":40}
 {"key":"met:556605","source":"met","sourceObjectId":"556605","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
 {"key":"met:556609","source":"met","sourceObjectId":"556609","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:556622","source":"met","sourceObjectId":"556622","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
@@ -7817,7 +7817,7 @@
 {"key":"met:556743","source":"met","sourceObjectId":"556743","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery","score":10}
 {"key":"met:556748","source":"met","sourceObjectId":"556748","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Mud","score":60}
 {"key":"met:556749","source":"met","sourceObjectId":"556749","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Grass","score":10}
-{"key":"met:556757","source":"met","sourceObjectId":"556757","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
+{"key":"met:556757","source":"met","sourceObjectId":"556757","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","kind":"scepter","score":10}
 {"key":"met:556762","source":"met","sourceObjectId":"556762","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Wood","score":10}
 {"key":"met:556769","source":"met","sourceObjectId":"556769","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery (Gooleh ware)","score":10}
 {"key":"met:556772","source":"met","sourceObjectId":"556772","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Sycomore, plaster, paint","score":90}
@@ -7899,7 +7899,7 @@
 {"key":"met:556910","source":"met","sourceObjectId":"556910","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Blue faience, paint","score":30}
 {"key":"met:556911","source":"met","sourceObjectId":"556911","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Blue faience, paint","score":30}
 {"key":"met:556913","source":"met","sourceObjectId":"556913","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":30}
-{"key":"met:556914","source":"met","sourceObjectId":"556914","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
+{"key":"met:556914","source":"met","sourceObjectId":"556914","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
 {"key":"met:556915","source":"met","sourceObjectId":"556915","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Blue and violet faience","score":30}
 {"key":"met:556916","source":"met","sourceObjectId":"556916","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":30}
 {"key":"met:556917","source":"met","sourceObjectId":"556917","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":30}
@@ -7924,7 +7924,7 @@
 {"key":"met:556938","source":"met","sourceObjectId":"556938","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
 {"key":"met:556943","source":"met","sourceObjectId":"556943","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":10}
 {"key":"met:556950","source":"met","sourceObjectId":"556950","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
-{"key":"met:556952","source":"met","sourceObjectId":"556952","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Basalt","score":60}
+{"key":"met:556952","source":"met","sourceObjectId":"556952","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Basalt","decorated":true,"score":60}
 {"key":"met:556954","source":"met","sourceObjectId":"556954","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Limestone","score":10}
 {"key":"met:556955","source":"met","sourceObjectId":"556955","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Grey stone","score":10}
 {"key":"met:556956","source":"met","sourceObjectId":"556956","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Sandstone","score":10}
@@ -8044,7 +8044,7 @@
 {"key":"met:557128","source":"met","sourceObjectId":"557128","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
 {"key":"met:557129","source":"met","sourceObjectId":"557129","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Gold","score":90}
 {"key":"met:557130","source":"met","sourceObjectId":"557130","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli","score":40}
-{"key":"met:557131","source":"met","sourceObjectId":"557131","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, copper alloy","score":40}
+{"key":"met:557131","source":"met","sourceObjectId":"557131","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, copper alloy","kind":"jewelry","score":40}
 {"key":"met:557132","source":"met","sourceObjectId":"557132","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green glazed steatite","score":40}
 {"key":"met:557135","source":"met","sourceObjectId":"557135","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver, carnelian, faience","score":40}
 {"key":"met:557136","source":"met","sourceObjectId":"557136","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bright blue glazed steatite","score":40}
@@ -8064,7 +8064,7 @@
 {"key":"met:557208","source":"met","sourceObjectId":"557208","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood, paste, paint","score":90}
 {"key":"met:557211","source":"met","sourceObjectId":"557211","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, glazed steatite","score":40}
 {"key":"met:557214","source":"met","sourceObjectId":"557214","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Hematite","score":40}
-{"key":"met:557218","source":"met","sourceObjectId":"557218","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
+{"key":"met:557218","source":"met","sourceObjectId":"557218","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
 {"key":"met:557220","source":"met","sourceObjectId":"557220","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Amethyst","score":10}
 {"key":"met:557227","source":"met","sourceObjectId":"557227","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Low-fired whitish clay","score":10}
 {"key":"met:557230","source":"met","sourceObjectId":"557230","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Low-fired whitish clay","score":10}
@@ -8073,8 +8073,8 @@
 {"key":"met:557238","source":"met","sourceObjectId":"557238","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:557239","source":"met","sourceObjectId":"557239","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Clay, faience","score":40}
 {"key":"met:557240","source":"met","sourceObjectId":"557240","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Low-fired whitish clay, faience","score":40}
-{"key":"met:557242","source":"met","sourceObjectId":"557242","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"White faience, pottery (?)","score":40}
-{"key":"met:557243","source":"met","sourceObjectId":"557243","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
+{"key":"met:557242","source":"met","sourceObjectId":"557242","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"White faience, pottery (?)","kind":"jewelry","score":40}
+{"key":"met:557243","source":"met","sourceObjectId":"557243","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
 {"key":"met:557263","source":"met","sourceObjectId":"557263","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Obsidian","score":40}
 {"key":"met:557269","source":"met","sourceObjectId":"557269","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green glazed steatite","score":40}
 {"key":"met:557273","source":"met","sourceObjectId":"557273","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Serpentinite, paint","score":90}
@@ -8083,7 +8083,7 @@
 {"key":"met:557299","source":"met","sourceObjectId":"557299","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Gold","score":10}
 {"key":"met:557308","source":"met","sourceObjectId":"557308","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Onyx","score":40}
 {"key":"met:557314","source":"met","sourceObjectId":"557314","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:557316","source":"met","sourceObjectId":"557316","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:557316","source":"met","sourceObjectId":"557316","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
 {"key":"met:557317","source":"met","sourceObjectId":"557317","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bone","score":10}
 {"key":"met:557320","source":"met","sourceObjectId":"557320","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue glazed steatite","score":40}
 {"key":"met:557321","source":"met","sourceObjectId":"557321","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Serpentinite?","score":10}
@@ -8103,7 +8103,7 @@
 {"key":"met:557355","source":"met","sourceObjectId":"557355","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Ivory","score":40}
 {"key":"met:557356","source":"met","sourceObjectId":"557356","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Blue marble","score":60}
 {"key":"met:557357","source":"met","sourceObjectId":"557357","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Travertine (Egyptian alabaster)","score":10}
-{"key":"met:557359","source":"met","sourceObjectId":"557359","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green feldspar, amethyst, carnelian","score":40}
+{"key":"met:557359","source":"met","sourceObjectId":"557359","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green feldspar, amethyst, carnelian","kind":"jewelry","score":40}
 {"key":"met:557360","source":"met","sourceObjectId":"557360","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Mud","score":90}
 {"key":"met:557362","source":"met","sourceObjectId":"557362","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Ivory","score":10}
 {"key":"met:557364","source":"met","sourceObjectId":"557364","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":60}
@@ -8113,44 +8113,44 @@
 {"key":"met:557387","source":"met","sourceObjectId":"557387","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bronze, wood","score":10}
 {"key":"met:557389","source":"met","sourceObjectId":"557389","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green feldspar, beryl, faience, glazed steatite, and carnelian","score":40}
 {"key":"met:557396","source":"met","sourceObjectId":"557396","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:557397","source":"met","sourceObjectId":"557397","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell and carnelian","score":40}
-{"key":"met:557398","source":"met","sourceObjectId":"557398","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold foil","score":40}
-{"key":"met:557402","source":"met","sourceObjectId":"557402","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell, steatute, carnelian","score":40}
+{"key":"met:557397","source":"met","sourceObjectId":"557397","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell and carnelian","kind":"jewelry","score":40}
+{"key":"met:557398","source":"met","sourceObjectId":"557398","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold foil","kind":"jewelry","score":40}
+{"key":"met:557402","source":"met","sourceObjectId":"557402","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell, steatute, carnelian","kind":"jewelry","score":40}
 {"key":"met:557403","source":"met","sourceObjectId":"557403","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green faience","score":40}
-{"key":"met:557404","source":"met","sourceObjectId":"557404","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
+{"key":"met:557404","source":"met","sourceObjectId":"557404","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
 {"key":"met:557405","source":"met","sourceObjectId":"557405","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Garnet","score":40}
-{"key":"met:557408","source":"met","sourceObjectId":"557408","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
+{"key":"met:557408","source":"met","sourceObjectId":"557408","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","kind":"jewelry","score":40}
 {"key":"met:557432","source":"met","sourceObjectId":"557432","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Ivory","score":10}
 {"key":"met:557436","source":"met","sourceObjectId":"557436","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Ivory","score":10}
-{"key":"met:557471","source":"met","sourceObjectId":"557471","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
-{"key":"met:557472","source":"met","sourceObjectId":"557472","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Amethyst","score":40}
-{"key":"met:557473","source":"met","sourceObjectId":"557473","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:557474","source":"met","sourceObjectId":"557474","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:557475","source":"met","sourceObjectId":"557475","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:557476","source":"met","sourceObjectId":"557476","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:557477","source":"met","sourceObjectId":"557477","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue paste","score":40}
-{"key":"met:557478","source":"met","sourceObjectId":"557478","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:557479","source":"met","sourceObjectId":"557479","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:557480","source":"met","sourceObjectId":"557480","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:557481","source":"met","sourceObjectId":"557481","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Clay, bone","score":40}
-{"key":"met:557482","source":"met","sourceObjectId":"557482","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:557483","source":"met","sourceObjectId":"557483","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:557484","source":"met","sourceObjectId":"557484","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:557485","source":"met","sourceObjectId":"557485","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green feldspar and beryl?","score":40}
-{"key":"met:557486","source":"met","sourceObjectId":"557486","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
-{"key":"met:557487","source":"met","sourceObjectId":"557487","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Quartz","score":40}
-{"key":"met:557488","source":"met","sourceObjectId":"557488","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:557489","source":"met","sourceObjectId":"557489","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
-{"key":"met:557490","source":"met","sourceObjectId":"557490","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue and black faience","score":40}
-{"key":"met:557491","source":"met","sourceObjectId":"557491","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue paste","score":40}
+{"key":"met:557471","source":"met","sourceObjectId":"557471","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","kind":"jewelry","score":40}
+{"key":"met:557472","source":"met","sourceObjectId":"557472","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Amethyst","kind":"jewelry","score":40}
+{"key":"met:557473","source":"met","sourceObjectId":"557473","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:557474","source":"met","sourceObjectId":"557474","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:557475","source":"met","sourceObjectId":"557475","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:557476","source":"met","sourceObjectId":"557476","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:557477","source":"met","sourceObjectId":"557477","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue paste","kind":"jewelry","score":40}
+{"key":"met:557478","source":"met","sourceObjectId":"557478","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:557479","source":"met","sourceObjectId":"557479","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:557480","source":"met","sourceObjectId":"557480","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:557481","source":"met","sourceObjectId":"557481","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Clay, bone","kind":"jewelry","score":40}
+{"key":"met:557482","source":"met","sourceObjectId":"557482","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:557483","source":"met","sourceObjectId":"557483","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:557484","source":"met","sourceObjectId":"557484","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:557485","source":"met","sourceObjectId":"557485","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green feldspar and beryl?","kind":"jewelry","score":40}
+{"key":"met:557486","source":"met","sourceObjectId":"557486","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","kind":"jewelry","score":40}
+{"key":"met:557487","source":"met","sourceObjectId":"557487","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Quartz","kind":"jewelry","score":40}
+{"key":"met:557488","source":"met","sourceObjectId":"557488","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:557489","source":"met","sourceObjectId":"557489","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","kind":"jewelry","score":40}
+{"key":"met:557490","source":"met","sourceObjectId":"557490","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue and black faience","kind":"jewelry","score":40}
+{"key":"met:557491","source":"met","sourceObjectId":"557491","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue paste","kind":"jewelry","score":40}
 {"key":"met:557492","source":"met","sourceObjectId":"557492","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":40}
 {"key":"met:557493","source":"met","sourceObjectId":"557493","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, carnelian, lapis lazuli, amethyst, stone, shell, pottery","score":40}
-{"key":"met:557494","source":"met","sourceObjectId":"557494","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian, beryl, steatite","score":40}
-{"key":"met:557495","source":"met","sourceObjectId":"557495","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:557496","source":"met","sourceObjectId":"557496","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
+{"key":"met:557494","source":"met","sourceObjectId":"557494","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian, beryl, steatite","kind":"jewelry","score":40}
+{"key":"met:557495","source":"met","sourceObjectId":"557495","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:557496","source":"met","sourceObjectId":"557496","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
 {"key":"met:557501","source":"met","sourceObjectId":"557501","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Green glazed steatite","score":40}
 {"key":"met:557503","source":"met","sourceObjectId":"557503","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":90}
-{"key":"met:557504","source":"met","sourceObjectId":"557504","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
+{"key":"met:557504","source":"met","sourceObjectId":"557504","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
 {"key":"met:557508","source":"met","sourceObjectId":"557508","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Limestone","score":40}
 {"key":"met:557509","source":"met","sourceObjectId":"557509","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Steatite","score":40}
 {"key":"met:557510","source":"met","sourceObjectId":"557510","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Dark green glazed steatite","score":40}
@@ -8340,12 +8340,12 @@
 {"key":"met:557961","source":"met","sourceObjectId":"557961","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Tempera on paper","score":10}
 {"key":"met:557962","source":"met","sourceObjectId":"557962","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"wood","score":90}
 {"key":"met:557975","source":"met","sourceObjectId":"557975","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
-{"key":"met:557976","source":"met","sourceObjectId":"557976","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glazed steatite","score":60}
+{"key":"met:557976","source":"met","sourceObjectId":"557976","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Glazed steatite","decorated":true,"score":60}
 {"key":"met:557980","source":"met","sourceObjectId":"557980","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":60}
 {"key":"met:557981","source":"met","sourceObjectId":"557981","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
 {"key":"met:557996","source":"met","sourceObjectId":"557996","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli","score":40}
 {"key":"met:558001","source":"met","sourceObjectId":"558001","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":90}
-{"key":"met:558007","source":"met","sourceObjectId":"558007","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:558007","source":"met","sourceObjectId":"558007","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
 {"key":"met:558012","source":"met","sourceObjectId":"558012","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:558020","source":"met","sourceObjectId":"558020","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Granodiorite","score":90}
 {"key":"met:558021","source":"met","sourceObjectId":"558021","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Quartzite","score":90}
@@ -8354,17 +8354,17 @@
 {"key":"met:558026","source":"met","sourceObjectId":"558026","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Amethyst, green faience","score":40}
 {"key":"met:558036","source":"met","sourceObjectId":"558036","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","score":60}
 {"key":"met:558042","source":"met","sourceObjectId":"558042","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:558057","source":"met","sourceObjectId":"558057","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","score":40}
+{"key":"met:558057","source":"met","sourceObjectId":"558057","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
 {"key":"met:558060","source":"met","sourceObjectId":"558060","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Greywacke","score":10}
 {"key":"met:558061","source":"met","sourceObjectId":"558061","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Greywacke","score":10}
 {"key":"met:558063","source":"met","sourceObjectId":"558063","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
 {"key":"met:558064","source":"met","sourceObjectId":"558064","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:558066","source":"met","sourceObjectId":"558066","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, carnelian, turquoise, faience, Egyptian blue, lapis lazuli","score":40}
-{"key":"met:558067","source":"met","sourceObjectId":"558067","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, carnelian, turquoise","score":40}
+{"key":"met:558066","source":"met","sourceObjectId":"558066","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, carnelian, turquoise, faience, Egyptian blue, lapis lazuli","kind":"jewelry","score":40}
+{"key":"met:558067","source":"met","sourceObjectId":"558067","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, carnelian, turquoise","kind":"jewelry","score":40}
 {"key":"met:558068","source":"met","sourceObjectId":"558068","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Mud","score":10}
 {"key":"met:558069","source":"met","sourceObjectId":"558069","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Mud","score":10}
 {"key":"met:558070","source":"met","sourceObjectId":"558070","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Mud","score":10}
-{"key":"met:558071","source":"met","sourceObjectId":"558071","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, amethyst","score":40}
+{"key":"met:558071","source":"met","sourceObjectId":"558071","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, amethyst","kind":"jewelry","score":40}
 {"key":"met:558072","source":"met","sourceObjectId":"558072","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:558073","source":"met","sourceObjectId":"558073","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:558074","source":"met","sourceObjectId":"558074","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
@@ -8372,39 +8372,39 @@
 {"key":"met:558076","source":"met","sourceObjectId":"558076","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:558077","source":"met","sourceObjectId":"558077","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:558078","source":"met","sourceObjectId":"558078","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:558079","source":"met","sourceObjectId":"558079","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, carnelian, turquoise","score":40}
+{"key":"met:558079","source":"met","sourceObjectId":"558079","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, carnelian, turquoise","kind":"jewelry","score":40}
 {"key":"met:558083","source":"met","sourceObjectId":"558083","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
 {"key":"met:558084","source":"met","sourceObjectId":"558084","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:558085","source":"met","sourceObjectId":"558085","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:558087","source":"met","sourceObjectId":"558087","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":10}
 {"key":"met:558088","source":"met","sourceObjectId":"558088","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":10}
 {"key":"met:558089","source":"met","sourceObjectId":"558089","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":10}
-{"key":"met:558091","source":"met","sourceObjectId":"558091","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558092","source":"met","sourceObjectId":"558092","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558093","source":"met","sourceObjectId":"558093","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558094","source":"met","sourceObjectId":"558094","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":40}
-{"key":"met:558095","source":"met","sourceObjectId":"558095","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:558096","source":"met","sourceObjectId":"558096","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:558097","source":"met","sourceObjectId":"558097","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:558098","source":"met","sourceObjectId":"558098","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bronze or Copper Alloy","score":40}
-{"key":"met:558099","source":"met","sourceObjectId":"558099","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
+{"key":"met:558091","source":"met","sourceObjectId":"558091","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558092","source":"met","sourceObjectId":"558092","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558093","source":"met","sourceObjectId":"558093","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558094","source":"met","sourceObjectId":"558094","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Copper alloy","kind":"jewelry","score":40}
+{"key":"met:558095","source":"met","sourceObjectId":"558095","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:558096","source":"met","sourceObjectId":"558096","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:558097","source":"met","sourceObjectId":"558097","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:558098","source":"met","sourceObjectId":"558098","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bronze or Copper Alloy","kind":"jewelry","score":40}
+{"key":"met:558099","source":"met","sourceObjectId":"558099","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
 {"key":"met:558100","source":"met","sourceObjectId":"558100","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bone","score":40}
-{"key":"met:558101","source":"met","sourceObjectId":"558101","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:558102","source":"met","sourceObjectId":"558102","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
-{"key":"met:558103","source":"met","sourceObjectId":"558103","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bone","score":40}
-{"key":"met:558104","source":"met","sourceObjectId":"558104","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558105","source":"met","sourceObjectId":"558105","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558106","source":"met","sourceObjectId":"558106","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Red jasper","score":40}
-{"key":"met:558107","source":"met","sourceObjectId":"558107","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bone","score":40}
-{"key":"met:558108","source":"met","sourceObjectId":"558108","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
+{"key":"met:558101","source":"met","sourceObjectId":"558101","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:558102","source":"met","sourceObjectId":"558102","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","kind":"jewelry","score":40}
+{"key":"met:558103","source":"met","sourceObjectId":"558103","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bone","kind":"jewelry","score":40}
+{"key":"met:558104","source":"met","sourceObjectId":"558104","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558105","source":"met","sourceObjectId":"558105","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558106","source":"met","sourceObjectId":"558106","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Red jasper","kind":"jewelry","score":40}
+{"key":"met:558107","source":"met","sourceObjectId":"558107","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bone","kind":"jewelry","score":40}
+{"key":"met:558108","source":"met","sourceObjectId":"558108","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
 {"key":"met:558109","source":"met","sourceObjectId":"558109","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:558110","source":"met","sourceObjectId":"558110","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558111","source":"met","sourceObjectId":"558111","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558112","source":"met","sourceObjectId":"558112","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558113","source":"met","sourceObjectId":"558113","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558114","source":"met","sourceObjectId":"558114","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558115","source":"met","sourceObjectId":"558115","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
-{"key":"met:558116","source":"met","sourceObjectId":"558116","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
+{"key":"met:558110","source":"met","sourceObjectId":"558110","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558111","source":"met","sourceObjectId":"558111","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558112","source":"met","sourceObjectId":"558112","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558113","source":"met","sourceObjectId":"558113","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558114","source":"met","sourceObjectId":"558114","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558115","source":"met","sourceObjectId":"558115","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","kind":"jewelry","score":40}
+{"key":"met:558116","source":"met","sourceObjectId":"558116","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","kind":"jewelry","score":40}
 {"key":"met:558117","source":"met","sourceObjectId":"558117","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stone","score":10}
 {"key":"met:558118","source":"met","sourceObjectId":"558118","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":10}
 {"key":"met:558119","source":"met","sourceObjectId":"558119","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":10}
@@ -8418,7 +8418,7 @@
 {"key":"met:558130","source":"met","sourceObjectId":"558130","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Cupreous alloy","score":40}
 {"key":"met:558131","source":"met","sourceObjectId":"558131","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:558132","source":"met","sourceObjectId":"558132","objectClass":"carved-instrument","regionGroup":"egypt","culture":null,"medium":"Bronze or Copper Alloy","score":70}
-{"key":"met:558133","source":"met","sourceObjectId":"558133","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:558133","source":"met","sourceObjectId":"558133","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
 {"key":"met:558134","source":"met","sourceObjectId":"558134","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bronze or copper Alloy","score":10}
 {"key":"met:558135","source":"met","sourceObjectId":"558135","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Copper Alloy","score":10}
 {"key":"met:558138","source":"met","sourceObjectId":"558138","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Feldspar, faience","score":40}
@@ -8432,27 +8432,27 @@
 {"key":"met:558181","source":"met","sourceObjectId":"558181","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Shell","score":40}
 {"key":"met:558184","source":"met","sourceObjectId":"558184","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:558186","source":"met","sourceObjectId":"558186","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:558187","source":"met","sourceObjectId":"558187","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:558187","source":"met","sourceObjectId":"558187","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:558188","source":"met","sourceObjectId":"558188","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:558189","source":"met","sourceObjectId":"558189","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:558190","source":"met","sourceObjectId":"558190","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:558192","source":"met","sourceObjectId":"558192","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:558189","source":"met","sourceObjectId":"558189","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:558190","source":"met","sourceObjectId":"558190","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:558192","source":"met","sourceObjectId":"558192","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:558193","source":"met","sourceObjectId":"558193","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Mortar","score":10}
 {"key":"met:558194","source":"met","sourceObjectId":"558194","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:558195","source":"met","sourceObjectId":"558195","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:558196","source":"met","sourceObjectId":"558196","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:558197","source":"met","sourceObjectId":"558197","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
-{"key":"met:558198","source":"met","sourceObjectId":"558198","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:558195","source":"met","sourceObjectId":"558195","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:558196","source":"met","sourceObjectId":"558196","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:558197","source":"met","sourceObjectId":"558197","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
+{"key":"met:558198","source":"met","sourceObjectId":"558198","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:558199","source":"met","sourceObjectId":"558199","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558202","source":"met","sourceObjectId":"558202","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558203","source":"met","sourceObjectId":"558203","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558204","source":"met","sourceObjectId":"558204","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558245","source":"met","sourceObjectId":"558245","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:558246","source":"met","sourceObjectId":"558246","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":10}
-{"key":"met:558248","source":"met","sourceObjectId":"558248","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Amethyst","score":40}
+{"key":"met:558248","source":"met","sourceObjectId":"558248","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Amethyst","kind":"jewelry","score":40}
 {"key":"met:558249","source":"met","sourceObjectId":"558249","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558250","source":"met","sourceObjectId":"558250","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Greywacke","score":10}
-{"key":"met:558251","source":"met","sourceObjectId":"558251","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:558251","source":"met","sourceObjectId":"558251","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:558252","source":"met","sourceObjectId":"558252","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558253","source":"met","sourceObjectId":"558253","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558254","source":"met","sourceObjectId":"558254","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
@@ -8461,25 +8461,25 @@
 {"key":"met:558258","source":"met","sourceObjectId":"558258","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558259","source":"met","sourceObjectId":"558259","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stone","score":90}
 {"key":"met:558260","source":"met","sourceObjectId":"558260","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:558261","source":"met","sourceObjectId":"558261","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:558261","source":"met","sourceObjectId":"558261","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:558262","source":"met","sourceObjectId":"558262","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Copper alloy","score":90}
 {"key":"met:558263","source":"met","sourceObjectId":"558263","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Copper Alloy","score":90}
 {"key":"met:558265","source":"met","sourceObjectId":"558265","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558266","source":"met","sourceObjectId":"558266","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558267","source":"met","sourceObjectId":"558267","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:558268","source":"met","sourceObjectId":"558268","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:558268","source":"met","sourceObjectId":"558268","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:558271","source":"met","sourceObjectId":"558271","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
 {"key":"met:558276","source":"met","sourceObjectId":"558276","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558277","source":"met","sourceObjectId":"558277","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558278","source":"met","sourceObjectId":"558278","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:558279","source":"met","sourceObjectId":"558279","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:558279","source":"met","sourceObjectId":"558279","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:558281","source":"met","sourceObjectId":"558281","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:558282","source":"met","sourceObjectId":"558282","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
+{"key":"met:558282","source":"met","sourceObjectId":"558282","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","decorated":true,"score":60}
 {"key":"met:558283","source":"met","sourceObjectId":"558283","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558284","source":"met","sourceObjectId":"558284","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558285","source":"met","sourceObjectId":"558285","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
 {"key":"met:558287","source":"met","sourceObjectId":"558287","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery","score":60}
-{"key":"met:558293","source":"met","sourceObjectId":"558293","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, black and red paint","score":60}
+{"key":"met:558293","source":"met","sourceObjectId":"558293","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, black and red paint","decorated":true,"score":60}
 {"key":"met:558295","source":"met","sourceObjectId":"558295","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Indurated limestone","score":90}
 {"key":"met:558298","source":"met","sourceObjectId":"558298","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone, paint","score":90}
 {"key":"met:558299","source":"met","sourceObjectId":"558299","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Wood, paint, paste","score":90}
@@ -8488,7 +8488,7 @@
 {"key":"met:558304","source":"met","sourceObjectId":"558304","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
 {"key":"met:558305","source":"met","sourceObjectId":"558305","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Bronze or copper alloy","score":40}
 {"key":"met:558306","source":"met","sourceObjectId":"558306","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
-{"key":"met:558314","source":"met","sourceObjectId":"558314","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","score":60}
+{"key":"met:558314","source":"met","sourceObjectId":"558314","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Pottery, paint","decorated":true,"score":60}
 {"key":"met:558315","source":"met","sourceObjectId":"558315","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Granodiorite","score":90}
 {"key":"met:558317","source":"met","sourceObjectId":"558317","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
 {"key":"met:558318","source":"met","sourceObjectId":"558318","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
@@ -8497,7 +8497,7 @@
 {"key":"met:558321","source":"met","sourceObjectId":"558321","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Flint","score":10}
 {"key":"met:558322","source":"met","sourceObjectId":"558322","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Cupreous metal","score":90}
 {"key":"met:558323","source":"met","sourceObjectId":"558323","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
-{"key":"met:558326","source":"met","sourceObjectId":"558326","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, carnelian","score":40}
+{"key":"met:558326","source":"met","sourceObjectId":"558326","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold, carnelian","kind":"jewelry","score":40}
 {"key":"met:558327","source":"met","sourceObjectId":"558327","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Limestone","score":90}
 {"key":"met:558328","source":"met","sourceObjectId":"558328","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Limestone","score":10}
 {"key":"met:558329","source":"met","sourceObjectId":"558329","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
@@ -8603,8 +8603,8 @@
 {"key":"met:558522","source":"met","sourceObjectId":"558522","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Beryl (?)","score":40}
 {"key":"met:558523","source":"met","sourceObjectId":"558523","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Beryl (?)","score":40}
 {"key":"met:558524","source":"met","sourceObjectId":"558524","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Hematite","score":40}
-{"key":"met:558525","source":"met","sourceObjectId":"558525","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","score":40}
-{"key":"met:558526","source":"met","sourceObjectId":"558526","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","score":40}
+{"key":"met:558525","source":"met","sourceObjectId":"558525","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","kind":"jewelry","score":40}
+{"key":"met:558526","source":"met","sourceObjectId":"558526","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silver","kind":"jewelry","score":40}
 {"key":"met:558550","source":"met","sourceObjectId":"558550","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:558551","source":"met","sourceObjectId":"558551","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
 {"key":"met:558552","source":"met","sourceObjectId":"558552","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Faience","score":90}
@@ -8662,11 +8662,11 @@
 {"key":"met:558854","source":"met","sourceObjectId":"558854","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:558859","source":"met","sourceObjectId":"558859","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Mosaic glass","score":40}
 {"key":"met:558860","source":"met","sourceObjectId":"558860","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Mosaic glass","score":40}
-{"key":"met:558882","source":"met","sourceObjectId":"558882","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:558883","source":"met","sourceObjectId":"558883","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:558884","source":"met","sourceObjectId":"558884","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:558885","source":"met","sourceObjectId":"558885","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:558886","source":"met","sourceObjectId":"558886","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
+{"key":"met:558882","source":"met","sourceObjectId":"558882","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:558883","source":"met","sourceObjectId":"558883","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:558884","source":"met","sourceObjectId":"558884","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:558885","source":"met","sourceObjectId":"558885","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:558886","source":"met","sourceObjectId":"558886","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
 {"key":"met:558900","source":"met","sourceObjectId":"558900","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gilt glass","score":40}
 {"key":"met:558901","source":"met","sourceObjectId":"558901","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gilt glass","score":40}
 {"key":"met:558902","source":"met","sourceObjectId":"558902","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gilt glass","score":40}
@@ -8674,8 +8674,8 @@
 {"key":"met:558904","source":"met","sourceObjectId":"558904","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass, gold foil","score":40}
 {"key":"met:558905","source":"met","sourceObjectId":"558905","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"glass, gold foil","score":40}
 {"key":"met:558906","source":"met","sourceObjectId":"558906","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Silvered glass","score":40}
-{"key":"met:558907","source":"met","sourceObjectId":"558907","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
-{"key":"met:558908","source":"met","sourceObjectId":"558908","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
+{"key":"met:558907","source":"met","sourceObjectId":"558907","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
+{"key":"met:558908","source":"met","sourceObjectId":"558908","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","kind":"jewelry","score":40}
 {"key":"met:558909","source":"met","sourceObjectId":"558909","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glass","score":40}
 {"key":"met:558960","source":"met","sourceObjectId":"558960","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Obsidian","score":30}
 {"key":"met:558971","source":"met","sourceObjectId":"558971","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Stone","score":10}
@@ -8710,81 +8710,81 @@
 {"key":"met:559002","source":"met","sourceObjectId":"559002","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:559003","source":"met","sourceObjectId":"559003","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:559004","source":"met","sourceObjectId":"559004","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559005","source":"met","sourceObjectId":"559005","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, violet and yellow","score":40}
-{"key":"met:559006","source":"met","sourceObjectId":"559006","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, violet and yellow","score":40}
-{"key":"met:559007","source":"met","sourceObjectId":"559007","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, violet and yellow","score":40}
-{"key":"met:559008","source":"met","sourceObjectId":"559008","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, violet and yellow","score":40}
-{"key":"met:559009","source":"met","sourceObjectId":"559009","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, violet and yellow","score":40}
-{"key":"met:559010","source":"met","sourceObjectId":"559010","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559011","source":"met","sourceObjectId":"559011","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559012","source":"met","sourceObjectId":"559012","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559013","source":"met","sourceObjectId":"559013","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559014","source":"met","sourceObjectId":"559014","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559015","source":"met","sourceObjectId":"559015","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559016","source":"met","sourceObjectId":"559016","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559017","source":"met","sourceObjectId":"559017","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559018","source":"met","sourceObjectId":"559018","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559019","source":"met","sourceObjectId":"559019","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559020","source":"met","sourceObjectId":"559020","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559021","source":"met","sourceObjectId":"559021","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559022","source":"met","sourceObjectId":"559022","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559023","source":"met","sourceObjectId":"559023","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559024","source":"met","sourceObjectId":"559024","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559025","source":"met","sourceObjectId":"559025","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559026","source":"met","sourceObjectId":"559026","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559027","source":"met","sourceObjectId":"559027","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559028","source":"met","sourceObjectId":"559028","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559033","source":"met","sourceObjectId":"559033","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559034","source":"met","sourceObjectId":"559034","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559035","source":"met","sourceObjectId":"559035","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:559005","source":"met","sourceObjectId":"559005","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, violet and yellow","kind":"jewelry","score":40}
+{"key":"met:559006","source":"met","sourceObjectId":"559006","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, violet and yellow","kind":"jewelry","score":40}
+{"key":"met:559007","source":"met","sourceObjectId":"559007","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, violet and yellow","kind":"jewelry","score":40}
+{"key":"met:559008","source":"met","sourceObjectId":"559008","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, violet and yellow","kind":"jewelry","score":40}
+{"key":"met:559009","source":"met","sourceObjectId":"559009","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience, violet and yellow","kind":"jewelry","score":40}
+{"key":"met:559010","source":"met","sourceObjectId":"559010","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559011","source":"met","sourceObjectId":"559011","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559012","source":"met","sourceObjectId":"559012","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559013","source":"met","sourceObjectId":"559013","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559014","source":"met","sourceObjectId":"559014","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559015","source":"met","sourceObjectId":"559015","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559016","source":"met","sourceObjectId":"559016","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559017","source":"met","sourceObjectId":"559017","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559018","source":"met","sourceObjectId":"559018","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559019","source":"met","sourceObjectId":"559019","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559020","source":"met","sourceObjectId":"559020","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559021","source":"met","sourceObjectId":"559021","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559022","source":"met","sourceObjectId":"559022","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559023","source":"met","sourceObjectId":"559023","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559024","source":"met","sourceObjectId":"559024","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559025","source":"met","sourceObjectId":"559025","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559026","source":"met","sourceObjectId":"559026","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559027","source":"met","sourceObjectId":"559027","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559028","source":"met","sourceObjectId":"559028","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559033","source":"met","sourceObjectId":"559033","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559034","source":"met","sourceObjectId":"559034","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559035","source":"met","sourceObjectId":"559035","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
 {"key":"met:559036","source":"met","sourceObjectId":"559036","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:559037","source":"met","sourceObjectId":"559037","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:559038","source":"met","sourceObjectId":"559038","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559039","source":"met","sourceObjectId":"559039","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559040","source":"met","sourceObjectId":"559040","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559041","source":"met","sourceObjectId":"559041","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559042","source":"met","sourceObjectId":"559042","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559043","source":"met","sourceObjectId":"559043","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559044","source":"met","sourceObjectId":"559044","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559045","source":"met","sourceObjectId":"559045","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559046","source":"met","sourceObjectId":"559046","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559047","source":"met","sourceObjectId":"559047","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559048","source":"met","sourceObjectId":"559048","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559049","source":"met","sourceObjectId":"559049","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559050","source":"met","sourceObjectId":"559050","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559051","source":"met","sourceObjectId":"559051","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559052","source":"met","sourceObjectId":"559052","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559053","source":"met","sourceObjectId":"559053","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559054","source":"met","sourceObjectId":"559054","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559055","source":"met","sourceObjectId":"559055","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559056","source":"met","sourceObjectId":"559056","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559057","source":"met","sourceObjectId":"559057","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559058","source":"met","sourceObjectId":"559058","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559059","source":"met","sourceObjectId":"559059","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559060","source":"met","sourceObjectId":"559060","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559061","source":"met","sourceObjectId":"559061","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559062","source":"met","sourceObjectId":"559062","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559063","source":"met","sourceObjectId":"559063","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559064","source":"met","sourceObjectId":"559064","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559065","source":"met","sourceObjectId":"559065","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559066","source":"met","sourceObjectId":"559066","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559067","source":"met","sourceObjectId":"559067","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559068","source":"met","sourceObjectId":"559068","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559069","source":"met","sourceObjectId":"559069","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559070","source":"met","sourceObjectId":"559070","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559071","source":"met","sourceObjectId":"559071","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559072","source":"met","sourceObjectId":"559072","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559073","source":"met","sourceObjectId":"559073","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559074","source":"met","sourceObjectId":"559074","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559075","source":"met","sourceObjectId":"559075","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559076","source":"met","sourceObjectId":"559076","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:559039","source":"met","sourceObjectId":"559039","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559040","source":"met","sourceObjectId":"559040","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559041","source":"met","sourceObjectId":"559041","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559042","source":"met","sourceObjectId":"559042","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559043","source":"met","sourceObjectId":"559043","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559044","source":"met","sourceObjectId":"559044","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559045","source":"met","sourceObjectId":"559045","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559046","source":"met","sourceObjectId":"559046","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559047","source":"met","sourceObjectId":"559047","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559048","source":"met","sourceObjectId":"559048","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559049","source":"met","sourceObjectId":"559049","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559050","source":"met","sourceObjectId":"559050","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559051","source":"met","sourceObjectId":"559051","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559052","source":"met","sourceObjectId":"559052","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559053","source":"met","sourceObjectId":"559053","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559054","source":"met","sourceObjectId":"559054","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559055","source":"met","sourceObjectId":"559055","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559056","source":"met","sourceObjectId":"559056","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559057","source":"met","sourceObjectId":"559057","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559058","source":"met","sourceObjectId":"559058","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559059","source":"met","sourceObjectId":"559059","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559060","source":"met","sourceObjectId":"559060","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559061","source":"met","sourceObjectId":"559061","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559062","source":"met","sourceObjectId":"559062","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559063","source":"met","sourceObjectId":"559063","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559064","source":"met","sourceObjectId":"559064","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559065","source":"met","sourceObjectId":"559065","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559066","source":"met","sourceObjectId":"559066","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559067","source":"met","sourceObjectId":"559067","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559068","source":"met","sourceObjectId":"559068","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559069","source":"met","sourceObjectId":"559069","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559070","source":"met","sourceObjectId":"559070","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559071","source":"met","sourceObjectId":"559071","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559072","source":"met","sourceObjectId":"559072","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559073","source":"met","sourceObjectId":"559073","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559074","source":"met","sourceObjectId":"559074","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559075","source":"met","sourceObjectId":"559075","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559076","source":"met","sourceObjectId":"559076","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
 {"key":"met:559077","source":"met","sourceObjectId":"559077","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
 {"key":"met:559078","source":"met","sourceObjectId":"559078","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Faience","score":10}
 {"key":"met:559079","source":"met","sourceObjectId":"559079","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":30}
 {"key":"met:559080","source":"met","sourceObjectId":"559080","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":30}
 {"key":"met:559081","source":"met","sourceObjectId":"559081","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Faience","score":30}
-{"key":"met:559082","source":"met","sourceObjectId":"559082","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559083","source":"met","sourceObjectId":"559083","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
+{"key":"met:559082","source":"met","sourceObjectId":"559082","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559083","source":"met","sourceObjectId":"559083","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
 {"key":"met:559084","source":"met","sourceObjectId":"559084","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:559085","source":"met","sourceObjectId":"559085","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
 {"key":"met:559086","source":"met","sourceObjectId":"559086","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
@@ -8803,8 +8803,8 @@
 {"key":"met:559099","source":"met","sourceObjectId":"559099","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pottery","score":40}
 {"key":"met:559100","source":"met","sourceObjectId":"559100","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pottery","score":40}
 {"key":"met:559101","source":"met","sourceObjectId":"559101","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pottery","score":40}
-{"key":"met:559102","source":"met","sourceObjectId":"559102","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pottery","score":40}
-{"key":"met:559103","source":"met","sourceObjectId":"559103","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pottery","score":40}
+{"key":"met:559102","source":"met","sourceObjectId":"559102","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pottery","kind":"jewelry","score":40}
+{"key":"met:559103","source":"met","sourceObjectId":"559103","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pottery","kind":"jewelry","score":40}
 {"key":"met:559104","source":"met","sourceObjectId":"559104","objectClass":"carved-instrument","regionGroup":"egypt","culture":null,"medium":"Pottery","score":70}
 {"key":"met:559105","source":"met","sourceObjectId":"559105","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Pottery","score":10}
 {"key":"met:559106","source":"met","sourceObjectId":"559106","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Pottery","score":40}
@@ -8968,10 +8968,10 @@
 {"key":"met:559329","source":"met","sourceObjectId":"559329","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Glazed steatite","score":40}
 {"key":"met:559331","source":"met","sourceObjectId":"559331","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Lapis lazuli","score":40}
 {"key":"met:559332","source":"met","sourceObjectId":"559332","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
-{"key":"met:559336","source":"met","sourceObjectId":"559336","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559337","source":"met","sourceObjectId":"559337","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","score":40}
-{"key":"met:559338","source":"met","sourceObjectId":"559338","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","score":40}
-{"key":"met:559340","source":"met","sourceObjectId":"559340","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Quartz, crystal","score":40}
+{"key":"met:559336","source":"met","sourceObjectId":"559336","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559337","source":"met","sourceObjectId":"559337","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Faience","kind":"jewelry","score":40}
+{"key":"met:559338","source":"met","sourceObjectId":"559338","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Carnelian","kind":"jewelry","score":40}
+{"key":"met:559340","source":"met","sourceObjectId":"559340","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Quartz, crystal","kind":"jewelry","score":40}
 {"key":"met:559353","source":"met","sourceObjectId":"559353","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":30}
 {"key":"met:559354","source":"met","sourceObjectId":"559354","objectClass":"pottery","regionGroup":"egypt","culture":null,"medium":"Blue faience","score":30}
 {"key":"met:559355","source":"met","sourceObjectId":"559355","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Bronze","score":10}
