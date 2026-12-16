@@ -5,3 +5,7 @@ dist/
 __pycache__/
 *.pyc
 state/
+
+# Local notes
+v2.md
+v2_assets/
