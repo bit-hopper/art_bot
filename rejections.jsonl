@@ -4,3 +4,4 @@
 {"key":"smb:3026609","source":"smb","objectClass":"other-carved-cast","kind":"date","reason":"dated 1962, after 1956","at":"2026-12-16T09:17:39.012Z"}
 {"key":"smb:829457","source":"smb","objectClass":"other-carved-cast","kind":"date","reason":"dated 1978, after 1956","at":"2026-12-16T09:17:39.012Z"}
 {"key":"met:553294","source":"met","objectClass":"sculpture","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.88)","at":"2026-12-16T17:18:37.109Z"}
+{"key":"mia:27639","source":"mia","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks uncanny, like a corpse or a horror prop (score 0.23)","at":"2026-12-16T19:17:47.349Z"}
