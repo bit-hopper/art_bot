@@ -2,6 +2,8 @@
 
 Posts one Africana artwork an hour to Bluesky/AT Protocol, picked from open museum collections. Each post is the image, a short caption, and a reply with the museum's credit and a link to the object page. German and French descriptions are auto-translated with DeepL and marked "[auto-translated]". Threads integration is scheduled next.
 
+Version 0.3.0 (2026-12-15): withered or corroded metal and blank placeholder pictures are refused by image checks, human hair and corpse-like objects are blocked, posts whose record describes nudity carry Bluesky's nudity label, the Louvre's Egyptian pieces are limited to the New Kingdom, and the pick favours the Swahili Coast, Akan and Asante work, Islamic art from across Africa, jewellery and decorated whole pottery. The Royal Museum for Central Africa is available as an optional source.
+
 Version 0.2.0 (2026-11-05): the bot now favours whole, refined objects (more pottery and Benin works, fewer small Egyptian pieces) and skips explicit, corroded or dull catalogue-style objects.
 
 ## Sources
