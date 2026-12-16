@@ -1,0 +1,84 @@
+{
+ "id": 238616,
+ "title": "Série Jogos de Búzios \"Fala Xangô-Agodô\"",
+ "url": "https://museuafrobrasil.org.br/acervo/serie-jogos-de-buzios-fala-xango-agodo/",
+ "thumbnail": {
+  "full": [
+   "https://museuafrobrasil.org.br/wp-content/uploads/2025/11/cropped-AMAB_0868_FR.jpg",
+   707,
+   1000,
+   false,
+   "VWOM,0af%$oM?bR6WBkWjtt7_NoMMwj[IU.RjtVZa}M{"
+  ]
+ },
+ "metadata": {
+  "numero-de-registro": {
+   "name": "Número de registro",
+   "id": 120,
+   "value_as_string": "MAB_3669"
+  },
+  "classificacao": {
+   "name": "Classificação",
+   "id": 173,
+   "value_as_string": "Linguagens Visuais > serigrafia"
+  },
+  "autoria": {
+   "name": "Autoria/Grupo cultural",
+   "id": 205,
+   "value_as_string": "Ronaldo Rego gravurista \n",
+   "value": [
+    [
+     {
+      "metadatum_id": 1121,
+      "value": "238540",
+      "parent_meta_id": 2276286,
+      "value_as_html": "<a data-linkto='item' data-id='238540' href='https://museuafrobrasil.org.br/pessoas-grupos-instituicoes-organizacoes/ronaldo-rego/'>Ronaldo Rego</a>",
+      "value_as_string": "Ronaldo Rego"
+     },
+     {
+      "metadatum_id": 213,
+      "value": "gravurista",
+      "parent_meta_id": 2276286,
+      "value_as_html": "gravurista",
+      "value_as_string": "gravurista"
+     }
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data",
+   "id": 280,
+   "value_as_string": "1998"
+  },
+  "local-de-producao": {
+   "name": "Local de produção",
+   "id": 338,
+   "value_as_string": ""
+  },
+  "dimensoes-2": {
+   "name": "Dimensões",
+   "id": 1072,
+   "value_as_string": "100,5 x 70,0 cm"
+  },
+  "descricao": {
+   "name": "Descrição",
+   "id": 112,
+   "value_as_string": ""
+  },
+  "materiais-e-tecnicas": {
+   "name": "Materiais e técnicas",
+   "id": 1579,
+   "value_as_string": "serigrafia sobre papel"
+  },
+  "creditos-de-imagem": {
+   "name": "Créditos de imagem",
+   "id": 3174,
+   "value_as_string": "Márcia Gabriel | Museu Afro Brasil"
+  },
+  "tipo-de-direito-autoral-2": {
+   "name": "Tipo de direito autoral",
+   "id": 3138,
+   "value_as_string": ""
+  }
+ }
+}

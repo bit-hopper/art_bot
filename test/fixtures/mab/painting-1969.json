@@ -1,0 +1,77 @@
+{
+ "id": 69918,
+ "title": "sem título",
+ "url": "https://museuafrobrasil.org.br/acervo/sem-titulo-130/",
+ "thumbnail": {
+  "full": [
+   "https://museuafrobrasil.org.br/wp-content/uploads/tainacan-items/107/69918/AMAB_2008_FF.jpg",
+   2000,
+   1647,
+   false,
+   "V4P?:h00Rj~qM{of%MRjWBRjD%%MRjayofj[%M-;RjRj"
+  ]
+ },
+ "metadata": {
+  "numero-de-registro": {
+   "name": "Número de registro",
+   "id": 120,
+   "value_as_string": "MAB_3570"
+  },
+  "classificacao": {
+   "name": "Classificação",
+   "id": 173,
+   "value_as_string": "Linguagens Visuais > pintura"
+  },
+  "autoria": {
+   "name": "Autoria/Grupo cultural",
+   "id": 205,
+   "value_as_string": "Solano Trindade (Francisco Solano Trindade) \n",
+   "value": [
+    [
+     {
+      "metadatum_id": 1121,
+      "value": "69446",
+      "parent_meta_id": 623582,
+      "value_as_html": "<a data-linkto='item' data-id='69446' href='https://museuafrobrasil.org.br/pessoas-grupos-instituicoes-organizacoes/solano-trindade-francisco-solano-trindade/'>Solano Trindade (Francisco Solano Trindade)</a>",
+      "value_as_string": "Solano Trindade (Francisco Solano Trindade)"
+     }
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data",
+   "id": 280,
+   "value_as_string": "1969"
+  },
+  "local-de-producao": {
+   "name": "Local de produção",
+   "id": 338,
+   "value_as_string": ""
+  },
+  "dimensoes-2": {
+   "name": "Dimensões",
+   "id": 1072,
+   "value_as_string": "59,1 x 69,7 x 4 cm"
+  },
+  "descricao": {
+   "name": "Descrição",
+   "id": 112,
+   "value_as_string": ""
+  },
+  "materiais-e-tecnicas": {
+   "name": "Materiais e técnicas",
+   "id": 1579,
+   "value_as_string": "óleo sobre tela"
+  },
+  "creditos-de-imagem": {
+   "name": "Créditos de imagem",
+   "id": 3174,
+   "value_as_string": "Márcia Gabriel | Museu Afro Brasil"
+  },
+  "tipo-de-direito-autoral-2": {
+   "name": "Tipo de direito autoral",
+   "id": 3138,
+   "value_as_string": "protegido por direitos autorais"
+  }
+ }
+}

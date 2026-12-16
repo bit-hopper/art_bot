@@ -3,6 +3,7 @@ import { enabledSourceIds } from "../config.js";
 import { AicAdapter } from "./aic.js";
 import { ClevelandAdapter } from "./cleveland.js";
 import { LouvreAdapter, type LouvreCacheEntry, type LouvreIdsEntry } from "./louvre.js";
+import { MabAdapter } from "./mab.js";
 import { MetAdapter, type MetCacheEntry } from "./met.js";
 import { MiaAdapter } from "./mia.js";
 import { NmafaAdapter } from "./nmafa.js";
@@ -18,6 +19,7 @@ const FACTORIES: Record<string, () => MuseumAdapter> = {
   mia: () => new MiaAdapter(),
   nmafa: () => new NmafaAdapter(),
   rmca: () => new RmcaAdapter(),
+  mab: () => new MabAdapter(),
   louvre: () => new LouvreAdapter(undefined, undefined, undefined, { cache: new JsonCache<LouvreCacheEntry>(louvreCacheFile()), idsCache: new JsonCache<LouvreIdsEntry>(louvreIdsFile()) }),
 };
 

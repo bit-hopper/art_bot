@@ -1,0 +1,77 @@
+{
+ "id": 238725,
+ "title": "Oficio de negros - sapateiro",
+ "url": "https://museuafrobrasil.org.br/acervo/oficio-de-negros-sapateiro/",
+ "thumbnail": {
+  "full": [
+   "https://museuafrobrasil.org.br/wp-content/uploads/2025/11/cropped-MAB_0364_FR.jpg",
+   999,
+   787,
+   false,
+   "VUO3wi%MxuE1_2~qofRjoLM{xaRjbHxuIVofj[j[WCt7"
+  ]
+ },
+ "metadata": {
+  "numero-de-registro": {
+   "name": "Número de registro",
+   "id": 120,
+   "value_as_string": "MAB_0364"
+  },
+  "classificacao": {
+   "name": "Classificação",
+   "id": 173,
+   "value_as_string": "Linguagens Visuais > pintura"
+  },
+  "autoria": {
+   "name": "Autoria/Grupo cultural",
+   "id": 205,
+   "value_as_string": "autoria não identificada \n",
+   "value": [
+    [
+     {
+      "metadatum_id": 1121,
+      "value": "1462",
+      "parent_meta_id": 2277241,
+      "value_as_html": "<a data-linkto='item' data-id='1462' href='https://museuafrobrasil.org.br/pessoas-grupos-instituicoes-organizacoes/autoria-nao-identificada/'>autoria não identificada</a>",
+      "value_as_string": "autoria não identificada"
+     }
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data",
+   "id": 280,
+   "value_as_string": "c. 1829"
+  },
+  "local-de-producao": {
+   "name": "Local de produção",
+   "id": 338,
+   "value_as_string": ""
+  },
+  "dimensoes-2": {
+   "name": "Dimensões",
+   "id": 1072,
+   "value_as_string": "17,8 x 23 cm"
+  },
+  "descricao": {
+   "name": "Descrição",
+   "id": 112,
+   "value_as_string": ""
+  },
+  "materiais-e-tecnicas": {
+   "name": "Materiais e técnicas",
+   "id": 1579,
+   "value_as_string": "Aquarela, guache e tinta ferrogálica sobre papel"
+  },
+  "creditos-de-imagem": {
+   "name": "Créditos de imagem",
+   "id": 3174,
+   "value_as_string": "Márcia Gabriel | Museu Afro Brasil"
+  },
+  "tipo-de-direito-autoral-2": {
+   "name": "Tipo de direito autoral",
+   "id": 3138,
+   "value_as_string": ""
+  }
+ }
+}

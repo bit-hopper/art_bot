@@ -18,6 +18,7 @@ profiles:
         factor: 10
         regions: [north-africa]   # about 640 index rows; most are class `other`, so the 0.5 class boost and the post-fetch material rules still apply
         terms: [islamic, islamique, islamisch, muslim, mamluk, mameluk, mamluke, fatimid, fatimide, abbasid, ayyubid, tulunid, ikhshidid, umayyad, ottoman, caliphate, sultanate, somali, somalia, mauritania, mauritanian, moorish, harari, omani]   # AIC's "Islamic (culture or style)", Cleveland's "Egypt, Mamluk sultanate" and "Fatimid period" rows; the dynasties name Egyptian pieces (an Egyptian row with no culture, SMB's mostly, is not caught)
+      afro_artist_boost: 4      # owner 2026-12-16: works by the Afro-Brazilian artists listed under mab in sources.yaml are drawn 4 times as often (rows carry `afroArtist` after the next Museu Afro Brasil index build)
       named_boost: 5            # owner 2026-12-15: a New Kingdom piece that bears a name (the Louvre's namesAndTitles: whose it was, who dedicated it) is drawn 5 times as often; rows carry it after the next Louvre index build
       precious_egypt:           # owner 2026-12-15: the Met's ivory whip handle in the shape of a horse (544853) and ivory gazelle (544068) "bear the awe factor" and were not coming up (class `other` weight 10; "figurine" kept 1 in 10). Egyptian rows in these materials: 2,349 rows, 2.1% of the draw before
         boost: 3
@@ -39,17 +40,17 @@ profiles:
         terms: [baule, baoule, baoulé, akan, asante, ashanti, fante, hausa, nubia, nubian, nubien, kush, kushite, koush, meroitic, meroe, kerma, napatan, napata, mali, timbuktu, tombouctou, dogon, songhai, songhay, nok, mauretania, amazigh, berber, tuareg, touareg, sahel, mansa, libya, libyan, morocco, moroccan, algeria, algerian, capsian, phoenician, punic, carthage, aterian, swahili, zanzibar, mombasa, lamu, kilwa, bajuni, mijikenda, comoros, comorian, comoran, mayotte, mozambique, mozambican, makonde, makua]   # owner 2026-12-15: the Swahili Coast and its neighbours (Zanzibar, Mombasa, Lamu, Kilwa, the Comoros, Mozambique); moved here from the Islamic terms so Swahili pieces are boosted whether or not they are Islamic. Not "kenya" or "tanzania" alone: they would also take the inland peoples. Not "roman" or "islamic": they mostly tag Egyptian pieces (132 and 34 rows)
       material:                 # owner 2026-11-05: refined taste (cast brass, carved ivory and stone); a bellows of fur, leather and raffia is not what the feed is for
         boost: 2                # a row whose index medium names one of boost_terms is drawn twice as often
-        boost_terms: [brass, bronze, messing, copper, kupfer, gold, silver, silber, ivory, elfenbein, marble, marmor, quartzite, quarzit, granite, granit, limestone, kalkstein, sandstone, sandstein, alabaster, ebony, ebenholz, stone, stein]
+        boost_terms: [brass, bronze, messing, copper, kupfer, gold, silver, silber, ivory, elfenbein, marble, marmor, quartzite, quarzit, granite, granit, limestone, kalkstein, sandstone, sandstein, alabaster, ebony, ebenholz, stone, stein, latão, cobre, ouro, prata, marfim, mármore, granito, calcário, arenito, alabastro, ébano, pedra]   # latão onward: Portuguese (Museu Afro Brasil, owner 2026-12-15)
         organic: 0.25           # class `other` only: a medium naming one of organic_terms (and no boost term) is drawn a quarter as often
-        organic_terms: [fur, pelt, hide, skin, leather, raffia, fell, leder, haut, fibre, fiber, grass, gras, pflanzenfaser, cloth, textile, textil, cotton, baumwolle, linen, leinen, stoff, raphia, rafia, palmfaser, kürbis, kürbisschale, gourd, kalebasse, calabash, papyrus, pergament, parchment]
+        organic_terms: [fur, pelt, hide, skin, leather, raffia, fell, leder, haut, fibre, fiber, grass, gras, pflanzenfaser, cloth, textile, textil, cotton, baumwolle, linen, leinen, stoff, raphia, rafia, palmfaser, kürbis, kürbisschale, gourd, kalebasse, calabash, papyrus, pergament, parchment, couro, pele, palha, fibra, algodão, tecido, cabaça, linho, ráfia]   # couro onward: Portuguese
       catch_all:                # after the fetch, class `other` only, from the record's own medium
         organic_accept: 0.2     # a medium naming one of material.organic_terms is kept 1 time in 5
         unrefined_accept: 0.5   # ...otherwise, a medium naming none of refined_terms is kept 1 time in 2
-        refined_terms: [brass, bronze, messing, bronzen, copper, kupfer, gold, silver, silber, ivory, elfenbein, stone, stein, marble, marmor, quartzite, granite, granit, limestone, sandstone, alabaster, terracotta, ceramic, pottery, keramik, ton, glass, glas, faience, fayence, ebony, ebenholz]
+        refined_terms: [brass, bronze, messing, bronzen, copper, kupfer, gold, silver, silber, ivory, elfenbein, stone, stein, marble, marmor, quartzite, granite, granit, limestone, sandstone, alabaster, terracotta, ceramic, pottery, keramik, ton, glass, glas, faience, fayence, ebony, ebenholz, latão, cobre, ouro, prata, marfim, pedra, mármore, granito, calcário, arenito, alabastro, terracota, cerâmica, barro, vidro, ébano]   # latão onward: Portuguese
       low_interest:
         accept: 0.25            # a record that matches is kept 1 time in 4
         max_rejects: 12
-        terms: [fragment, bruchstück, sherd, scherbe, tesson]
+        terms: [fragment, bruchstück, sherd, scherbe, tesson, fragmento, fragmentos]
         casts:                  # owner 2026-12-15: plaster casts of masks and sculptures are copies with no awe; checked first, so Benin casts are not spared by the culture boost
           accept: 0.1           # kept 1 time in 10
           terms: [gipsabguss, gipsabgüsse, abguss, abgüsse, "plaster cast", "plaster casts", moulage]

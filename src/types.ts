@@ -8,12 +8,13 @@ export type ObjectClass =
   | "specimen"
   | "archive";
 
-export type RegionGroup = "sub-saharan" | "north-africa" | "egypt" | "unspecified-africa";
+/** `diaspora`: made in the Americas by or for the African diaspora (owner 2026-12-15); the other four are Africa. */
+export type RegionGroup = "sub-saharan" | "north-africa" | "egypt" | "unspecified-africa" | "diaspora";
 
 /**
  * `reserved`: no open licence (missing, "all rights reserved", in copyright); still posted, with the museum's own
  * rights statement and credit (owner decision 2026-10-08). `blocked` is only for objects with nothing to post
- * (no image), that the sensitive-object denylist rejects, or whose stated place of manufacture is outside Africa.
+ * (no image), that the sensitive-object denylist rejects, or whose stated place of manufacture is outside Africa (and, for the diaspora sources, outside the Americas).
  */
 export type RightsStatus = "open" | "attributed" | "attributed-nc" | "reserved" | "blocked";
 
@@ -69,6 +70,8 @@ export interface IndexRow {
   decorated?: true;
   /** Set when the object bears a name (the Louvre's `namesAndTitles`: the person it was made for or dedicated by). Only on New Kingdom rows today; see `TasteConfig.named_boost`. */
   named?: true;
+  /** Set when the work is by an Afro-Brazilian artist from the source's own list (Museu Afro Brasil only today); see `TasteConfig.afro_artist_boost`. */
+  afroArtist?: true;
   /** class weight x quality factor (spec 4.2). */
   score: number;
 }

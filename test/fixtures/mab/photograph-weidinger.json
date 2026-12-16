@@ -1,0 +1,84 @@
+{
+ "id": 394786,
+ "title": "Povo Gan-Kan Iya - Rei dos Gan",
+ "url": "https://museuafrobrasil.org.br/acervo/povo-gan-kan-iya-rei-dos-gan-2/",
+ "thumbnail": {
+  "full": [
+   "https://museuafrobrasil.org.br/wp-content/uploads/2026/06/0134-scaled.jpg",
+   1703,
+   2560,
+   false,
+   "V5BzC400~q9F?b00M{-;9FRjWBRjRjM{D%9F-;M{%MWB"
+  ]
+ },
+ "metadata": {
+  "numero-de-registro": {
+   "name": "Número de registro",
+   "id": 120,
+   "value_as_string": "AMAB_1967"
+  },
+  "classificacao": {
+   "name": "Classificação",
+   "id": 173,
+   "value_as_string": "Linguagens Visuais > fotografia"
+  },
+  "autoria": {
+   "name": "Autoria/Grupo cultural",
+   "id": 205,
+   "value_as_string": "Alfred Weidinger fotógrafo(a) \n",
+   "value": [
+    [
+     {
+      "metadatum_id": 1121,
+      "value": "261004",
+      "parent_meta_id": 3693696,
+      "value_as_html": "<a data-linkto='item' data-id='261004' href='https://museuafrobrasil.org.br/pessoas-grupos-instituicoes-organizacoes/alfred-weidinger/'>Alfred Weidinger</a>",
+      "value_as_string": "Alfred Weidinger"
+     },
+     {
+      "metadatum_id": 213,
+      "value": "fotógrafo(a)",
+      "parent_meta_id": 3693696,
+      "value_as_html": "fotógrafo(a)",
+      "value_as_string": "fotógrafo(a)"
+     }
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data",
+   "id": 280,
+   "value_as_string": "27/12/2012"
+  },
+  "local-de-producao": {
+   "name": "Local de produção",
+   "id": 338,
+   "value_as_string": "África > Burquina Fasso > Obiré"
+  },
+  "dimensoes-2": {
+   "name": "Dimensões",
+   "id": 1072,
+   "value_as_string": "147 x 99 x 4,5 cm"
+  },
+  "descricao": {
+   "name": "Descrição",
+   "id": 112,
+   "value_as_string": ""
+  },
+  "materiais-e-tecnicas": {
+   "name": "Materiais e técnicas",
+   "id": 1579,
+   "value_as_string": "impressão digital sobre papel Canson"
+  },
+  "creditos-de-imagem": {
+   "name": "Créditos de imagem",
+   "id": 3174,
+   "value_as_string": ""
+  },
+  "tipo-de-direito-autoral-2": {
+   "name": "Tipo de direito autoral",
+   "id": 3138,
+   "value_as_string": "protegido por direitos autorais"
+  }
+ }
+}

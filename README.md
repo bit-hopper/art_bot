@@ -8,7 +8,7 @@ Version 0.2.0 (2026-11-05): the bot now favours whole, refined objects (more pot
 
 ## Sources
 
-Staatliche Museen zu Berlin, The Met, Cleveland Museum of Art, Art Institute of Chicago, Minneapolis Institute of Art, Smithsonian National Museum of African Art, and the Louvre. Objects made in Africa are in scope, which includes ancient Egypt. Human remains and some other categories are filtered out (see `config/denylist.yaml`, `config/filters.yaml`).
+Staatliche Museen zu Berlin, The Met, Cleveland Museum of Art, Art Institute of Chicago, Minneapolis Institute of Art, Smithsonian National Museum of African Art, the Louvre, and the Museu Afro Brasil (São Paulo). Objects made in Africa are in scope, which includes ancient Egypt, and so are objects made in the Americas by the African diaspora (the Museu Afro Brasil is the first source for these; more are planned). Human remains and some other categories are filtered out (see `config/denylist.yaml`, `config/filters.yaml`).
 
 ## How it works
 

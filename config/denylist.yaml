@@ -7,7 +7,7 @@ provenance_flags: [punitive expedition, looted, loot, seized, confiscated, resti
 # Matched in title, object type, description and provenance. The museum's own wording, not our inference.
 # "mummified" alone is not a term (owner 2026-12-15: AIC 135132, a box for a mummified animal with a cobra figure, was refused): only wording that
 # says the remains are human ("human remains", "mummified body", ...). "mummy of" and "momie de" are unchanged and still block.
-blocked_terms: [and mummy, mummy of, "mummified human", "mummified bod", "mummified person", "mummified child", "mummified individual", "mummified corpse", "mummified head", "mummified hand", human remains, skeletal remains, human bone, menschliche überreste, menschliche knochen, momie de, et momie, "momie humaine", "corps momifié", "corps momifie", restes humains, ossements humains, gender-restricted, secret/sacred, sacred/secret, restricted viewing, not for public display, culturally sensitive]
+blocked_terms: [and mummy, mummy of, "mummified human", "mummified bod", "mummified person", "mummified child", "mummified individual", "mummified corpse", "mummified head", "mummified hand", human remains, skeletal remains, human bone, menschliche überreste, menschliche knochen, momie de, et momie, "momie humaine", "corps momifié", "corps momifie", restes humains, ossements humains, "restos mortais", "restos humanos", "ossos humanos", múmia, mumia, gender-restricted, secret/sacred, sacred/secret, restricted viewing, not for public display, culturally sensitive]
 
 # Matched as whole tokens of the object type only, so "Mumienmaske" (a mask) is not caught.
 blocked_type_tokens: [mummy, mumie, momie, skull, schädel, crâne, skeleton, skelett, squelette, bone, knochen]
@@ -16,7 +16,7 @@ blocked_type_tokens: [mummy, mumie, momie, skull, schädel, crâne, skeleton, sk
 # type or medium (the museum's own wording, not the description) names one of these is a photograph; src/people.ts then asks a
 # vision model whether a real person is visible, and the post is refused unless the answer is a clear "none" (no key = refused).
 # Same token rules as blocked_terms.
-photograph_terms: [photo, fotografie, foto, daguerreotype, ambrotype, tintype, cyanotype, "silver print", "albumen print", "salt print", "platinum print", "carbon print", chromogenic, "inkjet print", "pigment print", c-print, polaroid, "glass negative", "film negative", "lantern slide", stereograph, "épreuve argentique", "tirage argentique"]
+photograph_terms: [photo, fotografie, foto, daguerreotype, ambrotype, tintype, cyanotype, "silver print", "albumen print", "salt print", "platinum print", "carbon print", chromogenic, "inkjet print", "pigment print", c-print, polaroid, fotografia, daguerreótipo, "glass negative", "film negative", "lantern slide", stereograph, "épreuve argentique", "tirage argentique", "fotográfic", ampliação, "impressão digital", "gelatina e prata", cianótipo]
 
 # Phrases that contain a blocked word but are not remains: removed from the text before the checks above (owner, 2026-10-08:
 # human remains and bodies are never posted; a label tied to a mummy is a tag, not a body).
@@ -26,7 +26,7 @@ allowed_phrases: [étiquette de momie, etiquette de momie, mummy label]
 # with plastic and synthetic cloth got through). Matched in the medium and title only, with the classifier's token rules:
 # "plastik" is left out because German "Plastik" means sculpture, and descriptions are skipped because "plastic" also
 # appears there as an art-historical adjective ("plastic modelling").
-modern_material_terms: [kunststoff, kunstharz, kunstfaser, styropor, styrofoam, polystyrene, polystyrol, polyester, polyurethane, polyurethan, nylon, acrylic, acryl, plexiglas, perspex, vinyl, pvc, lycra, synthetic, synthetisch, synthétique, plastic, "matière plastique", plastique]
+modern_material_terms: [kunststoff, kunstharz, kunstfaser, styropor, styrofoam, polystyrene, polystyrol, polyester, polyurethane, polyurethan, nylon, acrylic, acryl, plexiglas, perspex, vinyl, pvc, lycra, synthetic, synthetisch, synthétique, plastic, "matière plastique", plastique, plástico, sintético, sintética, poliéster, isopor]   # plástico onward: Portuguese. "acrílica" (acrylic paint on canvas) is left out on purpose
 
 # Explicit sexual content (owner, 2026-11-05: the bot posted phallic figures). Two lists, both with the classifier's token rules
 # ("ithyphallic" is caught by "phallic", "Penisfutteral" by "penis"), both on the museum's own wording only.
@@ -36,18 +36,38 @@ explicit_terms: [phallus, phallic, phallique, phallisch, phallos, priap]
 # on a "circumcised penis", an SMB statue with "erotischer Ausstrahlung") and those objects are fine.
 explicit_title_terms: [penis, pénis, genital, génital, geschlechtsteil, "sexual organ", erotic, erotique, érotique, erotisch, erotik, ejaculat, "sexual intercourse", geschlechtsverkehr, "rapport sexuel"]
 
+# Inhumane subjects (owner, 2026-12-16: "any artwork that depicts or has to do with the enslavement of Black Brazilians and Africans, instruments of
+# torture, human bodies, i.e. any inhumane artwork"). Refused outright on the museum's own wording: title, object type, medium and description (not
+# provenance: "acquired in the slave trade era" says nothing about the object). Classifier token rules, so a stem catches its forms (escrav = escravo,
+# escrava, escravizado, escravidão). Kept to enslavement, punishment and torture. Words about dead or mutilated bodies ("corpse", "decapitated") are NOT
+# here: they sit in the descriptions of Egyptian coffins and statues (the benchmark post cleveland:129226 says "corpse"), so the Museu Afro Brasil keeps its own
+# in sources.yaml. "tronco" (a tree trunk) and "corrente" (a necklace chain) are left out for the same reason. It only reaches what a record says in words: the Museu Afro Brasil tags
+# no subjects, so a piece with a bare title still needs an eye on the image.
+inhumane_terms: [escrav, negreiro, senzala, grilhão, grilhões, grilhao, grilhoes, algema, algemas, açoite, açoites, açoitado, açoitamento, acoite, chicote, palmatória, palmatoria, pelourinho, libambo, gargalheira, "ferro de marcar", "maus-tratos", "maus tratos", castigo, castigos, punição, punicao, tortura, torturado, torturada, suplício, suplicio, linchamento,
+  slave, slaves, slavery, enslave, enslaved, enslavement, "slave trade", shackle, shackles, whipping, flogging, lynching, torture, tortured, "instrument of torture", "instruments of torture", "branding iron",
+  sklave, sklaven, sklavin, sklaverei, versklavt, folter, gefoltert, folterwerkzeug, auspeitschung,
+  esclave, esclaves, esclavage, "traite négrière", supplice, torturé]
+
+# Nudity image check (owner 2026-12-16: "we need a nudity filter"). The bot's CLIP model asks whether the picture is a nude figure (src/nudity.ts); a picture scoring from the
+# threshold is refused and the pick re-drawn. Only for the listed sources: it sees painted and drawn people but not carved or cast figures (eight nude sculptures, v2.md), so
+# the African museums are left out and nude sculpture stays with the museum-wording label below. Fails closed. 0 turns it off.
+# Calibrated on the Museu Afro Brasil: three nudes 0.83 to 0.99, everything else 0.70 or less, so 0.6 (it also refuses two clothed portraits at 0.66 and 0.70).
+nudity_image_threshold: 0.6
+nudity_image_sources: [mab]
+nudity_image_classes: [other]   # paintings, drawings, prints. Not sculpture: on 80 random Museu Afro Brasil sculptures the check scored 25 (31%) over 0.6, so it would refuse a third of the pool for no gain
+
 # Sensitive media (owner, 2026-11-09: a Benin plaque of "three unclothed young men" went out unlabelled). Not a block: the post goes
 # out with the Bluesky "nudity" self-label, which blurs the image behind a click for people who filter it. Title, type, medium and
 # description, the museum's own wording, with the classifier's token rules. Kept to plain nudity words; "breasts" is left out
 # because it describes most female figures. Edit freely: the list is the whole rule.
-sensitive_nudity_terms: [nude, nudity, naked, unclothed, undressed, bare-breasted, topless, nackt, nackte, nackten, nackter, nacktheit, unbekleidet, unbekleidete, unbekleideten, unbekleideter, entblößt, nudité, dénudé, "seins nus", "torse nu"]
+sensitive_nudity_terms: [nude, nudity, naked, unclothed, undressed, bare-breasted, topless, nackt, nackte, nackten, nackter, nacktheit, unbekleidet, unbekleidete, unbekleideten, unbekleideter, entblößt, nudité, dénudé, "seins nus", "torse nu", "seios nus", "seio nu", "corpo nu", "mulher nua", "homem nu", "figura nua", "nu feminino", "nu masculino", nudez, desnudo, desnuda, seminu, seminua]
 
 # Condition (owner, 2026-11-05: a heavily corroded, encrusted Osiris bronze was posted). Title, type, medium and description,
 # the museum's own wording. Only words that say the object itself is corroded or crusted over; "patina" is left out because a
 # green patina on a clean bronze is normal. The image check in src/condition.ts covers records that say nothing.
 condition_image_threshold: 0.6    # calibrated 2026-11-05 on the 582 posted images: flags about 1 in 10, mostly SMB colour-chart shots, fragments, ostraca and encrusted bronzes
 condition_fail_closed_sources: [louvre, smb, met]   # owner 2026-11-06: corroded bronzes come from these; if the model cannot run, refuse the pick (the next hour retries) rather than post unchecked
-condition_terms: [corroded, corrosion, encrusted, encrustation, concretion, korrodiert, korrosion, verkrustet, verkrustung, corrodé, corrodée, incrusté, incrustée, concrétion, oxydé]
+condition_terms: [corroded, corrosion, encrusted, encrustation, concretion, korrodiert, korrosion, verkrustet, verkrustung, corrodé, corrodée, incrusté, incrustée, concrétion, oxydé, corroído, corroída, corrosão, enferrujado, enferrujada, oxidado, oxidada, incrustado, incrustada]
 
 # Withered metal (owner 2026-12-15: "such withered artifacts lack any awe"; a corroded Osiris bronze got through at 0.54 on the check above
 # because it lumps a ruler or colour chart in with corrosion). For a record whose medium or object type names one of these metals, the
@@ -60,13 +80,13 @@ metal_corrosion_threshold: 0.65
 # Judged as jewellery, not as metal: a necklace's beauty is in its beads, amber and silverwork, and the model reads those as dull metal.
 # Whole words in the title or object type. Bracelets, rings and cuffs are not exempt (a green corroded bracelet scored 0.78).
 metal_check_exempt_terms: [necklace, collier, halskette, kette, tasdit]
-metal_medium_terms: [bronze, copper, kupfer, cuivre, cuivreux, brass, messing, laiton, iron, eisen, fer, metal, metall, métal, alloy, legierung, alliage, silver, silber, argent]   # lead and tin are left out: "lead glaze" and "tin glaze" describe pottery
+metal_medium_terms: [bronze, copper, kupfer, cuivre, cuivreux, brass, messing, laiton, iron, eisen, fer, metal, metall, métal, alloy, legierung, alliage, silver, silber, argent, ferro, cobre, latão, prata, liga]   # lead and tin are left out: "lead glaze" and "tin glaze" describe pottery
 
 # Human hair (owner, 2026-11-12: smb:223559, a Bafo "menschlicher Kopf" that "looks like a corpse"; "no human hair"). Supersedes the
 # 2026-11-0x ruling that hair as a decorative material was fine. Blocked whenever the medium or title names human hair, museum wording in
 # the original language (the check runs before translation). Plain "hair", "Haar" or animal hair is untouched. The look of the object
 # (teeth, a realistic face) is judged by the image check below, not by these words: a boar mask with teeth (smb Yoruba "Maske") must stay.
-human_hair_terms: ["haar (menschlich)", "haar (mensch)", "haare (menschlich)", "menschenhaar", "menschenhaare", "menschliches haar", "menschliche haare", "haar, menschlich", "human hair", "hair (human)", "hair, human", "cheveux humains", "cheveu humain", "cheveux (humains)"]
+human_hair_terms: ["haar (menschlich)", "haar (mensch)", "haare (menschlich)", "menschenhaar", "menschenhaare", "menschliches haar", "menschliche haare", "haar, menschlich", "human hair", "hair (human)", "hair, human", "cheveux humains", "cheveu humain", "cheveux (humains)", "cabelo humano", "cabelos humanos", "cabelo (humano)"]
 
 # No awe (owner 2026-12-15: the Louvre's "serviteur funéraire" shabtis, 51 of the bot's 1511 posts to date and 10 since the 1-in-10 shabti
 # rule, were all "very ugly, no awe at all"; and 2026-12-15 the Louvre's "stèle cintrée", round-topped stelae, "zero awe factor"). Refused outright on the title or object type, not thinned: a taste rule stops rejecting
@@ -81,6 +101,10 @@ uncanny_image_threshold: 0.08
 # Never post an object whose date text points entirely after this year (owner, 2026-10-14: 1956). Only 4-digit years are read:
 # the earliest one must be later than this. BCE dates, and dates that also name a century, are not judged.
 latest_year: 1956
+# Owner 2026-12-16 ("lets relax the cut off date"): the diaspora is exempt. Measured on the Museu Afro Brasil, the cutoff refused about 550 of its roughly 1,290 American records,
+# nearly all contemporary Afro-Brazilian art. Africa keeps the cutoff (the tourist-art reason for it is unchanged). To use a later year for the diaspora instead, remove
+# this line and raise latest_year, or ask for a per-region year.
+latest_year_exempt_regions: [diaspora]
 # Owner 2026-11-05: the Edo brass casters of Benin City still work in the lost-wax tradition, and their new work (AIC 197666, a
 # leopard-head container made 2000-2008, a gift from the Oba of Benin) is exactly what the feed wants. Edo/Benin culture and a
 # brass or bronze medium skip the date rule above. The modern-material rule still applies to them.
@@ -88,4 +112,5 @@ latest_year_exempt: { culture_terms: [edo, ẹdo, benin], medium_terms: [brass, 
 
 # Manual overrides, e.g. "met:12345".
 #   met:564545 Min figurine (ithyphallic god, owner 2026-11-05); louvre:cl010374365 encrusted Osiris bronze (no wording or image rule catches it).
-blocked_keys: ["met:564545", "louvre:cl010374365"]
+#   mab:143445 "Iemanjá - Rainha do Mar" (Octávio Araújo), a reclining nude drawing the CLIP nudity check scores under 0.21 (owner 2026-12-16).
+blocked_keys: ["met:564545", "louvre:cl010374365", "mab:143445"]

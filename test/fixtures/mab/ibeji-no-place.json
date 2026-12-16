@@ -1,0 +1,84 @@
+{
+ "id": 37816,
+ "title": "Ibeji",
+ "url": "https://museuafrobrasil.org.br/acervo/estatueta-6/",
+ "thumbnail": {
+  "full": [
+   "https://museuafrobrasil.org.br/wp-content/uploads/tainacan-items/107/37816/MAB_2846_L2.jpg",
+   1331,
+   2000,
+   false,
+   "V$P%Ilt7_4jsIT%MayRij[WBxbf6Rij[j]bEWBjcofoy"
+  ]
+ },
+ "metadata": {
+  "numero-de-registro": {
+   "name": "Número de registro",
+   "id": 120,
+   "value_as_string": "MAB_2846"
+  },
+  "classificacao": {
+   "name": "Classificação",
+   "id": 173,
+   "value_as_string": "Linguagens Visuais > escultura"
+  },
+  "autoria": {
+   "name": "Autoria/Grupo cultural",
+   "id": 205,
+   "value_as_string": "povo Iorubá atribuída \n",
+   "value": [
+    [
+     {
+      "metadatum_id": 1121,
+      "value": "1630",
+      "parent_meta_id": 346194,
+      "value_as_html": "<a data-linkto='item' data-id='1630' href='https://museuafrobrasil.org.br/pessoas-grupos-instituicoes-organizacoes/autoria-nao-identificada-povo-ioruba/'>povo Iorubá</a>",
+      "value_as_string": "povo Iorubá"
+     },
+     {
+      "metadatum_id": 218,
+      "value": "atribuída",
+      "parent_meta_id": 346194,
+      "value_as_html": "atribuída",
+      "value_as_string": "atribuída"
+     }
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data",
+   "id": 280,
+   "value_as_string": "data não identificada"
+  },
+  "local-de-producao": {
+   "name": "Local de produção",
+   "id": 338,
+   "value_as_string": ""
+  },
+  "dimensoes-2": {
+   "name": "Dimensões",
+   "id": 1072,
+   "value_as_string": "30 x 15,3 x 9,5 cm"
+  },
+  "descricao": {
+   "name": "Descrição",
+   "id": 112,
+   "value_as_string": ""
+  },
+  "materiais-e-tecnicas": {
+   "name": "Materiais e técnicas",
+   "id": 1579,
+   "value_as_string": "madeira policromada; miçanga; tecido"
+  },
+  "creditos-de-imagem": {
+   "name": "Créditos de imagem",
+   "id": 3174,
+   "value_as_string": "Márcia Gabriel | Museu Afro Brasil"
+  },
+  "tipo-de-direito-autoral-2": {
+   "name": "Tipo de direito autoral",
+   "id": 3138,
+   "value_as_string": "protegido por direitos autorais"
+  }
+ }
+}

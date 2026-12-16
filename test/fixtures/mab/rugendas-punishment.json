@@ -1,0 +1,91 @@
+{
+ "id": 178892,
+ "title": "Punitions publiques - sur la Place Ste. Anne",
+ "url": "https://museuafrobrasil.org.br/acervo/punitions-publiques-sur-la-place-ste-anne/",
+ "thumbnail": {
+  "full": [
+   "https://museuafrobrasil.org.br/wp-content/uploads/2025/09/cropped-AMAB_2206_FR.jpg",
+   703,
+   703,
+   false,
+   "VnNAVMof%MkCxuxuayj[f7WC~qoLM{j@RjV[ofWBazof"
+  ]
+ },
+ "metadata": {
+  "numero-de-registro": {
+   "name": "Número de registro",
+   "id": 120,
+   "value_as_string": "AMAB_2206"
+  },
+  "classificacao": {
+   "name": "Classificação",
+   "id": 173,
+   "value_as_string": ""
+  },
+  "autoria": {
+   "name": "Autoria/Grupo cultural",
+   "id": 205,
+   "value_as_string": "Johann Moritz Rugendas gravurista grafada na obra \n",
+   "value": [
+    [
+     {
+      "metadatum_id": 1121,
+      "value": "1986",
+      "parent_meta_id": 1641432,
+      "value_as_html": "<a data-linkto='item' data-id='1986' href='https://museuafrobrasil.org.br/pessoas-grupos-instituicoes-organizacoes/johann-moritz-rugendas/'>Johann Moritz Rugendas</a>",
+      "value_as_string": "Johann Moritz Rugendas"
+     },
+     {
+      "metadatum_id": 213,
+      "value": "gravurista",
+      "parent_meta_id": 1641432,
+      "value_as_html": "gravurista",
+      "value_as_string": "gravurista"
+     },
+     {
+      "metadatum_id": 218,
+      "value": "grafada na obra",
+      "parent_meta_id": 1641432,
+      "value_as_html": "grafada na obra",
+      "value_as_string": "grafada na obra"
+     }
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data",
+   "id": 280,
+   "value_as_string": "data não identificada"
+  },
+  "local-de-producao": {
+   "name": "Local de produção",
+   "id": 338,
+   "value_as_string": ""
+  },
+  "dimensoes-2": {
+   "name": "Dimensões",
+   "id": 1072,
+   "value_as_string": "28,5 x 33,5 (simples) | 34,0 x 49,3  (totais)"
+  },
+  "descricao": {
+   "name": "Descrição",
+   "id": 112,
+   "value_as_string": ""
+  },
+  "materiais-e-tecnicas": {
+   "name": "Materiais e técnicas",
+   "id": 1579,
+   "value_as_string": "Litografia aquarelada sobre papel"
+  },
+  "creditos-de-imagem": {
+   "name": "Créditos de imagem",
+   "id": 3174,
+   "value_as_string": "Márcia Gabriel | Museu Afro Brasil"
+  },
+  "tipo-de-direito-autoral-2": {
+   "name": "Tipo de direito autoral",
+   "id": 3138,
+   "value_as_string": ""
+  }
+ }
+}

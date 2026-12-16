@@ -1,0 +1,77 @@
+{
+ "id": 86442,
+ "title": "Máscara de punição (instrumento de castigo)",
+ "url": "https://museuafrobrasil.org.br/acervo/mascara-de-punicao-instrumento-de-castigo/",
+ "thumbnail": {
+  "full": [
+   "https://museuafrobrasil.org.br/wp-content/uploads/tainacan-items/107/86442/AMAB_1488_FF.jpg",
+   1332,
+   2000,
+   false,
+   "VcPZlkof~qoft7-;ofRjWBWB-;ofM{aeRjIUWBxuj[WB"
+  ]
+ },
+ "metadata": {
+  "numero-de-registro": {
+   "name": "Número de registro",
+   "id": 120,
+   "value_as_string": "AMAB_1488"
+  },
+  "classificacao": {
+   "name": "Classificação",
+   "id": 173,
+   "value_as_string": "Mobiliário e Equipamentos > objeto"
+  },
+  "autoria": {
+   "name": "Autoria/Grupo cultural",
+   "id": 205,
+   "value_as_string": "autoria não identificada \n",
+   "value": [
+    [
+     {
+      "metadatum_id": 1121,
+      "value": "1462",
+      "parent_meta_id": 784227,
+      "value_as_html": "<a data-linkto='item' data-id='1462' href='https://museuafrobrasil.org.br/pessoas-grupos-instituicoes-organizacoes/autoria-nao-identificada/'>autoria não identificada</a>",
+      "value_as_string": "autoria não identificada"
+     }
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data",
+   "id": 280,
+   "value_as_string": "século XIX"
+  },
+  "local-de-producao": {
+   "name": "Local de produção",
+   "id": 338,
+   "value_as_string": "América do Sul > Brasil"
+  },
+  "dimensoes-2": {
+   "name": "Dimensões",
+   "id": 1072,
+   "value_as_string": "32 x 20,5 x 22 cm"
+  },
+  "descricao": {
+   "name": "Descrição",
+   "id": 112,
+   "value_as_string": ""
+  },
+  "materiais-e-tecnicas": {
+   "name": "Materiais e técnicas",
+   "id": 1579,
+   "value_as_string": "ferro"
+  },
+  "creditos-de-imagem": {
+   "name": "Créditos de imagem",
+   "id": 3174,
+   "value_as_string": "Márcia Gabriel | Museu Afro Brasil"
+  },
+  "tipo-de-direito-autoral-2": {
+   "name": "Tipo de direito autoral",
+   "id": 3138,
+   "value_as_string": "protegido por direitos autorais"
+  }
+ }
+}

@@ -39,7 +39,7 @@ export function denyReason(a: Artwork, deny: Denylist): string | null {
   const exempt = deny.latest_year_exempt;
   const traditionalCraft =
     !!exempt && !!a.culture && matchesTerms(a.culture, exempt.culture_terms) && !!a.medium && matchesTerms(a.medium, exempt.medium_terms);
-  if (deny.latest_year != null && !traditionalCraft) {
+  if (deny.latest_year != null && !traditionalCraft && !(deny.latest_year_exempt_regions ?? []).includes(a.regionGroup)) {
     const year = madeAfter(a.dateDisplay, deny.latest_year);
     if (year !== null) return `dated ${year}, after ${deny.latest_year}`;
   }
@@ -55,6 +55,8 @@ export function denyReason(a: Artwork, deny: Denylist): string | null {
     firstTerm([a.title, a.objectType, a.medium], deny.explicit_title_terms) ??
     firstTerm([a.title, a.objectType, a.medium, a.description, a.provenanceNote], deny.explicit_terms);
   if (explicitTerm) return `explicit content "${explicitTerm}"`;
+  const inhumane = firstTerm([a.title, a.objectType, a.medium, a.description], deny.inhumane_terms);
+  if (inhumane) return `inhumane subject "${inhumane}"`;
   const conditionTerm = firstTerm([a.title, a.objectType, a.medium, a.description], deny.condition_terms);
   if (conditionTerm) return `condition "${conditionTerm}"`;
   if (deny.human_hair_terms?.length && matchesTerms([a.medium, a.title].filter(Boolean).join(" \n "), deny.human_hair_terms)) return "human hair";

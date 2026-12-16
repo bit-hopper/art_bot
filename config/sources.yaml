@@ -113,6 +113,39 @@ sources:
     # Sample of 1,200 records, 2026-11-09: EO 1,013, MO 3, HO (typed) 1; the six archive prefixes were 80, all excluded by this rule.
     object_inventory_prefixes: [EO, MO, HO]
     non_african_places: [Melanesia, Vanuatu, New Caledonia, Papua New Guinea, Solomon Islands, Fiji, Polynesia, Micronesia, Oceania, Indonesia, India, China, Japan, Philippines, Thailand, Vietnam, Myanmar, Asia, Brazil, Peru, Mexico, America, Americas, Northern America, Southern America, South America, North America, Central America, Latin America, Caribbean, Venezuela, Colombia, Argentina, Chile, Bolivia, Ecuador, Guatemala, Canada, Australia, New Zealand, Malaysia, Borneo, Sumatra, Java, Sulawesi, Papua, Europe, Belgium, Germany, France, Portugal, Netherlands, United Kingdom, Italy, Spain]
+  mab:
+    enabled: true                  # owner 2026-12-15: extend the pool with the African diaspora in the Americas; Museu Afro Brasil first, more public sources to follow
+    kind: api
+    language: pt                   # free text is machine-translated at post time (spec 6.7); titles stay Portuguese ("sem título" becomes "Untitled")
+    rights_mode: attributed        # the museum states "protegido por direitos autorais" or nothing: posted as `reserved` with that wording (licensing never blocks, owner 2026-10-08)
+    source_weight: 1.0
+    min_interval_ms: 1000          # <= 1 request per second (spec 7.3); the site has no robots.txt (404) and the Tainacan REST API is public. The whole index is about 30 requests
+    collection_id: 107             # "Acervo", about 3,000 records, ~2,450 with a picture (the "Pessoas, grupos..." collection holds artists' pages, not objects)
+    # Origin rule: a record counts when every place of production it names is African (kept in the Africa region groups: Benin, Nigeria, Angola,
+    # Guinea-Bissau...) or every one is in the Americas (`diaspora`); Europe, or Africa and the Americas together, is out. 671 of the 2,451 records
+    # with a picture name no place (a Dan mask, a Yoruba Ibeji, Brazilian sculpture): an African people in the authorship ("povo Iorubá") makes
+    # them African, the rest follow this setting. `blocked` would drop them as origin not established.
+    unknown_place: diaspora
+    # Never posted, on title or description (classifier token rules). Enslavement, torture and punishment are refused for every source by `inhumane_terms`
+    # in denylist.yaml (owner 2026-12-16); they are checked here too, so these records never reach the index. On top of that, this source's own words:
+    #  - violence and dead or mutilated bodies (violência, massacre, cadáver, decapitado, mutilado...), too broad for the shared list: Egyptian coffin descriptions say "corpse"
+    #  - ex-votos: 56 near-identical carved body parts (heads, hearts, breasts, "ossos", "aparelho digestivo"), the repetitive, corpse-like kind refused for shabtis and in the uncanny rule
+    exclude_terms: [châtiment, chatiment, châtiments, "chatim", punition, punitions, "porão do navio", violência, violencia, violento, violenta, assassinato, assassinado, assassinada, execução, massacre, genocídio, genocidio, cadáver, cadaver, "corpo morto", decapitado, decapitada, "cabeça decepada", "cabeça cortada", mutilado, mutilada, mutilação, ex-voto, "ex voto", ex-votos]
+    # Owner 2026-12-16: "keep only those with an Afro-diaspora subject". Applies to paintings, drawings and prints made in the Americas (3D objects and African-made
+    # work are not tested); the museum tags no subjects, so it is a match on the title and description. Single words whole, plural folded; entries with a space are phrases.
+    # "preto" and "preta" alone are left out (the colour); the saints are those the Black brotherhoods of Brazil took as their patrons.
+    diaspora_subject_terms: [negro, negra, africano, africana, áfrica, africa, afro, orixá, orixás, candomblé, candomble, umbanda, capoeira, capoeirista, samba, sambista, quilombo, quilombola, congada, maracatu, jongo, terreiro, axé, exu, xangô, oxum, iemanjá, ogum, oxóssi, iansã, oxalá, obaluaê, nanã, ibeji, ialorixá, babalorixá, baiana, crioulo, crioula, mulato, mulata, berimbau, atabaque, zumbi, dandara, anastácia,
+      "pai de santo", "mãe de santo", "preto velho", "preta velha", "mãe preta", "são benedito", "santa efigênia", "nossa senhora do rosário", "tambor de crioula", "black", "african"]
+    # Owner 2026-12-16: "boost those by an Afro-Brazilian artist". The museum's data does not say who is Black, so this is a list I wrote from well-documented artists in the
+    # collection: correct and extend it (names as the museum writes them, accents and case ignored, the bracketed full name optional). A boost only, never a way in.
+    afro_brazilian_artists: [Emanoel Araújo, Rosana Paulino, Arthur Timótheo da Costa, João Timótheo da Costa, Heitor dos Prazeres, Solano Trindade, Raquel Trindade, Rubem Valentim, Mestre Didi, Mestre Valentim, Madalena dos Santos Reinbolt, Estevão Roberto da Silva, Sidney Amaral, Marcelo D'Salete, Ayrson Heráclito, Maria Auxiliadora, Antonio Obá, Abdias Nascimento]
+    # Owner 2026-12-16 (no work that depicts or concerns enslavement). The unplaced prints that got through the words rule were Debret's and Rugendas's: "Punitions publiques"
+    # (a public whipping), "Chatimens domestiques", "Negros no porão do navio" (a slave ship's hold), "Ofício de negros", "Negros washing for Diamonds". Three nets: the artists below,
+    # the French and Portuguese words above, and every American painting, drawing or print dated before 1889 (Brazil abolished slavery in May 1888).
+    excluded_artists: [Jean Baptiste Debret, Johann Moritz Rugendas, John Mawe, Johann Nieuhoff, Johann Nieuhof, Zacharias Wagener]
+    colonial_2d_before: 1889
+    # Owner 2026-12-16: "Ofício de negros" is fine (five unattributed watercolours, c. 1829: Black tradespeople at work). Exempt from the date rule by title; the artists and words above still apply.
+    colonial_2d_exempt_terms: ["ofício de negros", "oficio de negros"]
   louvre:
     enabled: true                 # owner 2026-10-10; the index fills over several runs (probe_stride below), posts use what is indexed
     kind: scrape

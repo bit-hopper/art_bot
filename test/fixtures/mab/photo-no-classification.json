@@ -1,0 +1,84 @@
+{
+ "id": 176753,
+ "title": "sem título",
+ "url": "https://museuafrobrasil.org.br/acervo/sem-titulo-276/",
+ "thumbnail": {
+  "full": [
+   "https://museuafrobrasil.org.br/wp-content/uploads/tainacan-items/107/176753/cropped-MAB_2453_FR.jpg",
+   883,
+   886,
+   false,
+   "VPFFv%%M_3t7~qM{WBjtoft7~qWBofofM{j[t7ofWBWB"
+  ]
+ },
+ "metadata": {
+  "numero-de-registro": {
+   "name": "Número de registro",
+   "id": 120,
+   "value_as_string": "MAB_2453"
+  },
+  "classificacao": {
+   "name": "Classificação",
+   "id": 173,
+   "value_as_string": ""
+  },
+  "autoria": {
+   "name": "Autoria/Grupo cultural",
+   "id": 205,
+   "value_as_string": "Vantoen Pereira Junior fotógrafo(a) \n",
+   "value": [
+    [
+     {
+      "metadatum_id": 1121,
+      "value": "141154",
+      "parent_meta_id": 1621617,
+      "value_as_html": "<a data-linkto='item' data-id='141154' href='https://museuafrobrasil.org.br/pessoas-grupos-instituicoes-organizacoes/vantoen-pereira-junior/'>Vantoen Pereira Junior</a>",
+      "value_as_string": "Vantoen Pereira Junior"
+     },
+     {
+      "metadatum_id": 213,
+      "value": "fotógrafo(a)",
+      "parent_meta_id": 1621617,
+      "value_as_html": "fotógrafo(a)",
+      "value_as_string": "fotógrafo(a)"
+     }
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data",
+   "id": 280,
+   "value_as_string": "2000"
+  },
+  "local-de-producao": {
+   "name": "Local de produção",
+   "id": 338,
+   "value_as_string": ""
+  },
+  "dimensoes-2": {
+   "name": "Dimensões",
+   "id": 1072,
+   "value_as_string": "45,7 x 40 cm"
+  },
+  "descricao": {
+   "name": "Descrição",
+   "id": 112,
+   "value_as_string": ""
+  },
+  "materiais-e-tecnicas": {
+   "name": "Materiais e técnicas",
+   "id": 1579,
+   "value_as_string": "Ampliação fotográfica sobre papel"
+  },
+  "creditos-de-imagem": {
+   "name": "Créditos de imagem",
+   "id": 3174,
+   "value_as_string": "Márcia Gabriel | Museu Afro Brasil"
+  },
+  "tipo-de-direito-autoral-2": {
+   "name": "Tipo de direito autoral",
+   "id": 3138,
+   "value_as_string": ""
+  }
+ }
+}

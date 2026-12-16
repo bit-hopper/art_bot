@@ -1,0 +1,84 @@
+{
+ "id": 36626,
+ "title": "Colar",
+ "url": "https://museuafrobrasil.org.br/acervo/colar/",
+ "thumbnail": {
+  "full": [
+   "https://museuafrobrasil.org.br/wp-content/uploads/tainacan-items/107/36626/MAB_2790_FF.jpg",
+   1445,
+   2000,
+   false,
+   "VOOg1vs;%3t7.8-paeWBoLj[_Nf6xuj[D%M{kCt7fkRj"
+  ]
+ },
+ "metadata": {
+  "numero-de-registro": {
+   "name": "Número de registro",
+   "id": 120,
+   "value_as_string": "MAB_2790"
+  },
+  "classificacao": {
+   "name": "Classificação",
+   "id": 173,
+   "value_as_string": "Indumentária > adorno"
+  },
+  "autoria": {
+   "name": "Autoria/Grupo cultural",
+   "id": 205,
+   "value_as_string": "povo Tuaregue atribuída \n",
+   "value": [
+    [
+     {
+      "metadatum_id": 1121,
+      "value": "49170",
+      "parent_meta_id": 450347,
+      "value_as_html": "<a data-linkto='item' data-id='49170' href='https://museuafrobrasil.org.br/pessoas-grupos-instituicoes-organizacoes/povo-tuaregue/'>povo Tuaregue</a>",
+      "value_as_string": "povo Tuaregue"
+     },
+     {
+      "metadatum_id": 218,
+      "value": "atribuída",
+      "parent_meta_id": 450347,
+      "value_as_html": "atribuída",
+      "value_as_string": "atribuída"
+     }
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data",
+   "id": 280,
+   "value_as_string": "data não identificada"
+  },
+  "local-de-producao": {
+   "name": "Local de produção",
+   "id": 338,
+   "value_as_string": "África > Mauritânia"
+  },
+  "dimensoes-2": {
+   "name": "Dimensões",
+   "id": 1072,
+   "value_as_string": "27 x 15 x 4 cm"
+  },
+  "descricao": {
+   "name": "Descrição",
+   "id": 112,
+   "value_as_string": ""
+  },
+  "materiais-e-tecnicas": {
+   "name": "Materiais e técnicas",
+   "id": 1579,
+   "value_as_string": "pedra; resina; metal"
+  },
+  "creditos-de-imagem": {
+   "name": "Créditos de imagem",
+   "id": 3174,
+   "value_as_string": "Museu Afro Brasil | Ricardo Morais"
+  },
+  "tipo-de-direito-autoral-2": {
+   "name": "Tipo de direito autoral",
+   "id": 3138,
+   "value_as_string": "protegido por direitos autorais"
+  }
+ }
+}

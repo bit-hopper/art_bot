@@ -1,0 +1,77 @@
+{
+ "id": 12744,
+ "title": "sem título",
+ "url": "https://museuafrobrasil.org.br/acervo/sem-titulo-77/",
+ "thumbnail": {
+  "full": [
+   "https://museuafrobrasil.org.br/wp-content/uploads/tainacan-items/107/12744/MAB_0082_FF-scaled.jpg",
+   2273,
+   2560,
+   false,
+   "V4P?:h00Rj~qM{of%MRjWBRjD%%MRjayofj[%M-;RjRj"
+  ]
+ },
+ "metadata": {
+  "numero-de-registro": {
+   "name": "Número de registro",
+   "id": 120,
+   "value_as_string": "MAB_0082"
+  },
+  "classificacao": {
+   "name": "Classificação",
+   "id": 173,
+   "value_as_string": "Linguagens Visuais > pintura"
+  },
+  "autoria": {
+   "name": "Autoria/Grupo cultural",
+   "id": 205,
+   "value_as_string": "Arthur Timótheo da Costa \n",
+   "value": [
+    [
+     {
+      "metadatum_id": 1121,
+      "value": "10348",
+      "parent_meta_id": 116762,
+      "value_as_html": "<a data-linkto='item' data-id='10348' href='https://museuafrobrasil.org.br/pessoas-grupos-instituicoes-organizacoes/arthur-timotheo-da-costa/'>Arthur Timótheo da Costa</a>",
+      "value_as_string": "Arthur Timótheo da Costa"
+     }
+    ]
+   ]
+  },
+  "data": {
+   "name": "Data",
+   "id": 280,
+   "value_as_string": "1908"
+  },
+  "local-de-producao": {
+   "name": "Local de produção",
+   "id": 338,
+   "value_as_string": "Europa > França > Paris"
+  },
+  "dimensoes-2": {
+   "name": "Dimensões",
+   "id": 1072,
+   "value_as_string": "29,5 x 26 x 3 cm (com moldura)"
+  },
+  "descricao": {
+   "name": "Descrição",
+   "id": 112,
+   "value_as_string": ""
+  },
+  "materiais-e-tecnicas": {
+   "name": "Materiais e técnicas",
+   "id": 1579,
+   "value_as_string": "óleo sobre madeira"
+  },
+  "creditos-de-imagem": {
+   "name": "Créditos de imagem",
+   "id": 3174,
+   "value_as_string": "Isabella Finholdt | Museu Afro Brasil"
+  },
+  "tipo-de-direito-autoral-2": {
+   "name": "Tipo de direito autoral",
+   "id": 3138,
+   "value_as_string": "protegido por direitos autorais"
+  }
+ }
+}

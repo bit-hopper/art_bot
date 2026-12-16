@@ -43,6 +43,8 @@ export interface TasteConfig {
   sahara_metal_boost?: { factor: number; cultures: string[]; medium_terms: string[] };
   /** Owner 2026-12-15: a New Kingdom piece that bears a name (whose it was) is drawn this many times as often. Read from the index row's `named`, so rows carry it only after the next index build. */
   named_boost?: number;
+  /** Owner 2026-12-16: a work by an Afro-Brazilian artist on the source's list (`afro_brazilian_artists`) is drawn this many times as often. Read from the index row's `afroArtist`. */
+  afro_artist_boost?: number;
   /** Rows whose culture names one of these (Edo, Benin) are drawn `factor` times as often. */
   culture_boost?: { terms: string[]; factor: number };
   /**
@@ -188,6 +190,8 @@ export interface Denylist {
   modern_material_terms?: string[];
   explicit_terms?: string[];
   explicit_title_terms?: string[];
+  /** Owner 2026-12-16: nothing that depicts or is about enslavement, torture or violence to bodies. Refused on title, type, medium and description (not provenance). */
+  inhumane_terms?: string[];
   condition_terms?: string[];
   /** Owner 2026-11-12: no human hair. Blocked when the medium or title names it (museum wording, original language). */
   human_hair_terms?: string[];
@@ -201,6 +205,12 @@ export interface Denylist {
   metal_medium_terms?: string[];
   /** CLIP score (0 to 1) from which an image counts as uncanny (corpse-like, horror prop); unset or 0 turns the image check off. Fails open. */
   uncanny_image_threshold?: number;
+  /** Owner 2026-12-16: score (0 to 1) of the local NSFW image model from which a picture is refused; unset or 0 turns the check off. Fails closed. See src/nudity.ts. */
+  nudity_image_threshold?: number;
+  /** Sources the nudity image check runs on: the model does not see nude sculpture, so the African sources are left out. */
+  nudity_image_sources?: string[];
+  /** Object classes the nudity image check runs on (`other`: paintings, drawings, prints, textiles). On carved figures it flags about a third of them (25 of 80 Museu Afro Brasil sculptures scored over 0.6), so they are left out. */
+  nudity_image_classes?: string[];
   /** Museum wording that gets the post a Bluesky "nudity" self-label (sensitive-media blur) instead of a block. */
   sensitive_nudity_terms?: string[];
   /** CLIP score (0 to 1) from which an image counts as corroded or encrusted; unset or 0 turns the image check off. */
@@ -208,6 +218,8 @@ export interface Denylist {
   /** Sources whose image check fails closed: when the CLIP model cannot run, their pick is refused instead of posted unchecked (owner 2026-11-06: an encrusted Osiris slipped through). */
   condition_fail_closed_sources?: string[];
   latest_year?: number;
+  /** Owner 2026-12-16: region groups the `latest_year` cutoff does not apply to (the diaspora: contemporary Afro-Brazilian art is the point). */
+  latest_year_exempt_regions?: string[];
   /** Owner 2026-11-05: a work in a traditional medium by a living craft tradition (Edo brass from Benin City) is exempt from `latest_year`. */
   latest_year_exempt?: { culture_terms: string[]; medium_terms: string[] };
 }

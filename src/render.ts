@@ -16,6 +16,7 @@ export const MUSEUMS: Record<string, string> = {
   louvre: "Musée du Louvre",
   nmafa: "Smithsonian National Museum of African Art",
   rmca: "Royal Museum for Central Africa",
+  mab: "Museu Afro Brasil",
 };
 
 const segmenter = new Intl.Segmenter(undefined, { granularity: "grapheme" });
@@ -74,8 +75,14 @@ function placeLine(a: Artwork): string | null {
   return [where || null, clean(a.dateDisplay)].filter(Boolean).join(" · ") || null;
 }
 
-// Owner 2026-10-09: the same two tags on every post; no #AncientEgypt (Egypt is Africana by origin, not a separate theme).
+// Owner 2026-10-09: the same two tags on every African post; no #AncientEgypt (Egypt is Africana by origin, not a separate theme).
 const HASHTAGS = "#AfricanaArt #Africana";
+// Owner 2026-12-16: work made in the Americas carries #AfricanaDiaspora #AfroBrazil. #AfroBrazil is for Brazil (or a record that names no country: the Museu Afro Brasil's);
+// a piece from Haiti or Cuba keeps #AfricanaArt as its second tag rather than a wrong country.
+export function hashtagsFor(a: Pick<Artwork, "regionGroup" | "country">): string {
+  if (a.regionGroup !== "diaspora") return HASHTAGS;
+  return !a.country || /^brazil$/i.test(a.country) ? "#AfricanaDiaspora #AfroBrazil" : "#AfricanaDiaspora #AfricanaArt";
+}
 
 function composeRoot(title: string, place: string | null, museum: string, gallery: string | null, tags: string): string {
   const museumLine = gallery ? `${museum} · ${gallery}` : museum;
@@ -88,7 +95,7 @@ export function renderRoot(a: Artwork, platform: Platform): string {
   let place = placeLine(a);
   const gallery = a.onView ? clean(a.gallery) : null;
   const museum = museumName(a);
-  const tags = HASHTAGS;
+  const tags = hashtagsFor(a);
 
   for (const g of [gallery, null]) {
     const full = composeRoot(title, place, museum, g, tags);
