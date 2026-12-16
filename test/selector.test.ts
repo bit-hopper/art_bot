@@ -229,10 +229,23 @@ describe("selectArtwork", () => {
   });
 
   it("gives up after 5 attempts and says so", async () => {
-    const pool = Array.from({ length: 9 }, (_, i) => row(i, "met", "mask"));
+    const pool = Array.from({ length: 9 }, (_, i) => row(i, `s${i}`, "mask"));
     const sel = await selectArtwork({ ...base, rows: pool, ledger: new Ledger(null), fetch: async () => { throw new Error("down"); } });
     expect(sel).toMatchObject({ ok: false, reason: "ATTEMPTS_EXHAUSTED" });
     expect(sel.attempts).toHaveLength(5);
+  });
+
+  it("stops drawing from a source that fails twice in a run (2026-12-16: SMB was down and ate four of five attempts)", async () => {
+    const smb = Array.from({ length: 30 }, (_, i) => row(i, "smb", "mask"));
+    const met = Array.from({ length: 3 }, (_, i) => row(100 + i, "met", "mask"));
+    for (const seed of [1, 2, 3, 4, 5, 6, 7, 8]) {
+      const sel = await selectArtwork({
+        ...base, rows: [...smb, ...met], ledger: new Ledger(null), rng: rng(seed),
+        fetch: async (r) => { if (r.source === "smb") throw new Error("HTTP 404"); return art(r); },
+      });
+      expect(sel.ok).toBe(true);
+      expect(sel.attempts.filter((a) => a.key.startsWith("smb:"))).toHaveLength(Math.min(2, sel.attempts.length - 1));
+    }
   });
 
   it("reports POOL_EMPTY when every row is posted, and when only a capped region is left", async () => {

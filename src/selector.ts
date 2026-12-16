@@ -9,6 +9,8 @@ const FAIRNESS_WINDOW = 6;
 const CAP_WINDOW = 24;
 const CULTURE_WINDOW = 2;
 const MAX_ATTEMPTS = 5;
+/** Fetch failures from one source in one run before the rest of that source is dropped for the run (a source that is down fails every pick; 2026-12-16 the SMB search was empty and four of five attempts were its 404s). */
+const SOURCE_DOWN_AFTER = 2;
 
 const norm = (s: string | null) => (s ?? "").trim().toLowerCase();
 
@@ -245,6 +247,7 @@ export async function selectArtwork<P = undefined>(d: SelectorDeps<P>): Promise<
   // Taste rejections are cheap re-picks (nothing is downloaded yet), so they do not use up the attempts, but they are capped.
   const taste = d.profile.taste;
   let tasteRejects = 0;
+  const fetchFailures = new Map<string, number>();
   while (attempts.filter((a) => a.outcome !== "low-interest").length < max) {
     const row = weightedPick(masks.length > 0 ? masks : pool, (r) => rowWeight(r, recent6, d.sourceWeights, taste), rng);
     if (!row) return { ok: false, reason: "POOL_EMPTY", attempts, exhaustedTiers: tiers };
@@ -256,6 +259,12 @@ export async function selectArtwork<P = undefined>(d: SelectorDeps<P>): Promise<
       artwork = await d.fetch(row);
     } catch (e) {
       attempts.push({ key: row.key, objectClass: row.objectClass, outcome: "fetch-failed", detail: String(e instanceof Error ? e.message : e) });
+      const n = (fetchFailures.get(row.source) ?? 0) + 1;
+      fetchFailures.set(row.source, n);
+      if (n >= SOURCE_DOWN_AFTER) {
+        pool = pool.filter((r) => r.source !== row.source);
+        masks = masks.filter((r) => r.source !== row.source);
+      }
       continue;
     }
     const reject = (outcome: Attempt["outcome"], detail?: string) => attempts.push({ key: row.key, objectClass: row.objectClass, outcome, detail });
