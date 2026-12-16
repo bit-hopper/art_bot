@@ -168,7 +168,11 @@ describe("diaspora subject, artist boost and tags (owner 2026-12-16)", () => {
   it("tags work made in the Americas #AfricanaDiaspora #AfroBrasil, and keeps the African tags for Africa", () => {
     expect(hashtagsFor(norm("santo-antonio-brazil"))).toBe("#AfricanaDiaspora #AfroBrasil");
     expect(hashtagsFor(norm("painting-1969"))).toBe("#AfricanaDiaspora #AfroBrasil"); // no country named
-    expect(hashtagsFor(norm("haiti-bottle"))).toBe("#AfricanaDiaspora #AfricanaArt"); // not Brazil
+    expect(hashtagsFor(norm("haiti-bottle"))).toBe("#AfricanaDiaspora #CaribbeanArt"); // not Brazil
+    expect(hashtagsFor({ regionGroup: "diaspora", country: "Haïti", source: "mab" })).toBe("#AfricanaDiaspora #CaribbeanArt");
+    expect(hashtagsFor({ regionGroup: "diaspora", country: "Cuba", source: "nmaahc" })).toBe("#AfricanaDiaspora #CaribbeanArt");
+    expect(hashtagsFor({ regionGroup: "diaspora", country: "Trinidad and Tobago", source: "mab" })).toBe("#AfricanaDiaspora #CaribbeanArt");
+    expect(hashtagsFor({ regionGroup: "diaspora", country: "Colombia", source: "mab" })).toBe("#AfricanaDiaspora #AfricanaArt"); // the rest of the Americas
     expect(hashtagsFor({ regionGroup: "diaspora", country: "United States", source: "mab" })).toBe("#AfricanaDiaspora #BlackAmericana");
     expect(hashtagsFor(norm("bijago-ornament"))).toBe("#AfricanaArt #Africana");
     expect(renderPost(norm("bijago-ornament"), "bluesky", { resized: false, provenanceFlags: [] }).root).toMatch(/#AfricanaArt #Africana$/);

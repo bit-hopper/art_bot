@@ -35,6 +35,7 @@ describe("nmaahc", () => {
     expect(MUSEUMS.nmaahc).toBe("Smithsonian National Museum of African American History and Culture");
     expect(hashtagsFor(a)).toBe("#AfricanaDiaspora #BlackAmericana");
     expect(hashtagsFor({ ...a, country: null })).toBe("#AfricanaDiaspora #BlackAmericana"); // a record that names no place is still American, never #AfroBrasil
+    expect(hashtagsFor(norm("nmaahc_2018.29"))).toBe("#AfricanaDiaspora #BlackAmericana"); // Edmonia Lewis, made in Rome
     expect(hashtagsFor(norm("nmaahc_2014.96.2"))).toBe("#AfricanaArt #Africana"); // made in Africa: the usual African tags
   });
 

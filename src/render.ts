@@ -81,13 +81,19 @@ function placeLine(a: Artwork): string | null {
 const HASHTAGS = "#AfricanaArt #Africana";
 // Owner 2026-12-16: work made in the Americas carries #AfricanaDiaspora plus a second tag by place. #AfroBrasil is for Brazil, or the Museu Afro Brasil's records that name no
 // country; #BlackAmericana (owner 2026-12-16) is for the United States, which is also where the two Smithsonian sources' records that name no place come from; a piece from
-// Haiti or Cuba keeps #AfricanaArt as its second tag rather than a wrong country.
+// Haiti or Cuba (the Caribbean, owner 2026-12-16) carries #CaribbeanArt; the rest of the Americas keeps #AfricanaArt as its second tag rather than a wrong country.
 const US_SOURCES = ["saam", "nmaahc"];
+const CARIBBEAN = /\b(haiti|cuba|jamaica|dominican republic|puerto rico|trinidad|tobago|barbados|bahamas|martinique|guadeloupe|grenada|saint lucia|st\.? lucia|saint vincent|antigua|barbuda|dominica|saint kitts|st\.? kitts|nevis|curacao|aruba|bonaire|cayman|montserrat|anguilla|turks and caicos|virgin islands|sint maarten|saint martin|caribbean|west indies)\b/;
 export function hashtagsFor(a: Pick<Artwork, "regionGroup" | "country" | "source">): string {
   if (a.regionGroup !== "diaspora") return HASHTAGS;
-  if (/^brazil$/i.test(a.country ?? "") || (a.source === "mab" && !a.country)) return "#AfricanaDiaspora #AfroBrasil";
-  if (/^united states$/i.test(a.country ?? "") || US_SOURCES.includes(a.source)) return "#AfricanaDiaspora #BlackAmericana";
-  return "#AfricanaDiaspora #AfricanaArt";
+  const country = (a.country ?? "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  // A country the record names decides; only a record that names none falls back on its source.
+  if (/^brazil$/.test(country)) return "#AfricanaDiaspora #AfroBrasil";
+  if (country === "united states") return "#AfricanaDiaspora #BlackAmericana";
+  if (CARIBBEAN.test(country)) return "#AfricanaDiaspora #CaribbeanArt";
+  if (!country && a.source === "mab") return "#AfricanaDiaspora #AfroBrasil";
+  // The two Smithsonian sources are American art, also when an American artist made it abroad (Edmonia Lewis in Rome, Tanner in Paris).
+  return US_SOURCES.includes(a.source) ? "#AfricanaDiaspora #BlackAmericana" : "#AfricanaDiaspora #AfricanaArt";
 }
 
 function composeRoot(title: string, place: string | null, museum: string, gallery: string | null, tags: string): string {
