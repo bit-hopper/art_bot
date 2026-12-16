@@ -53,7 +53,7 @@ inhumane_terms: [escrav, negreiro, senzala, grilhão, grilhões, grilhao, grilho
 # the African museums are left out and nude sculpture stays with the museum-wording label below. Fails closed. 0 turns it off.
 # Calibrated on the Museu Afro Brasil: three nudes 0.83 to 0.99, everything else 0.70 or less, so 0.6 (it also refuses two clothed portraits at 0.66 and 0.70).
 nudity_image_threshold: 0.6
-nudity_image_sources: [mab, saam, nmaahc]
+nudity_image_sources: [mab, saam, nmaahc, gac]
 # Person detector (the photograph rule, src/people.ts) on every pick from these sources, not only on records typed as photographs: an NMAAHC button, poster or flyer can carry a photo of a real person.
 person_check_sources: [nmaahc]
 nudity_image_classes: [other]   # paintings, drawings, prints. Not sculpture: on 80 random Museu Afro Brasil sculptures the check scored 25 (31%) over 0.6, so it would refuse a third of the pool for no gain
@@ -124,6 +124,7 @@ latest_year_exempt: { culture_terms: [edo, ẹdo, benin], medium_terms: [brass, 
 # Manual overrides, e.g. "met:12345".
 #   met:564545 Min figurine (ithyphallic god, owner 2026-11-05); louvre:cl010374365 encrusted Osiris bronze (no wording or image rule catches it).
 #   mab:143445 "Iemanjá - Rainha do Mar" (Octávio Araújo), a reclining nude drawing the CLIP nudity check scores under 0.21 (owner 2026-12-16).
+#   gac:1QGdrYjyQpdrKQ Franck Louissaint, "Washerwomen": a photorealistic painting of two real women at a river; the owner says it shows real people (2026-12-17).
 #   saam:113632 Nari Ward, "Swing" (a noose: the work is about lynching; the title does not say so, 2026-12-16).
 #   (Edmonia Lewis, "The Death of Cleopatra", saam:cc0/33878, was blocked as corpse-like and allowed again the same day: the owner says it is not a corpse.)
-blocked_keys: ["met:564545", "louvre:cl010374365", "mab:143445", "saam:113632"]
+blocked_keys: ["met:564545", "louvre:cl010374365", "mab:143445", "saam:113632", "gac:1QGdrYjyQpdrKQ"]

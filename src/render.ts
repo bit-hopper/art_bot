@@ -19,6 +19,7 @@ export const MUSEUMS: Record<string, string> = {
   rmca: "Royal Museum for Central Africa",
   mab: "Museu Afro Brasil",
   saam: "Smithsonian American Art Museum",
+  gac: "Google Arts & Culture",
 };
 
 const segmenter = new Intl.Segmenter(undefined, { granularity: "grapheme" });
@@ -65,6 +66,7 @@ function clean(s: string | null | undefined): string | null {
 
 export function museumName(a: Artwork): string {
   const base = MUSEUMS[a.source] ?? a.source;
+  if (a.source === "gac" && clean(a.department)) return `${clean(a.department)} (${base})`; // the partner museum, through the platform that shows it
   return a.source === "smb" && clean(a.department) ? `${clean(a.department)}, ${base}` : base;
 }
 
@@ -123,7 +125,7 @@ export function renderRoot(a: Artwork, platform: Platform): string {
 
 /** Spec 6.6 and 7.5: credit in the reply states the image licence; says "resized" when we resized. */
 export function rightsLine(a: Artwork, resized: boolean): string {
-  const museum = MUSEUMS[a.source] ?? a.source;
+  const museum = a.source === "gac" ? museumName(a) : (MUSEUMS[a.source] ?? a.source);
   const note = resized ? ", resized" : "";
   const lic = clean(a.imageLicense);
   switch (a.rightsStatus) {

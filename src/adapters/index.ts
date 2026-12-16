@@ -2,6 +2,7 @@ import type { MuseumAdapter } from "../types.js";
 import { enabledSourceIds } from "../config.js";
 import { AicAdapter } from "./aic.js";
 import { ClevelandAdapter } from "./cleveland.js";
+import { GacAdapter } from "./gac.js";
 import { LouvreAdapter, type LouvreCacheEntry, type LouvreIdsEntry } from "./louvre.js";
 import { MabAdapter } from "./mab.js";
 import { MetAdapter, type MetCacheEntry } from "./met.js";
@@ -24,6 +25,7 @@ const FACTORIES: Record<string, () => MuseumAdapter> = {
   rmca: () => new RmcaAdapter(),
   mab: () => new MabAdapter(),
   saam: () => new SaamAdapter(),
+  gac: () => new GacAdapter(),
   louvre: () => new LouvreAdapter(undefined, undefined, undefined, { cache: new JsonCache<LouvreCacheEntry>(louvreCacheFile()), idsCache: new JsonCache<LouvreIdsEntry>(louvreIdsFile()) }),
 };
 

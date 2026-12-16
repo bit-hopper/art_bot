@@ -134,11 +134,11 @@ sources:
     # Owner 2026-12-16: "keep only those with an Afro-diaspora subject". Applies to paintings, drawings and prints made in the Americas (3D objects and African-made
     # work are not tested); the museum tags no subjects, so it is a match on the title and description. Single words whole, plural folded; entries with a space are phrases.
     # "preto" and "preta" alone are left out (the colour); the saints are those the Black brotherhoods of Brazil took as their patrons.
-    diaspora_subject_terms: [negro, negra, africano, africana, áfrica, africa, afro, orixá, orixás, candomblé, candomble, umbanda, capoeira, capoeirista, samba, sambista, quilombo, quilombola, congada, maracatu, jongo, terreiro, axé, exu, xangô, oxum, iemanjá, ogum, oxóssi, iansã, oxalá, obaluaê, nanã, ibeji, ialorixá, babalorixá, baiana, crioulo, crioula, mulato, mulata, berimbau, atabaque, zumbi, dandara, anastácia,
+    diaspora_subject_terms: &afro_subject_terms [negro, negra, africano, africana, áfrica, africa, afro, orixá, orixás, candomblé, candomble, umbanda, capoeira, capoeirista, samba, sambista, quilombo, quilombola, congada, maracatu, jongo, terreiro, axé, exu, xangô, oxum, iemanjá, ogum, oxóssi, iansã, oxalá, obaluaê, nanã, ibeji, ialorixá, babalorixá, baiana, crioulo, crioula, mulato, mulata, berimbau, atabaque, zumbi, dandara, anastácia,
       "pai de santo", "mãe de santo", "preto velho", "preta velha", "mãe preta", "são benedito", "santa efigênia", "nossa senhora do rosário", "tambor de crioula", "black", "african"]
     # Owner 2026-12-16: "boost those by an Afro-Brazilian artist". The museum's data does not say who is Black, so this is a list I wrote from well-documented artists in the
     # collection: correct and extend it (names as the museum writes them, accents and case ignored, the bracketed full name optional). A boost only, never a way in.
-    afro_brazilian_artists: [Emanoel Araújo, Rosana Paulino, Arthur Timótheo da Costa, João Timótheo da Costa, Heitor dos Prazeres, Solano Trindade, Raquel Trindade, Rubem Valentim, Mestre Didi, Mestre Valentim, Madalena dos Santos Reinbolt, Estevão Roberto da Silva, Sidney Amaral, Marcelo D'Salete, Ayrson Heráclito, Maria Auxiliadora, Antonio Obá, Abdias Nascimento]
+    afro_brazilian_artists: &afro_brazilian_artists [Emanoel Araújo, Rosana Paulino, Arthur Timótheo da Costa, João Timótheo da Costa, Heitor dos Prazeres, Solano Trindade, Raquel Trindade, Rubem Valentim, Mestre Didi, Mestre Valentim, Madalena dos Santos Reinbolt, Estevão Roberto da Silva, Sidney Amaral, Marcelo D'Salete, Ayrson Heráclito, Maria Auxiliadora, Antonio Obá, Abdias Nascimento]
     # Owner 2026-12-16 (no work that depicts or concerns enslavement). The unplaced prints that got through the words rule were Debret's and Rugendas's: "Punitions publiques"
     # (a public whipping), "Chatimens domestiques", "Negros no porão do navio" (a slave ship's hold), "Ofício de negros", "Negros washing for Diamonds". Three nets: the artists below,
     # the French and Portuguese words above, and every American painting, drawing or print dated before 1889 (Brazil abolished slavery in May 1888).
@@ -181,6 +181,36 @@ sources:
     exclude_terms: [lynching, massacre, assassination, "civil war", "slaver", "slave trade", "middle passage", "chain gang", battle, cadaver, corpse, "dead body", "uncle tom", "title page", "portfolio case", "list of prints", colophon, colonoware,
                    manilla, "trade bead", "16th street", "ground zero", bombing]   # colophon..colonoware: Ringgold's print portfolio text pages and case (its eight prints have no picture in the bulk) and three shattered colonoware pots (owner: no damaged objects). manilla: slave-trade copper bracelets; the last three: glass shards from a church bombing and from 9/11 (my reading of the violence rule)
     excluded_artists: []
+  gac:
+    enabled: true                  # owner 2026-12-17: "can we add google arts and culture", first mam-bahia and le-centre-d-art-haiti; the owner lists the rest as we build
+    kind: scrape
+    rights_mode: attributed        # Google states no licence; posted as `reserved` with the partner's name (licensing never blocks, owner 2026-10-08)
+    source_weight: 60              # a guess: ~100 rows of class `other` (weight 10) against saam's 47 at 140 (~0.5% of posts); tune after the first live index
+    min_interval_ms: 1000          # <= 1 request per second (spec 7.3). robots.txt bars only /api/*; the collection pages' "load more" is a POST to /api/faceting/getcontentpage and is NOT used
+    image_size: 2000
+    # What the site's public pages hold per partner: the partner/collection page shows its first 20-26 assets, and its stories (/story/ID) list ~10-30 more each. Not the whole collection
+    # (MAM Bahia has ~99 assets, Haiti probably 300+): the rest sits behind /api/*. More partners = more entries below (slug is the /partner/<slug> address).
+    # battle, uprising, arrest, "remains of": Haitian history paintings of the Revolution ("Arrests after the Vertières Battle", "Uprising on the Quays", "Procession carrying the remains of Dessalines"), my reading of the violence rule
+    exclude_terms: [violence, violência, violencia, massacre, assassinat, cadáver, corpse, "dead body", decapitated, mutilated, lynching, torture, battle, battles, uprising, arrests, "remains of"]
+    max_per_series: 3              # "The Owl's Tale #1..#25" (Jasmin Joseph) was 28 of 81 rows; a numbered series is capped, spread over its numbers
+    diaspora_subject_terms: *afro_subject_terms   # the Museu Afro Brasil's word list (owner 2026-12-16), used by every partner with `afro_gate`
+    # A place of creation naming one of these is made outside the Americas and Africa: refused (origin rule, owner 2026-10-09).
+    foreign_places: [France, Paris, Italy, Rome, Spain, Portugal, Lisbon, Germany, England, London, "United Kingdom", Netherlands, Belgium, Switzerland, Russia, China, Japan, India]
+    partners:
+      - slug: mam-bahia
+        name: Museum of Modern Art of Bahia
+        country: Brazil
+        pages: ["/explore/collections/mam-bahia?c=assets", "/partner/mam-bahia"]
+        max_stories: 30
+        afro_gate: true            # owner 2026-12-17: the museum is not Afro-specific, so the Museu Afro Brasil's rule applies: an Afro-diaspora word in title/creator/description, or a listed artist
+        afro_artists: *afro_brazilian_artists
+      - slug: le-centre-d-art-haiti
+        name: Le Centre d'Art, Haiti
+        country: Haiti
+        pages: ["/partner/le-centre-d-art-haiti"]
+        max_stories: 30
+        afro_gate: false           # my reading: Haitian art by Haitian artists is the diaspora by origin (the museum is the heart of Haitian painting), so no word is needed; set true to apply the gate
+        excluded_artists: ["Archives du Centre d'Art"]   # the Centre's own archive: logos and photographs of the building and of people
   louvre:
     enabled: true                 # owner 2026-10-10; the index fills over several runs (probe_stride below), posts use what is indexed
     kind: scrape
