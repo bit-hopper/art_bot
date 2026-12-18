@@ -10,3 +10,5 @@
 {"key":"smb:255830","source":"smb","objectClass":"other","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 1.00)","at":"2026-12-17T14:17:48.142Z"}
 {"key":"mia:4178","source":"mia","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks like a corroded, withered metal object (score 0.70)","at":"2026-12-17T17:17:46.764Z"}
 {"key":"saam:113632","source":"saam","objectClass":"sculpture","kind":"manual-key","reason":"manual override saam:113632","at":"2026-12-17T22:17:44.547Z"}
+{"key":"met:318382","source":"met","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks like a corroded, withered metal object (score 0.89)","at":"2026-12-18T00:17:42.011Z"}
+{"key":"smb:829463","source":"smb","objectClass":"other-carved-cast","kind":"date","reason":"dated 1970, after 1956","at":"2026-12-18T00:17:42.011Z"}
