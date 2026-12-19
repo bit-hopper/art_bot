@@ -13,3 +13,4 @@
 {"key":"met:318382","source":"met","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks like a corroded, withered metal object (score 0.89)","at":"2026-12-18T00:17:42.011Z"}
 {"key":"smb:829463","source":"smb","objectClass":"other-carved-cast","kind":"date","reason":"dated 1970, after 1956","at":"2026-12-18T00:17:42.011Z"}
 {"key":"mia:60626","source":"mia","objectClass":"mask","kind":"image-check","reason":"image looks like a corroded, withered metal object (score 0.67)","at":"2026-12-18T14:18:02.251Z"}
+{"key":"mia:119030","source":"mia","objectClass":"mask","kind":"condition-text","reason":"condition \"encrusted\"","at":"2026-12-19T05:17:40.219Z"}
