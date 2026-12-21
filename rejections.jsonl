@@ -21,3 +21,5 @@
 {"key":"cleveland:95707","source":"cleveland","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks like a corroded, withered metal object (score 0.68)","at":"2026-12-21T04:17:46.016Z"}
 {"key":"smb:209387","source":"smb","objectClass":"carved-instrument","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.87)","at":"2026-12-21T08:17:45.856Z"}
 {"key":"smb:829453","source":"smb","objectClass":"other-carved-cast","kind":"date","reason":"dated 1972, after 1956","at":"2026-12-21T14:17:39.283Z"}
+{"key":"mab:261872","source":"mab","objectClass":"sculpture","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.90)","at":"2026-12-21T22:17:41.548Z"}
+{"key":"mia:118744","source":"mia","objectClass":"other","kind":"date","reason":"dated 2011, after 1956","at":"2026-12-21T22:17:41.548Z"}
