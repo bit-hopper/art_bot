@@ -525,9 +525,9 @@
 {"key":"nmaahc:3e/nmaahc_2010.6.66.8","source":"nmaahc","sourceObjectId":"3e/nmaahc_2010.6.66.8","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"silk and ink","score":10}
 {"key":"nmaahc:3e/nmaahc_2014.261ab","source":"nmaahc","sourceObjectId":"3e/nmaahc_2014.261ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on metal","score":10}
 {"key":"nmaahc:3e/nmaahc_2016.48.22","source":"nmaahc","sourceObjectId":"3e/nmaahc_2016.48.22","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal, glass, and velvet","score":10}
-{"key":"nmaahc:3e/nmaahc_2013.201.1.14","source":"nmaahc","sourceObjectId":"3e/nmaahc_2013.201.1.14","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal","score":10}
 {"key":"nmaahc:3e/nmaahc_2014.146.2.2","source":"nmaahc","sourceObjectId":"3e/nmaahc_2014.146.2.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"nylon and cotton blend fabric with plastic buttons","score":10}
 {"key":"nmaahc:3e/nmaahc_2007.3.610.5","source":"nmaahc","sourceObjectId":"3e/nmaahc_2007.3.610.5","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"plastic with metal, paint, and possibly rubber","score":10}
+{"key":"nmaahc:3e/nmaahc_2013.201.1.14","source":"nmaahc","sourceObjectId":"3e/nmaahc_2013.201.1.14","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal","score":10}
 {"key":"nmaahc:3f/nmaahc_2011.12.3","source":"nmaahc","sourceObjectId":"3f/nmaahc_2011.12.3","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"varnish on wood with textile materials , padding (material) , metal and ink on p","score":10}
 {"key":"nmaahc:3f/nmaahc_2007.3.980.1","source":"nmaahc","sourceObjectId":"3f/nmaahc_2007.3.980.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood, metal, and paint","score":10}
 {"key":"nmaahc:3f/nmaahc_2017.108.23.49","source":"nmaahc","sourceObjectId":"3f/nmaahc_2017.108.23.49","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"iron and wood","score":10}
@@ -618,12 +618,12 @@
 {"key":"nmaahc:4c/nmaahc_2013.68.145","source":"nmaahc","sourceObjectId":"4c/nmaahc_2013.68.145","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on paper with metal and plastic","score":10}
 {"key":"nmaahc:4c/nmaahc_2017.111.23","source":"nmaahc","sourceObjectId":"4c/nmaahc_2017.111.23","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"paint on metal with ink on paper","score":10}
 {"key":"nmaahc:4c/nmaahc_2017.108.23.13","source":"nmaahc","sourceObjectId":"4c/nmaahc_2017.108.23.13","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal and wood","score":10}
-{"key":"nmaahc:4d/nmaahc_2012.93.1-.2","source":"nmaahc","sourceObjectId":"4d/nmaahc_2012.93.1-.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal and wood","score":10}
 {"key":"nmaahc:4d/nmaahc_2014.270.2","source":"nmaahc","sourceObjectId":"4d/nmaahc_2014.270.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"plastic, metal, wire, cloth, pressure-sensitive tape, ink","score":10}
 {"key":"nmaahc:4d/nmaahc_2007.3.997ab","source":"nmaahc","sourceObjectId":"4d/nmaahc_2007.3.997ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"alligator leather, synthetic knit, elastic, suede, cotton felt, adhesive, vinyl,","score":10}
 {"key":"nmaahc:4d/nmaahc_2017.78.6","source":"nmaahc","sourceObjectId":"4d/nmaahc_2017.78.6","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal, ribbon","score":10}
 {"key":"nmaahc:4d/nmaahc_2019.10.1a-g","source":"nmaahc","sourceObjectId":"4d/nmaahc_2019.10.1a-g","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"brass (alloy), silver, mother of pearl, cork (bark)","score":10}
 {"key":"nmaahc:4d/nmaahc_2014.63.63.33","source":"nmaahc","sourceObjectId":"4d/nmaahc_2014.63.63.33","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cloth, plastic, metal","score":10}
+{"key":"nmaahc:4d/nmaahc_2012.93.1-.2","source":"nmaahc","sourceObjectId":"4d/nmaahc_2012.93.1-.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal and wood","score":10}
 {"key":"nmaahc:4e/nmaahc_2013.67.5.2","source":"nmaahc","sourceObjectId":"4e/nmaahc_2013.67.5.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood, cloth, metal","score":10}
 {"key":"nmaahc:4e/nmaahc_2010.6.55.5.1-.2","source":"nmaahc","sourceObjectId":"4e/nmaahc_2010.6.55.5.1-.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"silk and ink","score":10}
 {"key":"nmaahc:4e/nmaahc_2010.22.11a-o","source":"nmaahc","sourceObjectId":"4e/nmaahc_2010.22.11a-o","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"iron , wood","score":10}
@@ -747,6 +747,7 @@
 {"key":"nmaahc:5a/nmaahc_2007.3.759","source":"nmaahc","sourceObjectId":"5a/nmaahc_2007.3.759","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood, metal, synthetic, and paint","score":10}
 {"key":"nmaahc:5a/nmaahc_2007.3.276ab","source":"nmaahc","sourceObjectId":"5a/nmaahc_2007.3.276ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic fiber, metal, plastic, lace, and adhesive","score":10}
 {"key":"nmaahc:5a/nmaahc_2013.46.29.1.3ab","source":"nmaahc","sourceObjectId":"5a/nmaahc_2013.46.29.1.3ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"2013.46.29.1.3a: metal and nylon","score":10}
+{"key":"nmaahc:5a/nmaahc_2025.27.9","source":"nmaahc","sourceObjectId":"5a/nmaahc_2025.27.9","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic fiber and plastic","score":10}
 {"key":"nmaahc:5b/nmaahc_2007.3.500","source":"nmaahc","sourceObjectId":"5b/nmaahc_2007.3.500","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton","score":10}
 {"key":"nmaahc:5b/nmaahc_2022.63.3","source":"nmaahc","sourceObjectId":"5b/nmaahc_2022.63.3","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on paper (fiber product) with metal and plastic","score":10}
 {"key":"nmaahc:5b/nmaahc_2014.131.1ab","source":"nmaahc","sourceObjectId":"5b/nmaahc_2014.131.1ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"leather","score":10}
@@ -862,6 +863,7 @@
 {"key":"nmaahc:67/nmaahc_2007.3.972ab","source":"nmaahc","sourceObjectId":"67/nmaahc_2007.3.972ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton net, cotton lace, silk satin ribbon, and metal","score":10}
 {"key":"nmaahc:67/nmaahc_2007.1.30.4","source":"nmaahc","sourceObjectId":"67/nmaahc_2007.1.30.4","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cardboard","score":10}
 {"key":"nmaahc:67/nmaahc_2007.3.790","source":"nmaahc","sourceObjectId":"67/nmaahc_2007.3.790","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"silk net, silk lace, silk, silk damask ribbon, starched cotton, paper, adhesive,","score":10}
+{"key":"nmaahc:67/nmaahc_2025.27.1.1-.4","source":"nmaahc","sourceObjectId":"67/nmaahc_2025.27.1.1-.4","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton, metallic thread, and elastic","score":10}
 {"key":"nmaahc:68/nmaahc_2013.209.1","source":"nmaahc","sourceObjectId":"68/nmaahc_2013.209.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood, glass, metal, and glue on wood board","score":10}
 {"key":"nmaahc:68/nmaahc_2015.80.1","source":"nmaahc","sourceObjectId":"68/nmaahc_2015.80.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on felt , thread","score":10}
 {"key":"nmaahc:68/nmaahc_2007.3.907","source":"nmaahc","sourceObjectId":"68/nmaahc_2007.3.907","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"velveteen, cotton twill, batting, and metallic thread","score":10}
@@ -934,13 +936,13 @@
 {"key":"nmaahc:70/nmaahc_2024.60.17ab","source":"nmaahc","sourceObjectId":"70/nmaahc_2024.60.17ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"leather, rubber, polyester, plastic, and metal","score":10}
 {"key":"nmaahc:70/nmaahc_2014.96.2","source":"nmaahc","sourceObjectId":"70/nmaahc_2014.96.2","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"sweetgrass and other plant fiber","score":10}
 {"key":"nmaahc:70/nmaahc_2017.71.4","source":"nmaahc","sourceObjectId":"70/nmaahc_2017.71.4","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on poster board","score":10}
-{"key":"nmaahc:70/nmaahc_2013.201.1.34","source":"nmaahc","sourceObjectId":"70/nmaahc_2013.201.1.34","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal","score":10}
 {"key":"nmaahc:70/nmaahc_2014.243.4","source":"nmaahc","sourceObjectId":"70/nmaahc_2014.243.4","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cloth, metal, leather","score":10}
 {"key":"nmaahc:70/nmaahc_2024.46.12ab","source":"nmaahc","sourceObjectId":"70/nmaahc_2024.46.12ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ribbon and metal","score":10}
 {"key":"nmaahc:70/nmaahc_2007.3.542","source":"nmaahc","sourceObjectId":"70/nmaahc_2007.3.542","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton with buckram and synthetic lining","score":10}
 {"key":"nmaahc:70/nmaahc_2007.3.132","source":"nmaahc","sourceObjectId":"70/nmaahc_2007.3.132","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton velveteen, cotton, and metal","score":10}
 {"key":"nmaahc:70/nmaahc_2007.3.37","source":"nmaahc","sourceObjectId":"70/nmaahc_2007.3.37","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic satin and crepe with metal closures","score":10}
 {"key":"nmaahc:70/nmaahc_2007.3.756","source":"nmaahc","sourceObjectId":"70/nmaahc_2007.3.756","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic straw, synthetic net, metal wire, synthetic velvet ribbon, synthetic, ","score":10}
+{"key":"nmaahc:70/nmaahc_2013.201.1.34","source":"nmaahc","sourceObjectId":"70/nmaahc_2013.201.1.34","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal","score":10}
 {"key":"nmaahc:71/nmaahc_2012.34.1.1abc","source":"nmaahc","sourceObjectId":"71/nmaahc_2012.34.1.1abc","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"Coat: wool, silk, and cotton with metal buttons;","score":10}
 {"key":"nmaahc:71/nmaahc_2013.39.5ab","source":"nmaahc","sourceObjectId":"71/nmaahc_2013.39.5ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal , rubber , plastic , paint , wood and cloth","score":10}
 {"key":"nmaahc:71/nmaahc_2010.45.1a-d","source":"nmaahc","sourceObjectId":"71/nmaahc_2010.45.1a-d","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"chrome steel and acrylic with ink on paper (fiber product)","score":10}
@@ -1061,8 +1063,8 @@
 {"key":"nmaahc:7e/nmaahc_2008.10.6.5","source":"nmaahc","sourceObjectId":"7e/nmaahc_2008.10.6.5","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Iron","score":10}
 {"key":"nmaahc:7e/nmaahc_2011.178.5","source":"nmaahc","sourceObjectId":"7e/nmaahc_2011.178.5","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"aluminum alloy, ink on paper, plastic laminate","score":10}
 {"key":"nmaahc:7e/nmaahc_2012.47.8","source":"nmaahc","sourceObjectId":"7e/nmaahc_2012.47.8","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood , plastic and mesh","score":10}
-{"key":"nmaahc:7e/nmaahc_2013.201.1.13","source":"nmaahc","sourceObjectId":"7e/nmaahc_2013.201.1.13","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal","score":10}
 {"key":"nmaahc:7e/nmaahc_2007.3.578","source":"nmaahc","sourceObjectId":"7e/nmaahc_2007.3.578","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"straw and adhesive","score":10}
+{"key":"nmaahc:7e/nmaahc_2013.201.1.13","source":"nmaahc","sourceObjectId":"7e/nmaahc_2013.201.1.13","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal","score":10}
 {"key":"nmaahc:7f/nmaahc_2007.3.1090","source":"nmaahc","sourceObjectId":"7f/nmaahc_2007.3.1090","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"faux fur, synthetic petersham ribbon, synthetic grosgrain, cotton felt, and burl","score":10}
 {"key":"nmaahc:7f/nmaahc_A2022.101.1.93","source":"nmaahc","sourceObjectId":"7f/nmaahc_A2022.101.1.93","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton (fiber) and canvas","score":10}
 {"key":"nmaahc:7f/nmaahc_2022.42.2.1.7","source":"nmaahc","sourceObjectId":"7f/nmaahc_2022.42.2.1.7","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal","score":10}
@@ -1239,9 +1241,9 @@
 {"key":"nmaahc:95/nmaahc_2013.46.13.2","source":"nmaahc","sourceObjectId":"95/nmaahc_2013.46.13.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on paper","score":10}
 {"key":"nmaahc:95/nmaahc_2007.3.1061","source":"nmaahc","sourceObjectId":"95/nmaahc_2007.3.1061","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic faille, plastic rhinestones, synthetic cord, vinyl, adhesive, syntheti","score":10}
 {"key":"nmaahc:95/nmaahc_2012.42.16.2","source":"nmaahc","sourceObjectId":"95/nmaahc_2012.42.16.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"emulsion, charcoal black, and pigment on fiberboard","score":10}
-{"key":"nmaahc:95/nmaahc_2013.201.1.33","source":"nmaahc","sourceObjectId":"95/nmaahc_2013.201.1.33","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal","score":10}
 {"key":"nmaahc:95/nmaahc_2007.3.894","source":"nmaahc","sourceObjectId":"95/nmaahc_2007.3.894","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton and metal","score":10}
 {"key":"nmaahc:95/nmaahc_2007.3.733","source":"nmaahc","sourceObjectId":"95/nmaahc_2007.3.733","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"plastic, metal, and cotton thread","score":10}
+{"key":"nmaahc:95/nmaahc_2013.201.1.33","source":"nmaahc","sourceObjectId":"95/nmaahc_2013.201.1.33","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal","score":10}
 {"key":"nmaahc:96/nmaahc_A2022.101.1.70.14","source":"nmaahc","sourceObjectId":"96/nmaahc_A2022.101.1.70.14","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal","score":10}
 {"key":"nmaahc:96/nmaahc_2013.68.141","source":"nmaahc","sourceObjectId":"96/nmaahc_2013.68.141","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on paper with metal and plastic","score":10}
 {"key":"nmaahc:96/nmaahc_2014.203.9","source":"nmaahc","sourceObjectId":"96/nmaahc_2014.203.9","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cloth and elastic","score":10}
@@ -1256,10 +1258,10 @@
 {"key":"nmaahc:97/nmaahc_2013.39.4.2","source":"nmaahc","sourceObjectId":"97/nmaahc_2013.39.4.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic fiber , wool , thread and plastic","score":10}
 {"key":"nmaahc:97/nmaahc_2013.120.12.2","source":"nmaahc","sourceObjectId":"97/nmaahc_2013.120.12.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on paper (fiber product) with wood , glass and metal","score":10}
 {"key":"nmaahc:97/nmaahc_2010.6.112","source":"nmaahc","sourceObjectId":"97/nmaahc_2010.6.112","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"glass","score":10}
-{"key":"nmaahc:97/nmaahc_2015.206.2.1","source":"nmaahc","sourceObjectId":"97/nmaahc_2015.206.2.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cloth on wool with cardboard, canvas and thread","score":10}
 {"key":"nmaahc:97/nmaahc_2010.6.55.13","source":"nmaahc","sourceObjectId":"97/nmaahc_2010.6.55.13","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"steel and paper with masking tape","score":10}
 {"key":"nmaahc:97/nmaahc_2024.60.9","source":"nmaahc","sourceObjectId":"97/nmaahc_2024.60.9","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"leather suede, polyester, cotton, and metal","score":10}
 {"key":"nmaahc:97/nmaahc_2007.3.451","source":"nmaahc","sourceObjectId":"97/nmaahc_2007.3.451","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"fur, synthetic taffeta, batting, cotton twill tape, velvet, and grosgrain ribbon","score":10}
+{"key":"nmaahc:97/nmaahc_2015.206.2.1","source":"nmaahc","sourceObjectId":"97/nmaahc_2015.206.2.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cloth on wool with cardboard, canvas and thread","score":10}
 {"key":"nmaahc:98/nmaahc_2022.91.6","source":"nmaahc","sourceObjectId":"98/nmaahc_2022.91.6","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"bronze and ribbon","score":10}
 {"key":"nmaahc:98/nmaahc_2014.182.99","source":"nmaahc","sourceObjectId":"98/nmaahc_2014.182.99","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"wood","score":10}
 {"key":"nmaahc:98/nmaahc_2022.63.1","source":"nmaahc","sourceObjectId":"98/nmaahc_2022.63.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on paper (fiber product) with adhesive","score":10}
@@ -1552,7 +1554,6 @@
 {"key":"nmaahc:b9/nmaahc_2007.3.993","source":"nmaahc","sourceObjectId":"b9/nmaahc_2007.3.993","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic crepe, satin, paper (fiber product), metal, linen (material), and adhe","score":10}
 {"key":"nmaahc:b9/nmaahc_2007.3.778","source":"nmaahc","sourceObjectId":"b9/nmaahc_2007.3.778","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic satin pattern weave with metallic thread, synthetic faille, buckram, p","score":10}
 {"key":"nmaahc:b9/nmaahc_2016.104.6","source":"nmaahc","sourceObjectId":"b9/nmaahc_2016.104.6","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood","score":10}
-{"key":"nmaahc:b9/nmaahc_2013.56.1","source":"nmaahc","sourceObjectId":"b9/nmaahc_2013.56.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood, iron, brass (alloy), leather and paper (fiber product)","score":10}
 {"key":"nmaahc:b9/nmaahc_2012.42.16.1","source":"nmaahc","sourceObjectId":"b9/nmaahc_2012.42.16.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"emulsion, charcoal black, and pigment on fiberboard","score":10}
 {"key":"nmaahc:b9/nmaahc_2009.50.40.3","source":"nmaahc","sourceObjectId":"b9/nmaahc_2009.50.40.3","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton","score":10}
 {"key":"nmaahc:b9/nmaahc_2013.153.2.1","source":"nmaahc","sourceObjectId":"b9/nmaahc_2013.153.2.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal and ribbon","score":10}
@@ -1561,6 +1562,7 @@
 {"key":"nmaahc:b9/nmaahc_2015.193.1","source":"nmaahc","sourceObjectId":"b9/nmaahc_2015.193.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton (textile)","score":10}
 {"key":"nmaahc:b9/nmaahc_2010.28.4","source":"nmaahc","sourceObjectId":"b9/nmaahc_2010.28.4","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"walnut","score":10}
 {"key":"nmaahc:b9/nmaahc_2008.18","source":"nmaahc","sourceObjectId":"b9/nmaahc_2008.18","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood","score":10}
+{"key":"nmaahc:b9/nmaahc_2013.56.1","source":"nmaahc","sourceObjectId":"b9/nmaahc_2013.56.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood, iron, brass (alloy), leather and paper (fiber product)","score":10}
 {"key":"nmaahc:ba/nmaahc_2010.28.1","source":"nmaahc","sourceObjectId":"ba/nmaahc_2010.28.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"crotch mahogany","score":10}
 {"key":"nmaahc:ba/nmaahc_2007.3.1075","source":"nmaahc","sourceObjectId":"ba/nmaahc_2007.3.1075","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"vinyl, leather, adhesive, plastic mesh with metallic thread, plastic, paper, and","score":10}
 {"key":"nmaahc:ba/nmaahc_2012.123.8","source":"nmaahc","sourceObjectId":"ba/nmaahc_2012.123.8","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton (textile)","score":10}
@@ -1635,6 +1637,8 @@
 {"key":"nmaahc:c1/nmaahc_2010.6.54.1ab","source":"nmaahc","sourceObjectId":"c1/nmaahc_2010.6.54.1ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"paper, foil, and plastic","score":10}
 {"key":"nmaahc:c1/nmaahc_2017.85.16","source":"nmaahc","sourceObjectId":"c1/nmaahc_2017.85.16","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on paper","score":10}
 {"key":"nmaahc:c1/nmaahc_2014.243.30-.36","source":"nmaahc","sourceObjectId":"c1/nmaahc_2014.243.30-.36","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"Flight Suit: aramid, metal, leather;","score":10}
+{"key":"nmaahc:c1/nmaahc_2025.27.3.1-.7","source":"nmaahc","sourceObjectId":"c1/nmaahc_2025.27.3.1-.7","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wax and cotton","score":10}
+{"key":"nmaahc:c1/nmaahc_2025.27.8","source":"nmaahc","sourceObjectId":"c1/nmaahc_2025.27.8","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cardboard, paper, ribon, plastic, and tape","score":10}
 {"key":"nmaahc:c2/nmaahc_2007.3.1082ab","source":"nmaahc","sourceObjectId":"c2/nmaahc_2007.3.1082ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"vinyl, metal, adhesive, and rubber","score":10}
 {"key":"nmaahc:c2/nmaahc_2020.43.1","source":"nmaahc","sourceObjectId":"c2/nmaahc_2020.43.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic fiber, metal snaps, and Velcro (TM)","score":10}
 {"key":"nmaahc:c2/nmaahc_2018.24.10ab","source":"nmaahc","sourceObjectId":"c2/nmaahc_2018.24.10ab","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink, plastic, metal","score":10}
@@ -1923,6 +1927,7 @@
 {"key":"nmaahc:e3/nmaahc_2015.73","source":"nmaahc","sourceObjectId":"e3/nmaahc_2015.73","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"metal with foam and wire with plastic","score":10}
 {"key":"nmaahc:e3/nmaahc_2016.48.110.1","source":"nmaahc","sourceObjectId":"e3/nmaahc_2016.48.110.1","objectClass":"pottery","regionGroup":"diaspora","culture":null,"medium":"ceramic and metal","score":60}
 {"key":"nmaahc:e3/nmaahc_2008.10.11","source":"nmaahc","sourceObjectId":"e3/nmaahc_2008.10.11","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood and metal","score":10}
+{"key":"nmaahc:e3/nmaahc_2025.27.7","source":"nmaahc","sourceObjectId":"e3/nmaahc_2025.27.7","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cardboard, tissue paper, ribbon, ink, paper, and tape","score":10}
 {"key":"nmaahc:e4/nmaahc_A2022.101.1.94.1","source":"nmaahc","sourceObjectId":"e4/nmaahc_A2022.101.1.94.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"enamel on metal","score":10}
 {"key":"nmaahc:e4/nmaahc_2007.3.713.1ab-.2","source":"nmaahc","sourceObjectId":"e4/nmaahc_2007.3.713.1ab-.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic organza with flocking, synthetic stiffener, plastic faux pearls, glass","score":10}
 {"key":"nmaahc:e4/nmaahc_2022.63.2","source":"nmaahc","sourceObjectId":"e4/nmaahc_2022.63.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"ink on paper (fiber product) with adhesive","score":10}
@@ -1958,6 +1963,7 @@
 {"key":"nmaahc:ea/nmaahc_2009.42.2","source":"nmaahc","sourceObjectId":"ea/nmaahc_2009.42.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"felt with silk, leather, and metal","score":10}
 {"key":"nmaahc:ea/nmaahc_2007.3.651","source":"nmaahc","sourceObjectId":"ea/nmaahc_2007.3.651","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cotton textured weave and linen","score":10}
 {"key":"nmaahc:ea/nmaahc_2018.2.1-.2","source":"nmaahc","sourceObjectId":"ea/nmaahc_2018.2.1-.2","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"silver, wood and metal","score":10}
+{"key":"nmaahc:ea/nmaahc_2025.27.6","source":"nmaahc","sourceObjectId":"ea/nmaahc_2025.27.6","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood","score":10}
 {"key":"nmaahc:eb/nmaahc_2012.9.3.1","source":"nmaahc","sourceObjectId":"eb/nmaahc_2012.9.3.1","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"wood with metal and plastic","score":10}
 {"key":"nmaahc:eb/nmaahc_2007.3.449","source":"nmaahc","sourceObjectId":"eb/nmaahc_2007.3.449","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"synthetic taffeta, silk organza, silk synthetic, velvet, silk chiffon, adhesive,","score":10}
 {"key":"nmaahc:eb/nmaahc_2007.1.30.8","source":"nmaahc","sourceObjectId":"eb/nmaahc_2007.1.30.8","objectClass":"other","regionGroup":"diaspora","culture":null,"medium":"cardboard","score":10}
