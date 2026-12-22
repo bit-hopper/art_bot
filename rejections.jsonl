@@ -28,3 +28,4 @@
 {"key":"smb:258339","source":"smb","objectClass":"carved-instrument","kind":"date","reason":"dated 1979, after 1956","at":"2026-12-22T06:17:48.047Z"}
 {"key":"smb:831020","source":"smb","objectClass":"carved-instrument","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.64)","at":"2026-12-22T11:17:46.906Z"}
 {"key":"smb:258110","source":"smb","objectClass":"carved-instrument","kind":"date","reason":"dated 1979, after 1956","at":"2026-12-22T14:17:45.860Z"}
+{"key":"mia:4176","source":"mia","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks uncanny, like a corpse or a horror prop (score 0.19)","at":"2026-12-22T22:17:45.779Z"}
