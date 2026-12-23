@@ -3350,7 +3350,6 @@
 {"key":"smb:1546981","source":"smb","sourceObjectId":"1546981","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Kürbis","score":10}
 {"key":"smb:1547565","source":"smb","sourceObjectId":"1547565","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"kind":"jewelry","score":40}
 {"key":"smb:1547599","source":"smb","sourceObjectId":"1547599","objectClass":"other-carved-cast","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein","kind":"jewelry","score":40}
-{"key":"smb:1547780","source":"smb","sourceObjectId":"1547780","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"score":90}
 {"key":"smb:1553341","source":"smb","sourceObjectId":"1553341","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
 {"key":"smb:1553166","source":"smb","sourceObjectId":"1553166","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"medium":"Elfenbein; Leder","score":70}
 {"key":"smb:1553591","source":"smb","sourceObjectId":"1553591","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
@@ -4225,6 +4224,7 @@
 {"key":"smb:3628536","source":"smb","sourceObjectId":"3628536","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:3628554","source":"smb","sourceObjectId":"3628554","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
 {"key":"smb:3633480","source":"smb","sourceObjectId":"3633480","objectClass":"other","regionGroup":"sub-saharan","culture":null,"medium":"Pflanzenfaser","score":10}
+{"key":"smb:1547780","source":"smb","sourceObjectId":"1547780","objectClass":"sculpture","regionGroup":"sub-saharan","culture":null,"score":90}
 {"key":"smb:243678","source":"smb","sourceObjectId":"243678","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:2323715","source":"smb","sourceObjectId":"2323715","objectClass":"other","regionGroup":"sub-saharan","culture":null,"score":10}
 {"key":"smb:798725","source":"smb","sourceObjectId":"798725","objectClass":"carved-instrument","regionGroup":"sub-saharan","culture":null,"score":70}
@@ -11219,7 +11219,6 @@
 {"key":"smb:607177","source":"smb","sourceObjectId":"607177","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:607178","source":"smb","sourceObjectId":"607178","objectClass":"other","regionGroup":"egypt","culture":null,"score":10}
 {"key":"smb:607132","source":"smb","sourceObjectId":"607132","objectClass":"sculpture","regionGroup":"egypt","culture":null,"medium":"Stein; Kalkstein","score":90}
-{"key":"smb:607102","source":"smb","sourceObjectId":"607102","objectClass":"other","regionGroup":"egypt","culture":null,"kind":"islamic","score":10}
 {"key":"smb:606365","source":"smb","sourceObjectId":"606365","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
 {"key":"smb:607181","source":"smb","sourceObjectId":"607181","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"kind":"jewelry","score":40}
 {"key":"smb:606310","source":"smb","sourceObjectId":"606310","objectClass":"other-carved-cast","regionGroup":"egypt","culture":null,"medium":"Gold","kind":"jewelry","score":40}
@@ -12643,6 +12642,7 @@
 {"key":"smb:828217","source":"smb","sourceObjectId":"828217","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:828218","source":"smb","sourceObjectId":"828218","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
 {"key":"smb:3929776","source":"smb","sourceObjectId":"3929776","objectClass":"other","regionGroup":"egypt","culture":null,"medium":"Papyrus","score":10}
+{"key":"smb:607102","source":"smb","sourceObjectId":"607102","objectClass":"other","regionGroup":"egypt","culture":null,"kind":"islamic","score":10}
 {"key":"smb:1525260","source":"smb","sourceObjectId":"1525260","objectClass":"other","regionGroup":"north-africa","culture":null,"score":10}
 {"key":"smb:1527911","source":"smb","sourceObjectId":"1527911","objectClass":"other","regionGroup":"north-africa","culture":null,"medium":"Leder","score":10}
 {"key":"smb:2009547","source":"smb","sourceObjectId":"2009547","objectClass":"other","regionGroup":"north-africa","culture":null,"score":10}
