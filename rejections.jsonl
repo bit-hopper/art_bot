@@ -32,3 +32,6 @@
 {"key":"met:549819","source":"met","objectClass":"other","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.79)","at":"2026-12-23T02:17:49.431Z"}
 {"key":"mab:34835","source":"mab","objectClass":"mask","kind":"date","reason":"dated 1960, after 1956","at":"2026-12-23T12:18:27.626Z"}
 {"key":"smb:1453625","source":"smb","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.64)","at":"2026-12-24T02:18:01.291Z"}
+{"key":"smb:3808763","source":"smb","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 1.00)","at":"2026-12-24T04:17:52.902Z"}
+{"key":"mab:154438","source":"mab","objectClass":"other","kind":"date","reason":"dated 2000, after 1956","at":"2026-12-24T04:17:52.902Z"}
+{"key":"mab:30777","source":"mab","objectClass":"sculpture","kind":"date","reason":"dated 2007, after 1956","at":"2026-12-24T04:17:52.902Z"}
