@@ -38,3 +38,5 @@
 {"key":"met:444649","source":"met","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks like a corroded, withered metal object (score 0.66)","at":"2026-12-24T08:17:56.052Z"}
 {"key":"smb:1380799","source":"smb","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.97)","at":"2026-12-25T01:17:55.609Z"}
 {"key":"aic:185716","source":"aic","objectClass":"pottery","kind":"date","reason":"dated 2000, after 1956","at":"2026-12-25T01:17:55.609Z"}
+{"key":"cleveland:148367","source":"cleveland","objectClass":"sculpture","kind":"image-check","reason":"image looks uncanny, like a corpse or a horror prop (score 0.24)","at":"2026-12-25T08:17:46.283Z"}
+{"key":"cleveland:94459","source":"cleveland","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks like a corroded, withered metal object (score 0.87)","at":"2026-12-25T08:17:46.283Z"}
