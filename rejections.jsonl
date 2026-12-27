@@ -43,3 +43,4 @@
 {"key":"smb:3199621","source":"smb","objectClass":"carved-instrument","kind":"date","reason":"dated 1962, after 1956","at":"2026-12-25T09:17:57.894Z"}
 {"key":"smb:817930","source":"smb","objectClass":"carved-instrument","kind":"date","reason":"dated 1962, after 1956","at":"2026-12-25T16:17:44.066Z"}
 {"key":"met:564846","source":"met","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.77)","at":"2026-12-26T11:17:42.748Z"}
+{"key":"smb:198388","source":"smb","objectClass":"carved-instrument","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.90)","at":"2026-12-27T08:17:45.185Z"}
