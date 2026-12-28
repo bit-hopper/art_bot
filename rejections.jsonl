@@ -45,3 +45,4 @@
 {"key":"met:564846","source":"met","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.77)","at":"2026-12-26T11:17:42.748Z"}
 {"key":"smb:198388","source":"smb","objectClass":"carved-instrument","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.90)","at":"2026-12-27T08:17:45.185Z"}
 {"key":"met:571608","source":"met","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks like a corroded, withered metal object (score 0.69)","at":"2026-12-27T23:17:39.980Z"}
+{"key":"mab:34897","source":"mab","objectClass":"mask","kind":"date","reason":"dated 1960, after 1956","at":"2026-12-28T22:17:44.563Z"}
