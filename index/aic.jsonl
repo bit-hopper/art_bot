@@ -425,7 +425,7 @@
 {"key":"aic:134129","source":"aic","sourceObjectId":"134129","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Twelfth dynasty","medium":"Glazed steatite","score":40}
 {"key":"aic:134133","source":"aic","sourceObjectId":"134133","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Middle kingdom","medium":"Faience","score":40}
 {"key":"aic:134134","source":"aic","sourceObjectId":"134134","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Faience, gold","score":40}
-{"key":"aic:134157","source":"aic","sourceObjectId":"134157","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Middle kingdom","medium":"Stone and gold","score":40}
+{"key":"aic:134157","source":"aic","sourceObjectId":"134157","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Middle kingdom","medium":"Obsidian and gold","score":40}
 {"key":"aic:134177","source":"aic","sourceObjectId":"134177","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Second intermediate period","medium":"Steatite","score":40}
 {"key":"aic:134178","source":"aic","sourceObjectId":"134178","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"Middle kingdom","medium":"Glazed steatite","score":40}
 {"key":"aic:134180","source":"aic","sourceObjectId":"134180","objectClass":"other-carved-cast","regionGroup":"egypt","culture":"New kingdom","medium":"Steatite","score":40}
@@ -1615,3 +1615,4 @@
 {"key":"aic:284495","source":"aic","sourceObjectId":"284495","objectClass":"sculpture","regionGroup":"unspecified-africa","culture":null,"medium":"Iron and leather","score":90}
 {"key":"aic:284496","source":"aic","sourceObjectId":"284496","objectClass":"sculpture","regionGroup":"unspecified-africa","culture":null,"medium":"Iron and wood","score":90}
 {"key":"aic:285240","source":"aic","sourceObjectId":"285240","objectClass":"other","regionGroup":"unspecified-africa","culture":null,"medium":"Zebu hide and wood","score":10}
+{"key":"aic:287019","source":"aic","sourceObjectId":"287019","objectClass":"other","regionGroup":"unspecified-africa","culture":null,"medium":"Fibers, shells, warthog tusks, plastic buttons, and glass beads","score":10}
