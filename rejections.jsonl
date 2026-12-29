@@ -47,3 +47,4 @@
 {"key":"met:571608","source":"met","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks like a corroded, withered metal object (score 0.69)","at":"2026-12-27T23:17:39.980Z"}
 {"key":"mab:34897","source":"mab","objectClass":"mask","kind":"date","reason":"dated 1960, after 1956","at":"2026-12-28T22:17:44.563Z"}
 {"key":"smb:1352852","source":"smb","objectClass":"carved-instrument","kind":"date","reason":"dated 1993, after 1956","at":"2026-12-29T02:17:42.847Z"}
+{"key":"cleveland:130743","source":"cleveland","objectClass":"mask","kind":"modern-material","reason":"modern material \"synthetic\"","at":"2026-12-29T10:18:09.354Z"}
