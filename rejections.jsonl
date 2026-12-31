@@ -57,3 +57,4 @@
 {"key":"met:545075","source":"met","objectClass":"other-carved-cast","kind":"sensitive","reason":"record mentions \"mummy of\"","at":"2026-12-30T16:03:36.304Z"}
 {"key":"smb:212720","source":"smb","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.73)","at":"2026-12-30T21:17:44.188Z"}
 {"key":"smb:2040933","source":"smb","objectClass":"carved-instrument","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.74)","at":"2026-12-30T21:17:44.188Z"}
+{"key":"smb:1451235","source":"smb","objectClass":"carved-instrument","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.99)","at":"2026-12-31T00:17:44.471Z"}
