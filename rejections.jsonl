@@ -65,3 +65,4 @@
 {"key":"smb:218366","source":"smb","objectClass":"carved-instrument","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.70)","at":"2027-01-01T01:17:53.328Z"}
 {"key":"cleveland:114245","source":"cleveland","objectClass":"other","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.78)","at":"2027-01-01T04:17:34.064Z"}
 {"key":"cleveland:148019","source":"cleveland","objectClass":"other-carved-cast","kind":"date","reason":"dated 1975, after 1956","at":"2027-01-01T04:17:34.064Z"}
+{"key":"smb:775514","source":"smb","objectClass":"other-carved-cast","kind":"image-check","reason":"image looks corroded, fragmentary or like a catalogue shot (score 0.66)","at":"2027-01-01T22:17:39.975Z"}
